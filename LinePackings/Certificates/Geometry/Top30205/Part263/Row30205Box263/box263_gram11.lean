@@ -1,0 +1,32 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Geometry.Top30205.Part263.Row30205Box263.Bounds
+
+public import LinePackings.Certificates.Geometry.Top30205.Part263.Row30205Box263.Bounds
+
+/-! # Gram and frame checks on coherence interval 263
+-/
+
+@[expose] public section
+namespace LinePackings.Certificates.Geometry.Top30205
+open RankThreeGram Census Census.PackedDisk
+open Schur.Orientations
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+
+private def box263_gram11_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box263_gram10_left.bind (run signs 10 0x20b7b296b09672b560b3b0937083905293b1b270))).map Grid.toRows)
+private def box263_gram11_run0 : Option (Grid 12) := box263_gram11_run0Rows.map Grid.ofRows
+private theorem box263_gram11_run0_eq : (box263_gram10_left.bind (run signs 10 0x20b7b296b09672b560b3b0937083905293b1b270)) = box263_gram11_run0 := by decide +kernel
+
+private theorem box263_gram11_run : box263_gram10_left.bind (run signs 10 0x20b7b296b09672b560b3b0937083905293b1b270) = box263_gram11_run0 :=
+  box263_gram11_run0_eq
+
+def box263_gram11 : Tree 12 := .close 10 0x20b7b296b09672b560b3b0937083905293b1b270
+theorem box263_gram11_checked : box263_gram11.checkToFrom signs ((TwelveFrame.finish placements) bounds263) box263_gram10_left = true :=
+  Tree.checkToFrom_close_eq box263_gram11_run (by decide +kernel)
+
+end LinePackings.Certificates.Geometry.Top30205

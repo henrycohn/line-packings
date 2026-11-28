@@ -1,0 +1,650 @@
+module
+
+public import LinePackings.Certificates.Direct.FaceCases
+public import LinePackings.Certificates.Direct.Order12.Bank
+public import LinePackings.Census.PackedDisk.Tables.Order12
+public import LinePackings.Geometry.Gram.RankThreeMotion
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box00
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box01
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box02
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box03
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box04
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box05
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box06
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box07
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box08
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box09
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box10
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box11
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box12
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box13
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box14
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5375Box15
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box00
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box01
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box02
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box03
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box04
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box05
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box06
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box07
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box08
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box09
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box10
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box11
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box12
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box13
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box14
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5382Box15
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box00
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box01
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box02
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box03
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box04
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box05
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box06
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box07
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box08
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box09
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box10
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5390Box11
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box00
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box01
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box02.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box02.box5498_2_gram1
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box02.box5498_2_gram54
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box02
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box03
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box04
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box05.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box05.box5498_5_gram1
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box05.box5498_5_gram56
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box05
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box06
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box07
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box08.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box08.box5498_8_gram1
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box08.box5498_8_gram76
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box08
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box09.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box09.box5498_9_gram1
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box09.box5498_9_gram76
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box09
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box10.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box10.box5498_10_gram2
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box10.box5498_10_gram55
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box10.box5498_10_gram80
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box10
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box11.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box11.box5498_11_gram2
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box11.box5498_11_gram55
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box11.box5498_11_gram80
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box11
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box12.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box12.box5498_12_gram2
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box12.box5498_12_gram59
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box12.box5498_12_gram84
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box12
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box13.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box13.box5498_13_gram2
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box13.box5498_13_gram61
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box13.box5498_13_gram86
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box13
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box14.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box14.box5498_14_gram2
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box14.box5498_14_gram63
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box14.box5498_14_gram88
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box14
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box15.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box15.box5498_15_gram2
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box15.box5498_15_gram71
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box15.box5498_15_gram96
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part03.Row5498Box15
+
+/-! # Ordered-face Gram exclusions for 12 lines
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+def tree5205 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.box (.close 30 0x93b4b394b4934372b4324310321040724271407172614270217042104297b2a5a265b263713240714031217032107132213032102130714332703210)) (.box (.close 36 0x4031431043b9b453549240724271726121704310927440725362713242714071427021704210321071324071403121703210713221303210714321303210429753b665a232702130))) (.split (208221114021707) (.box (.close 30 0x304143b9b4724072b73242704210b487b265b7324071217065baba65b26571322130321065baba65403121303210714343712130321065ba42973270)) (.box (.close 25 0x304143b9b47240724270421040312130321043b9b487b73243712130321032b6b2a6b265217065ba4297ba65714365b24371)))
+
+set_option maxHeartbeats 2000000 in
+theorem tree5205_checked : tree5205.withAngles (PackedGram.pattern 0x284000a10008500010041001401004145)
+    (.signed 0xa32c92d452400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000054cb2400000000001232c900000000000000000000002ca22400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000165149000000000006846240000000000000000000000a2889000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000122a4100000000000000000249010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001438c700000170907000000000001c611c000000000000000000000000000000000628890000000000000000000000000000000004cc20800000000000000000000000000000000000000000000000000000000000000000000000000000000000000004184700000000000000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,14,18,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,15,14,21,2⟩,⟨6,9,21,16,2⟩,⟨12,17,23,18,8⟩,⟨14,7,15,20,3⟩,⟨8,13,17,22,4⟩,⟨8,16,22,12,4⟩,⟨15,4,19,11,1⟩,⟨9,5,5,13,1⟩,⟨17,11,13,15,7⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [0, 6, 8], 2⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [10, 12, 0], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨10, [4, 18, 20], 1⟩,
+    .sector ⟨10, [4, 18, 20], 2⟩,
+    .sector ⟨12, [4, 22, 14, 6], 1⟩,
+    .sector ⟨12, [4, 22, 14, 6], 2⟩,
+    .sector ⟨12, [4, 22, 14, 6], 3⟩,
+    .sector ⟨12, [22, 14, 6, 4], 2⟩,
+    .sector ⟨14, [6, 12, 19, 21], 2⟩,
+    .sector ⟨14, [12, 19, 21, 6], 2⟩,
+    .sector ⟨16, [21, 23, 8], 1⟩,
+    .sector ⟨18, [8, 23, 15, 10], 1⟩,
+    .sector ⟨18, [8, 23, 15, 10], 2⟩,
+    .sector ⟨18, [8, 23, 15, 10], 3⟩,
+    .sector ⟨18, [23, 15, 10, 8], 1⟩,
+    .sector ⟨18, [23, 15, 10, 8], 2⟩,
+    .sector ⟨20, [15, 17, 10], 1⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5205 : FaceCase 12 Order12.bounds tab12 where
+  index := 5205
+  code := ⟨"12 bcd,ade,afg,aghb,bij,cjk,clhd,dgJK,eKL,eLHf,fHI,gIJ",12,0x284000a10008500010041001401004145,[0x8a920406,0x330804,0x8c03,0x1c613,0x699aca16,0x2b4e14,0x110ab8c26,0xefa45236,0x1968d1446,0x17585da56,0x39863,0x35e73,0x95e084,0x8da694,0xa3e4a4,0x9baab4,0x74ecc4,0xbc9ed4]⟩
+  orientation := .signed 0xa32c92d452400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000054cb2400000000001232c900000000000000000000002ca22400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000165149000000000006846240000000000000000000000a2889000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000122a4100000000000000000249010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001438c700000170907000000000001c611c000000000000000000000000000000000628890000000000000000000000000000000004cc20800000000000000000000000000000000000000000000000000000000000000000000000000000000000000004184700000000000000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,14,18,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,15,14,21,2⟩,⟨6,9,21,16,2⟩,⟨12,17,23,18,8⟩,⟨14,7,15,20,3⟩,⟨8,13,17,22,4⟩,⟨8,16,22,12,4⟩,⟨15,4,19,11,1⟩,⟨9,5,5,13,1⟩,⟨17,11,13,15,7⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [0, 6, 8], 2⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [10, 12, 0], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨10, [4, 18, 20], 1⟩,
+    .sector ⟨10, [4, 18, 20], 2⟩,
+    .sector ⟨12, [4, 22, 14, 6], 1⟩,
+    .sector ⟨12, [4, 22, 14, 6], 2⟩,
+    .sector ⟨12, [4, 22, 14, 6], 3⟩,
+    .sector ⟨12, [22, 14, 6, 4], 2⟩,
+    .sector ⟨14, [6, 12, 19, 21], 2⟩,
+    .sector ⟨14, [12, 19, 21, 6], 2⟩,
+    .sector ⟨16, [21, 23, 8], 1⟩,
+    .sector ⟨18, [8, 23, 15, 10], 1⟩,
+    .sector ⟨18, [8, 23, 15, 10], 2⟩,
+    .sector ⟨18, [8, 23, 15, 10], 3⟩,
+    .sector ⟨18, [23, 15, 10, 8], 1⟩,
+    .sector ⟨18, [23, 15, 10, 8], 2⟩,
+    .sector ⟨20, [15, 17, 10], 1⟩]
+  tree := tree5205
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5205_checked
+
+def tree5370 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.box (.close 19 0xb732324143212130321032b74295b285426121303210b7a8b5a832b7b5a7429682a5a2959564)) (.box (.close 42 0x321032a993a8a38783752194a25342539362914253419241324143212130321083ba54b8a3b732b7b4954295b285986451645142426121303210b7a8b5a832b7b5a7b2a7429682a56495a2956594956421303210))) (.split (208221114021707) (.box (.split 20 0x8154516486b99875659451422130321032b74295b28598649564b7a8b5a8b5a7429682a56495a295 1 8 (132008651084595) (.close 3 0x817551848164) (.close 3 0x98b698648641))) (.box (.close 28 0xb69898b6986486418154516451422130321086b942959875659495643261213054b8b496b4959864326121303210b5a8b5a7429664952130)))
+
+set_option maxHeartbeats 2000000 in
+theorem tree5370_checked : tree5370.withAngles (PackedGram.pattern 0x284001210002100490021001401004145)
+    (.signed 0x2578340000027664c000000000000000000000000000000000000005968a5b45496f0434000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000d59ac2524100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000015490100000191141000000000000000002490124810400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018a88900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000041141148104000000000000000000000000000000000000000000004184700000122041000000000000000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,15,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,17,14,16,2⟩,⟨12,9,16,23,5⟩,⟨12,19,23,18,8⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨15,14,15,10,17⟩,⟨8,13,17,22,4⟩,⟨8,18,22,12,4⟩,⟨10,4,19,21,1⟩,⟨10,16,21,14,6⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [10, 12, 0], 1⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨10, [4, 20, 15, 17], 1⟩,
+    .sector ⟨10, [4, 20, 15, 17], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 1⟩,
+    .sector ⟨12, [4, 22, 19, 6], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 3⟩,
+    .sector ⟨12, [22, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 21, 11, 16], 1⟩,
+    .sector ⟨14, [6, 21, 11, 16], 2⟩,
+    .sector ⟨14, [6, 21, 11, 16], 3⟩,
+    .sector ⟨16, [8, 14, 11, 23], 2⟩,
+    .sector ⟨16, [14, 11, 23, 8], 2⟩,
+    .sector ⟨16, [11, 23, 8, 14], 1⟩,
+    .sector ⟨18, [8, 23, 13, 20], 2⟩,
+    .sector ⟨18, [23, 13, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 15], 1⟩,
+    .sector ⟨20, [18, 15, 10], 1⟩,
+    .sector ⟨22, [12, 17, 19], 1⟩,
+    .fan ⟨14,21,11,16⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5370 : FaceCase 12 Order12.bounds tab12 where
+  index := 5370
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckHI,clJd,dKFi,ehFL,eLGk,fjH,gIJ",12,0x284001210002100490021001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x8838c25,0x77c5235,0xcb45445,0xb85da55,0xeacd865,0xd951e75,0x95e084,0x8da694,0x45ea3,0x3e8a3,0x55cb3,0x3a0b3,0x4ecc3,0x5e4d3]⟩
+  orientation := .signed 0x2578340000027664c000000000000000000000000000000000000005968a5b45496f0434000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000d59ac2524100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000015490100000191141000000000000000002490124810400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018a88900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000041141148104000000000000000000000000000000000000000000004184700000122041000000000000000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,15,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,17,14,16,2⟩,⟨12,9,16,23,5⟩,⟨12,19,23,18,8⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨15,14,15,10,17⟩,⟨8,13,17,22,4⟩,⟨8,18,22,12,4⟩,⟨10,4,19,21,1⟩,⟨10,16,21,14,6⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [10, 12, 0], 1⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨10, [4, 20, 15, 17], 1⟩,
+    .sector ⟨10, [4, 20, 15, 17], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 1⟩,
+    .sector ⟨12, [4, 22, 19, 6], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 3⟩,
+    .sector ⟨12, [22, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 21, 11, 16], 1⟩,
+    .sector ⟨14, [6, 21, 11, 16], 2⟩,
+    .sector ⟨14, [6, 21, 11, 16], 3⟩,
+    .sector ⟨16, [8, 14, 11, 23], 2⟩,
+    .sector ⟨16, [14, 11, 23, 8], 2⟩,
+    .sector ⟨16, [11, 23, 8, 14], 1⟩,
+    .sector ⟨18, [8, 23, 13, 20], 2⟩,
+    .sector ⟨18, [23, 13, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 15], 1⟩,
+    .sector ⟨20, [18, 15, 10], 1⟩,
+    .sector ⟨22, [12, 17, 19], 1⟩,
+    .fan ⟨14,21,11,16⟩]
+  tree := tree5370
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5370_checked
+
+def tree5375 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.split (204526754952379) (.split (204157319045446) (box5375_0) (box5375_1)) (.split (204896190859312) (box5375_2) (box5375_3))) (.split (206004498580110) (.split (205635062673177) (box5375_4) (box5375_5)) (.split (206373934487043) (box5375_6) (box5375_7)))) (.split (208221114021707) (.split (207482242207841) (.split (207112806300908) (box5375_8) (box5375_9)) (.split (207851678114774) (box5375_10) (box5375_11))) (.split (208959985835573) (.split (208590549928640) (box5375_12) (box5375_13)) (.split (209329421742506) (box5375_14) (box5375_15))))
+
+theorem tree5375_checked : tree5375.withAngles row5375Pattern row5375Orientation.signs row5375Cuts
+    (fun _ _ => false) Order12.bounds = true :=
+  (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5375_0_checked box5375_1_checked) (CoherenceTree.withAngles_split_of box5375_2_checked box5375_3_checked)) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5375_4_checked box5375_5_checked) (CoherenceTree.withAngles_split_of box5375_6_checked box5375_7_checked))) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5375_8_checked box5375_9_checked) (CoherenceTree.withAngles_split_of box5375_10_checked box5375_11_checked)) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5375_12_checked box5375_13_checked) (CoherenceTree.withAngles_split_of box5375_14_checked box5375_15_checked))))
+
+def case5375 : FaceCase 12 Order12.bounds tab12 where
+  index := 5375
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckHI,cld,dKFi,ehFL,eLk,fjH,gIJ",12,0x284001210000100490021001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x8838c25,0x77c5235,0xcb45445,0xb85da55,0x1d59d9866,0x1b7951e76,0x95e084,0x8da694,0x45ea3,0x3e8a3,0x55cb3,0x3a0b3]⟩
+  orientation := row5375Orientation
+  cuts := row5375Cuts
+  tree := tree5375
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5375_checked
+
+def tree5381 : CoherenceTree 12 := .box (.close 37 0x91829842914242512130321051a9915451a25192a1822130a1203210a0b7a06398a295a2a682b072b0629142514260322130321032a5a295429595a22130a3b732b792a572a5a2954285)
+
+set_option maxHeartbeats 2000000 in
+theorem tree5381_checked : tree5381.withAngles (PackedGram.pattern 0x85001210002100490021001401004145)
+    (.signed 0x1232c900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000000002524105490400000000000000000000000000000000000000000000000000000007d151000000000000000000000000000000000000001ab0cb000000000000000000000000000122a8100000000000000000000000000000000000000000000000000000006802040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001549010000019114100000000000000000249010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004cc20800000406608000001840080000000000041141148104000000000000000000000111141000000000000000000000000000122041000000000000000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,16,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,18,14,16,2⟩,⟨12,19,16,23,8⟩,⟨12,9,23,13,5⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨16,14,15,10,17⟩,⟨8,15,10,22,4⟩,⟨8,13,22,12,4⟩,⟨10,4,19,21,1⟩,⟨10,17,21,14,6⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨8, [16, 18, 2], 1⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 1⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 2⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 3⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 4⟩,
+    .sector ⟨10, [20, 15, 17, 22, 4], 3⟩,
+    .sector ⟨12, [4, 22, 19, 6], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 3⟩,
+    .sector ⟨12, [22, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 21, 11, 16], 1⟩,
+    .sector ⟨14, [6, 21, 11, 16], 2⟩,
+    .sector ⟨16, [8, 14, 11, 23], 2⟩,
+    .sector ⟨18, [13, 20, 8], 1⟩,
+    .sector ⟨20, [10, 18, 15], 1⟩,
+    .fan ⟨14,21,11,16⟩,
+    .fan ⟨16,14,11,23⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5381 : FaceCase 12 Order12.bounds tab12 where
+  index := 5381
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckHIl,clJd,dKFi,ehFL,eGk,fjH,fIg",12,0x85001210002100490021001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x8838c25,0x77c5235,0x659444,0x5dda54,0xeacd865,0xd951e75,0x126de085,0x11b32695,0x45ea3,0x5a2a3,0x3e8a3,0x55cb3,0x3a0b3,0x42eb3]⟩
+  orientation := .signed 0x1232c900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000000002524105490400000000000000000000000000000000000000000000000000000007d151000000000000000000000000000000000000001ab0cb000000000000000000000000000122a8100000000000000000000000000000000000000000000000000000006802040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001549010000019114100000000000000000249010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004cc20800000406608000001840080000000000041141148104000000000000000000000111141000000000000000000000000000122041000000000000000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,16,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,18,14,16,2⟩,⟨12,19,16,23,8⟩,⟨12,9,23,13,5⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨16,14,15,10,17⟩,⟨8,15,10,22,4⟩,⟨8,13,22,12,4⟩,⟨10,4,19,21,1⟩,⟨10,17,21,14,6⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨8, [16, 18, 2], 1⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 1⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 2⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 3⟩,
+    .sector ⟨10, [4, 20, 15, 17, 22], 4⟩,
+    .sector ⟨10, [20, 15, 17, 22, 4], 3⟩,
+    .sector ⟨12, [4, 22, 19, 6], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 3⟩,
+    .sector ⟨12, [22, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 21, 11, 16], 1⟩,
+    .sector ⟨14, [6, 21, 11, 16], 2⟩,
+    .sector ⟨16, [8, 14, 11, 23], 2⟩,
+    .sector ⟨18, [13, 20, 8], 1⟩,
+    .sector ⟨20, [10, 18, 15], 1⟩,
+    .fan ⟨14,21,11,16⟩,
+    .fan ⟨16,14,11,23⟩]
+  tree := tree5381
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5381_checked
+
+def tree5382 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.split (204526754952379) (.split (204157319045446) (box5382_0) (box5382_1)) (.split (204896190859312) (box5382_2) (box5382_3))) (.split (206004498580110) (.split (205635062673177) (box5382_4) (box5382_5)) (.split (206373934487043) (box5382_6) (box5382_7)))) (.split (208221114021707) (.split (207482242207841) (.split (207112806300908) (box5382_8) (box5382_9)) (.split (207851678114774) (box5382_10) (box5382_11))) (.split (208959985835573) (.split (208590549928640) (box5382_12) (box5382_13)) (.split (209329421742506) (box5382_14) (box5382_15))))
+
+theorem tree5382_checked : tree5382.withAngles row5382Pattern row5382Orientation.signs row5382Cuts
+    (fun _ _ => false) Order12.bounds = true :=
+  (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5382_0_checked box5382_1_checked) (CoherenceTree.withAngles_split_of box5382_2_checked box5382_3_checked)) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5382_4_checked box5382_5_checked) (CoherenceTree.withAngles_split_of box5382_6_checked box5382_7_checked))) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5382_8_checked box5382_9_checked) (CoherenceTree.withAngles_split_of box5382_10_checked box5382_11_checked)) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5382_12_checked box5382_13_checked) (CoherenceTree.withAngles_split_of box5382_14_checked box5382_15_checked))))
+
+def case5382 : FaceCase 12 Order12.bounds tab12 where
+  index := 5382
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckHl,cIJd,dKFL,eLG,eGk,fjH,fHI",12,0xa1001210002100210021001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x110bb8c26,0xefb45236,0xc8d9445,0xbbc1a55,0xeacd865,0xd951e75,0x936084,0x8b2694,0x59ea3,0x3e8a3,0x55cb3,0x3aeb3]⟩
+  orientation := row5382Orientation
+  cuts := row5382Cuts
+  tree := tree5382
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5382_checked
+
+def tree5383 : CoherenceTree 12 := .split (206743370393976) (.box (.split 0 0x0 1 9 (96914112117553) (.close 5 0x81949184816481969164) (.close 3 0x918481949164))) (.box (.split 5 0x21303210213032102130 1 8 (92942171597226) (.close 25 0x2186819461949184216382912130321021968194619491849164816491866194918481649186619481646198918691848164) (.close 7 0x9186819491846184819491848164)))
+
+set_option maxHeartbeats 2000000 in
+theorem tree5383_checked : tree5383.withAngles (PackedGram.pattern 0xa1001210012100210021001401004145)
+    (.signed 0x9410d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000248104000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000044881c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,15,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,17,14,23,2⟩,⟨6,9,23,16,2⟩,⟨12,19,16,18,8⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨15,14,15,10,20⟩,⟨8,18,17,12,4⟩,⟨10,4,19,21,1⟩,⟨10,16,21,14,6⟩,⟨7,13,9,17,3⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .fan ⟨18,8,16,13⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5383 : FaceCase 12 Order12.bounds tab12 where
+  index := 5383
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckHl,cIJd,dKFL,eLGj,eiGk,fjH,fHI",12,0xa1001210012100210021001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x110bb8c26,0xefb45236,0xc8d9445,0xbbc1a55,0xeacd865,0xd951e75,0x4a083,0x46693,0x59ea3,0x3e8a3,0x55cb3,0x3aeb3,0x4e2c3,0x424d3]⟩
+  orientation := .signed 0x9410d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000248104000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000044881c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,15,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,17,14,23,2⟩,⟨6,9,23,16,2⟩,⟨12,19,16,18,8⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨15,14,15,10,20⟩,⟨8,18,17,12,4⟩,⟨10,4,19,21,1⟩,⟨10,16,21,14,6⟩,⟨7,13,9,17,3⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .fan ⟨18,8,16,13⟩]
+  tree := tree5383
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5383_checked
+
+def tree5390 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (box5390_0) (.split (206004498580110) (box5390_1) (.split (206373934487043) (box5390_2) (box5390_3)))) (.split (208221114021707) (.split (207482242207841) (.split (207112806300908) (box5390_4) (box5390_5)) (.split (207851678114774) (box5390_6) (box5390_7))) (.split (208959985835573) (.split (208590549928640) (box5390_8) (box5390_9)) (.split (209329421742506) (box5390_10) (box5390_11))))
+
+theorem tree5390_checked : tree5390.withAngles row5390Pattern row5390Orientation.signs row5390Cuts
+    (fun _ _ => false) Order12.bounds = true :=
+  (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5390_0_checked (CoherenceTree.withAngles_split_of box5390_1_checked (CoherenceTree.withAngles_split_of box5390_2_checked box5390_3_checked))) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5390_4_checked box5390_5_checked) (CoherenceTree.withAngles_split_of box5390_6_checked box5390_7_checked)) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5390_8_checked box5390_9_checked) (CoherenceTree.withAngles_split_of box5390_10_checked box5390_11_checked))))
+
+def case5390 : FaceCase 12 Order12.bounds tab12 where
+  index := 5390
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckHl,clJd,dKFi,ehL,eGk,fjH,fIg",12,0x85001210002100410021001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x8838c25,0x77c5235,0x659444,0x5dda54,0xeacd865,0xd951e75,0x126de085,0x11b32695,0xb45ea4,0x3e8a3,0x55cb3,0x742eb4]⟩
+  orientation := row5390Orientation
+  cuts := row5390Cuts
+  tree := tree5390
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5390_checked
+
+def tree5392 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.box (.close 54 0x2075725442a3a48372637063a2537543547250724352705260526032726142512130532051204310321076b932b993b7b3879384537450747263874371434031213043104210321076ba32b972a993b753a7b387b296b2a5a295a87598754075957487434371403121303210)) (.box (.close 32 0x82a5a875827582a3a2837263a85387435320321076b932b9a8b793b7b387438793845074874340312130321076ba53a7b2968296b2a5a2959875437132612130))) (.box (.close 37 0x3210329721767285829393727261762121303210728582937263874371432130321032b972a993b7b3874387b2a5a295938487432130321076ba76b94387b29698758743437121303210))
+
+set_option maxHeartbeats 2000000 in
+theorem tree5392_checked : tree5392.withAngles (PackedGram.pattern 0x85000121000a100290001001401004145)
+    (.signed 0x6d5748000006f453c00000000000000000000000000000000000000000000000000000000000000000000000000001859c70000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002b3744000001549040000000000025241000000000000000000000023453c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000122a81000000000000000000000000000000000000000000000000000000000000000000000000000000000009410d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000191141000000000000000000000000000000000000000000000000000000000000000000000000000001c881c838c7000000000000000000000000000000000000000000000000000000000000000000000000000004c881c0000000000000000000000000000000000000000000000000000000000001cc32c00000000000000000000000000000000000000000001438c700000170907000000000001c611c000000000000000000000000000000000628890000000000000000000000000000000004cc20800000406608000000000000000000000000000148104000000000000000000000111141404504000000000004184700000000000000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,18,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,17,14,22,2⟩,⟨6,15,22,16,2⟩,⟨12,9,16,13,5⟩,⟨12,11,13,18,7⟩,⟨18,19,15,20,18⟩,⟨14,7,23,17,3⟩,⟨8,13,17,12,4⟩,⟨10,16,19,14,6⟩,⟨15,4,21,11,1⟩,⟨9,5,5,13,1⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [0, 10, 12], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨10, [4, 20, 17], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .sector ⟨12, [4, 17, 19, 6], 3⟩,
+    .sector ⟨12, [17, 19, 6, 4], 1⟩,
+    .sector ⟨12, [17, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 19, 21, 22], 2⟩,
+    .sector ⟨14, [6, 19, 21, 22], 3⟩,
+    .sector ⟨16, [8, 22, 11, 13], 2⟩,
+    .sector ⟨16, [22, 11, 13, 8], 2⟩,
+    .sector ⟨16, [11, 13, 8, 22], 1⟩,
+    .sector ⟨18, [8, 13, 15, 20], 2⟩,
+    .sector ⟨18, [8, 13, 15, 20], 3⟩,
+    .sector ⟨18, [13, 15, 20, 8], 1⟩,
+    .sector ⟨18, [13, 15, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 15, 23], 1⟩,
+    .sector ⟨20, [10, 18, 15, 23], 2⟩,
+    .sector ⟨22, [14, 21, 16], 2⟩,
+    .sector ⟨22, [21, 16, 14], 1⟩,
+    .fan ⟨20,18,15,23⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5392 : FaceCase 12 Order12.bounds tab12 where
+  index := 5392
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckI,cIJd,dJKl,elFG,eGHk,fjHL,hKi",12,0x85000121000a100290001001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x110b38c26,0xefbc5236,0x645444,0x5c1a54,0x74d864,0x6c9e74,0x936084,0x8b2694,0x8de8a4,0xada0b4,0x566e3,0x5aae3,0x4a8f3,0x52ef3]⟩
+  orientation := .signed 0x6d5748000006f453c00000000000000000000000000000000000000000000000000000000000000000000000000001859c70000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002b3744000001549040000000000025241000000000000000000000023453c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000122a81000000000000000000000000000000000000000000000000000000000000000000000000000000000009410d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000191141000000000000000000000000000000000000000000000000000000000000000000000000000001c881c838c7000000000000000000000000000000000000000000000000000000000000000000000000000004c881c0000000000000000000000000000000000000000000000000000000000001cc32c00000000000000000000000000000000000000000001438c700000170907000000000001c611c000000000000000000000000000000000628890000000000000000000000000000000004cc20800000406608000000000000000000000000000148104000000000000000000000111141404504000000000004184700000000000000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,18,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,17,14,22,2⟩,⟨6,15,22,16,2⟩,⟨12,9,16,13,5⟩,⟨12,11,13,18,7⟩,⟨18,19,15,20,18⟩,⟨14,7,23,17,3⟩,⟨8,13,17,12,4⟩,⟨10,16,19,14,6⟩,⟨15,4,21,11,1⟩,⟨9,5,5,13,1⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [0, 10, 12], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨10, [4, 20, 17], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .sector ⟨12, [4, 17, 19, 6], 3⟩,
+    .sector ⟨12, [17, 19, 6, 4], 1⟩,
+    .sector ⟨12, [17, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 19, 21, 22], 2⟩,
+    .sector ⟨14, [6, 19, 21, 22], 3⟩,
+    .sector ⟨16, [8, 22, 11, 13], 2⟩,
+    .sector ⟨16, [22, 11, 13, 8], 2⟩,
+    .sector ⟨16, [11, 13, 8, 22], 1⟩,
+    .sector ⟨18, [8, 13, 15, 20], 2⟩,
+    .sector ⟨18, [8, 13, 15, 20], 3⟩,
+    .sector ⟨18, [13, 15, 20, 8], 1⟩,
+    .sector ⟨18, [13, 15, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 15, 23], 1⟩,
+    .sector ⟨20, [10, 18, 15, 23], 2⟩,
+    .sector ⟨22, [14, 21, 16], 2⟩,
+    .sector ⟨22, [21, 16, 14], 1⟩,
+    .fan ⟨20,18,15,23⟩]
+  tree := tree5392
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5392_checked
+
+def tree5394 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.box (.split 26 0x326121303210326121303210b3878743714343713261213032612130321072a9b2a6a196b2a5a295b5a4b374b174326121303210 1 11 (-9053364300916) (.close 7 0xb962b932b361b261b62121303210) (.split 13 0x21303210b1623261213032103261723021303210326121303210 2 11 (-13860469925001) (.close 41 0xb392b972b321723021303210b38721b6b2a5a295b5a4874395a24371b961a261b431a1b6b162b2a5a295b5a495a2a261b431a1b6b162b2a5a295b5a495a2a261b431a1b6b162b2a5a29595a2a261a1b6b162) (.close 18 0x3210329721b6b2969273726393b2b972762172a9a7983297a2b69843a8b293b2b962b261)))) (.split (206004498580110) (.box (.close 103 0x745075ba74b854b8a7b45074b453b543506260526032403153204310321065ba4053b54350626052603221305320321065ba53b8b38750748743b543506260323261403121305320321065ba75b8b487b38743875074b4838743b543506260323261403121305320321065bab3745074b54350626032326121305320321075b853b8b487b38743875074b483874350626032326140312130321075b84387b3748743326121303210438787433261213032104387b483874332612130321043877584b37487434371326121303210)) (.box (.close 100 0x87538743754354707450435075405320321075ba54b8a7b453b45074b354b4534053b5435062605260323261403121305320321065bab487b3874387b3548743b543506260526032326121305320321065ba75b853b8b487b38743875074b4838743b543506260323261403121305320321065ba75b8b487b38743878743b54350626032326121305320321053b8b487b3874387b3745074b483874350626032326140312130321075b84387b374b483874332612130321043877584b37487434371326121303210)))) (.split (208221114021707) (.split (207482242207841) (.box (.close 83 0x4352425154704350213051204210321075ba54b8a7b453b45074b3545183b4534053b543506260526032326121305320321065ba75b853b4b543506260526032326121305320321065bab4875074b4838743b543506260323261403121305320321075b8b487b3874387b37481745074874350626032326140312130321075b853b8b3874387b4837183874332612130321043877584b3748174b48387434371326121303210)) (.box (.close 82 0x62858253652121306520532051203210328553b4b354b4835183b5435043506260526032827132614031723021305320321065ba72a9b4874387a29553b4b3748174b48371838743b5438143714350435062603232614031213053203210b487b387438753b4b37481745074b4837183874350626032326140312130321075b8b487b3874387b5a4b3748174874332612130321053b84387758487434371326121303210))) (.split (208959985835573) (.box (.close 59 0x6052603250325320321065ba3285b543504350626032827140317230213053203210328553b4b37483745074b483506260328271723021305320321072a975b8b487b3874387b3748174507474837183874381437143326140312130321075b853b84387a29575948374817487434371326121303210)) (.box (.close 69 0x60526032503265212130652053203210538751875087328553b4b374517475836583b4837483718387437543814380438062506260328271326140317230213053205120321072a975b8b487b3874387a29553b4b3748374817480745074b483748371838743814371433261804140312130321075b853b8b487b3874387759487434371326121303210))))
+
+set_option maxHeartbeats 2000000 in
+theorem tree5394_checked : tree5394.withAngles (PackedGram.pattern 0x85000101000a100290001001401004145)
+    (.signed 0x5d6ac4000006f453c00000000000000000000000000000000000000000000000000000000000000000000000000001859c7000001546ef510b1d342c70000000000000000000000000000459c7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002c611c0000000000000000000000000002b374400000154904000000000002524100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000122a81000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000191141000000000000000000000000000000000000000000000000000000000000000000000000000001c881c838c700000000000000000645490000000000008c8a400000000000000000000018a889000000000004c881c0000044881c00000000000818470000000000000000000000000000000001cc32c00000000000000000000000000000000000000000001438c700000170907000000000001c611c000000000000000000000000000000000628890000000000000000000000000000000004cc20800000000000000001840080000000000000000148104000000000000000000000111141404504000000000004184700000000000000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,17,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,16,14,22,2⟩,⟨6,15,22,16,2⟩,⟨12,9,16,13,5⟩,⟨12,11,13,18,7⟩,⟨17,7,15,23,3⟩,⟨8,13,17,12,4⟩,⟨16,4,19,21,1⟩,⟨9,5,5,13,1⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [0, 6, 8], 2⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [0, 10, 12], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨10, [4, 20, 17], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .sector ⟨12, [4, 17, 19, 6], 3⟩,
+    .sector ⟨12, [17, 19, 6, 4], 2⟩,
+    .sector ⟨12, [19, 6, 4, 17], 1⟩,
+    .sector ⟨14, [6, 19, 22], 2⟩,
+    .sector ⟨16, [8, 22, 11, 13], 1⟩,
+    .sector ⟨16, [8, 22, 11, 13], 2⟩,
+    .sector ⟨16, [22, 11, 13, 8], 2⟩,
+    .sector ⟨16, [11, 13, 8, 22], 1⟩,
+    .sector ⟨18, [8, 13, 15, 20], 2⟩,
+    .sector ⟨18, [8, 13, 15, 20], 3⟩,
+    .sector ⟨18, [13, 15, 20, 8], 1⟩,
+    .sector ⟨18, [13, 15, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 23], 1⟩,
+    .sector ⟨20, [10, 18, 23], 2⟩,
+    .sector ⟨20, [18, 23, 10], 1⟩,
+    .sector ⟨22, [14, 21, 16], 2⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5394 : FaceCase 12 Order12.bounds tab12 where
+  index := 5394
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckI,cIJd,dJl,elFG,eGHk,fjL,hKi",12,0x85000101000a100290001001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x110b38c26,0xefbc5236,0x645444,0x5c1a54,0x74d864,0x6c9e74,0x936084,0x8b2694,0x8de8a4,0xada0b4,0xb566e4,0x952ef4]⟩
+  orientation := .signed 0x5d6ac4000006f453c00000000000000000000000000000000000000000000000000000000000000000000000000001859c7000001546ef510b1d342c70000000000000000000000000000459c7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002c611c0000000000000000000000000002b374400000154904000000000002524100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000122a81000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000191141000000000000000000000000000000000000000000000000000000000000000000000000000001c881c838c700000000000000000645490000000000008c8a400000000000000000000018a889000000000004c881c0000044881c00000000000818470000000000000000000000000000000001cc32c00000000000000000000000000000000000000000001438c700000170907000000000001c611c000000000000000000000000000000000628890000000000000000000000000000000004cc20800000000000000001840080000000000000000148104000000000000000000000111141404504000000000004184700000000000000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,17,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,16,14,22,2⟩,⟨6,15,22,16,2⟩,⟨12,9,16,13,5⟩,⟨12,11,13,18,7⟩,⟨17,7,15,23,3⟩,⟨8,13,17,12,4⟩,⟨16,4,19,21,1⟩,⟨9,5,5,13,1⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [0, 6, 8], 2⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [0, 10, 12], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨10, [4, 20, 17], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .sector ⟨12, [4, 17, 19, 6], 3⟩,
+    .sector ⟨12, [17, 19, 6, 4], 2⟩,
+    .sector ⟨12, [19, 6, 4, 17], 1⟩,
+    .sector ⟨14, [6, 19, 22], 2⟩,
+    .sector ⟨16, [8, 22, 11, 13], 1⟩,
+    .sector ⟨16, [8, 22, 11, 13], 2⟩,
+    .sector ⟨16, [22, 11, 13, 8], 2⟩,
+    .sector ⟨16, [11, 13, 8, 22], 1⟩,
+    .sector ⟨18, [8, 13, 15, 20], 2⟩,
+    .sector ⟨18, [8, 13, 15, 20], 3⟩,
+    .sector ⟨18, [13, 15, 20, 8], 1⟩,
+    .sector ⟨18, [13, 15, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 23], 1⟩,
+    .sector ⟨20, [10, 18, 23], 2⟩,
+    .sector ⟨20, [18, 23, 10], 1⟩,
+    .sector ⟨22, [14, 21, 16], 2⟩]
+  tree := tree5394
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5394_checked
+
+def tree5395 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.box (.split 30 0x5062603240314310321053b8b3874075507450626032326121303210326140312130321032612130321032612130321074a574834381326121303210 4 7 (56780329801067) (.split 53 0x50747453874380626052403153204310826550747453403165204310532053b8b387507487436052403143104075506260324031431032104075506260324031213043103210407550747453506260526032326140312130532043103210326140312130431040755074 0 8 (-92673874973453) (.close 2 0x75808750) (.close 54 0x32102176728532858275826572657654748372638753745387437143536265212130512053b86487328582655074765451837453b54353626521817053b8718351838743b54371438041817051204310b4876487b38780755074765474538053874371434031652053204310)) (.close 5 0x54737543547053204310))) (.split (206004498580110) (.box (.close 40 0x754353424251213051204310421040755374507474535062514260324031532043104210321053b8b3874075506260323261213032105074326140312130321087ba74a5a87574834381326121303210)) (.box (.close 36 0x53b8b3a7a38553747453a843b543532043104075507450626032326140314310321040755062603221303210326140312130321053b8a3b7b38774a5a87574834381326121303210)))) (.split (208221114021707) (.split (207482242207841) (.box (.close 49 0x532032b953b8b3a7b2a5a295a385537450747453a843b54393625062603253204310321053b8a3b7b38740755074506260323261403121304310321087ba4075506260323261213032103261403121303210b29674a5a87574834381326121303210)) (.box (.close 54 0x837583745374748387537453874375435342425121305320512043104210407553745074745350625142603232614031532043104210321053b8b38740755074506260324031213043103210407550626032326121303210326140312130321074a574834381326121303210))) (.split (208959985835573) (.box (.close 70 0x5320321053b8b3a7a38532858265537450747453a843b54340316521213065205320512043103210a3b7b387407553745074745350625142603232614251403121305320512043104210321087ba53b8a8b74075507451835062603232614031213053203210438132612130321087baa8b75074326140312130321087bab38774a5a8757483326121303210)) (.box (.close 57 0x312032858265537474837453652143104375407550626052514260323261425140312130652053205120431042103210407550747453506260323261403121305320431032104075507450626032326140312130321032612130321053b8326121303210b38774a574834381326121303210))))
+
+set_option maxHeartbeats 2000000 in
+theorem tree5395_checked : tree5395.withAngles (PackedGram.pattern 0x850001210002100290001001401004145)
+    (.signed 0x8de8f6d5744000006f453c00000000000000000000000000000000000000000000000000000000000000000000000000001859c7000001546ef000001342c70000000000000000000000000000000002ce31c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000000000000000000000000000000000000000000000000000000000000000000000000000000000000033aab000000000000000000000000000000000000000000000000000000000000122a81000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000191141000000000000000000000000000000000000000000000000000000000000000000000000000001c881c838c700000000000000000645490000000000008c8a4000000000000000000000000000000000000004c881c0000044881c00000000000818470000000000000000000000000000000001cc32c00000000000000000000000000000000000000000001438c70000000000000000000000000000000000000000000000000000000000000628890000000000000000000000000000000004cc20800000000000000001840080000000000041141148104000000000000000000000111141404504000000000004184700000122041000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,16,14,22,2⟩,⟨6,15,22,16,2⟩,⟨12,9,16,13,5⟩,⟨11,7,7,15,3⟩,⟨11,17,15,20,7⟩,⟨11,5,13,7,1⟩,⟨8,13,17,12,4⟩,⟨10,4,19,21,1⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [0, 10, 12], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 1⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .sector ⟨12, [4, 17, 19, 6], 3⟩,
+    .sector ⟨12, [17, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 21, 22], 1⟩,
+    .sector ⟨14, [6, 21, 22], 2⟩,
+    .sector ⟨16, [8, 22, 11, 13], 1⟩,
+    .sector ⟨16, [8, 22, 11, 13], 2⟩,
+    .sector ⟨16, [22, 11, 13, 8], 2⟩,
+    .sector ⟨16, [11, 13, 8, 22], 1⟩,
+    .sector ⟨18, [8, 13, 20], 1⟩,
+    .sector ⟨18, [8, 13, 20], 2⟩,
+    .sector ⟨20, [10, 18, 15, 23], 1⟩,
+    .sector ⟨20, [10, 18, 15, 23], 2⟩,
+    .sector ⟨20, [10, 18, 15, 23], 3⟩,
+    .sector ⟨20, [18, 15, 23, 10], 2⟩,
+    .sector ⟨22, [14, 21, 16], 2⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5395 : FaceCase 12 Order12.bounds tab12 where
+  index := 5395
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckI,cIJd,dKl,elFG,eGk,fjHL,hKi",12,0x850001210002100290001001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x110b38c26,0xefbc5236,0x645444,0x5c1a54,0xeacd865,0xd951e75,0x936084,0x8b2694,0x8de8a4,0xada0b4,0x5aae3,0x52ef3]⟩
+  orientation := .signed 0x8de8f6d5744000006f453c00000000000000000000000000000000000000000000000000000000000000000000000000001859c7000001546ef000001342c70000000000000000000000000000000002ce31c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000000000000000000000000000000000000000000000000000000000000000000000000000000000000033aab000000000000000000000000000000000000000000000000000000000000122a81000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000191141000000000000000000000000000000000000000000000000000000000000000000000000000001c881c838c700000000000000000645490000000000008c8a4000000000000000000000000000000000000004c881c0000044881c00000000000818470000000000000000000000000000000001cc32c00000000000000000000000000000000000000000001438c70000000000000000000000000000000000000000000000000000000000000628890000000000000000000000000000000004cc20800000000000000001840080000000000041141148104000000000000000000000111141404504000000000004184700000122041000000408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,16,14,22,2⟩,⟨6,15,22,16,2⟩,⟨12,9,16,13,5⟩,⟨11,7,7,15,3⟩,⟨11,17,15,20,7⟩,⟨11,5,13,7,1⟩,⟨8,13,17,12,4⟩,⟨10,4,19,21,1⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [0, 10, 12], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 1⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨6, [14, 2, 0, 12], 1⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨12, [4, 17, 19, 6], 2⟩,
+    .sector ⟨12, [4, 17, 19, 6], 3⟩,
+    .sector ⟨12, [17, 19, 6, 4], 2⟩,
+    .sector ⟨14, [6, 21, 22], 1⟩,
+    .sector ⟨14, [6, 21, 22], 2⟩,
+    .sector ⟨16, [8, 22, 11, 13], 1⟩,
+    .sector ⟨16, [8, 22, 11, 13], 2⟩,
+    .sector ⟨16, [22, 11, 13, 8], 2⟩,
+    .sector ⟨16, [11, 13, 8, 22], 1⟩,
+    .sector ⟨18, [8, 13, 20], 1⟩,
+    .sector ⟨18, [8, 13, 20], 2⟩,
+    .sector ⟨20, [10, 18, 15, 23], 1⟩,
+    .sector ⟨20, [10, 18, 15, 23], 2⟩,
+    .sector ⟨20, [10, 18, 15, 23], 3⟩,
+    .sector ⟨20, [18, 15, 23, 10], 2⟩,
+    .sector ⟨22, [14, 21, 16], 2⟩]
+  tree := tree5395
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5395_checked
+
+def tree5491 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.box (.close 16 0x98b69864864186b9815498645164514221303210429642956594956432612130)) (.box (.close 18 0x98b69864864186b981545164514221304295986495643261213032104296649565942130))) (.split (208221114021707) (.box (.split 17 0x86b98154516451422130321042959864956432612130321042966594326121303210 6 8 (-52557618646607) (.close 4 0x96b898b698648641) (.close 2 0x51848164))) (.split (208959985835573) (.box (.close 49 0x542040634253504353424031432132404230213053a74063a3424261403143217540324021303210504242613261403143212130431032104062603242613261213032105362326121303210a3b74296a4956495a295429565949564326121303210)) (.box (.close 53 0x924191b6b196b184914261302130b4966495815460436542b432b29142613261432132402130b19491424261326140314321324021303210406232614031432160324261213032104295956451645142436132612130321042966495429565949564b163326121303210))))
+
+set_option maxHeartbeats 2000000 in
+theorem tree5491_checked : tree5491.withAngles (PackedGram.pattern 0x284001210002100490001001401004145)
+    (.signed 0x2578340000027664400000112bb40000000000000000000000000005968a4000006f0434000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000000000000000000000000000000000000000000000000000000000000000000000000007d14f00000033aab0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154901000001911410000000000000000024901248104000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000044881c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000628890000000000000000000000000000000004cc20800000406608000000000000000000000041141000000000000000000000000000000000404504000000000004184700000122041500204408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,15,14,16,2⟩,⟨12,9,16,23,5⟩,⟨12,17,23,18,8⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨8,13,17,22,4⟩,⟨8,16,22,12,4⟩,⟨10,4,19,21,1⟩,⟨7,3,7,3,1⟩] : OrientationData 12).signs [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [0, 6, 8], 2⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [10, 12, 0], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨10, [4, 20, 17], 1⟩,
+    .sector ⟨12, [4, 22, 19, 6], 1⟩,
+    .sector ⟨12, [4, 22, 19, 6], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 3⟩,
+    .sector ⟨12, [22, 19, 6, 4], 2⟩,
+    .sector ⟨16, [8, 14, 11, 23], 1⟩,
+    .sector ⟨16, [8, 14, 11, 23], 2⟩,
+    .sector ⟨16, [14, 11, 23, 8], 2⟩,
+    .sector ⟨18, [8, 23, 13, 20], 1⟩,
+    .sector ⟨18, [8, 23, 13, 20], 2⟩,
+    .sector ⟨18, [8, 23, 13, 20], 3⟩,
+    .sector ⟨18, [23, 13, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 15], 1⟩,
+    .sector ⟨20, [10, 18, 15], 2⟩,
+    .sector ⟨22, [12, 17, 19], 1⟩] (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case5491 : FaceCase 12 Order12.bounds tab12 where
+  index := 5491
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckI,clJd,dKi,ehFL,eLGk,fjH,gIJ",12,0x284001210002100490001001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x8838c25,0x77c5235,0xcb45445,0xb85da55,0xeacd865,0xd951e75,0x95e084,0x8da694,0x8be8a4,0xaba0b4,0x4ecc3,0x5e4d3]⟩
+  orientation := .signed 0x2578340000027664400000112bb40000000000000000000000000005968a4000006f0434000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154904000000000000000000000000000000000000000000000000000000000000000000000000000007d14f00000033aab0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000154901000001911410000000000000000024901248104000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000044881c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000628890000000000000000000000000000000004cc20800000406608000000000000000000000041141000000000000000000000000000000000404504000000000004184700000122041500204408010000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,8,0⟩,⟨0,12,8,18,0⟩,⟨0,11,18,20,0⟩,⟨0,14,20,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨6,10,6,14,2⟩,⟨6,15,14,16,2⟩,⟨12,9,16,23,5⟩,⟨12,17,23,18,8⟩,⟨11,7,7,15,3⟩,⟨11,5,13,7,1⟩,⟨8,13,17,22,4⟩,⟨8,16,22,12,4⟩,⟨10,4,19,21,1⟩,⟨7,3,7,3,1⟩]
+  cuts := [.sector ⟨0, [2, 4, 6], 1⟩,
+    .sector ⟨2, [0, 6, 8], 2⟩,
+    .sector ⟨2, [6, 8, 0], 1⟩,
+    .sector ⟨4, [10, 12, 0], 1⟩,
+    .sector ⟨6, [0, 12, 14, 2], 2⟩,
+    .sector ⟨6, [12, 14, 2, 0], 2⟩,
+    .sector ⟨8, [2, 16, 18], 2⟩,
+    .sector ⟨10, [4, 20, 17], 1⟩,
+    .sector ⟨12, [4, 22, 19, 6], 1⟩,
+    .sector ⟨12, [4, 22, 19, 6], 2⟩,
+    .sector ⟨12, [4, 22, 19, 6], 3⟩,
+    .sector ⟨12, [22, 19, 6, 4], 2⟩,
+    .sector ⟨16, [8, 14, 11, 23], 1⟩,
+    .sector ⟨16, [8, 14, 11, 23], 2⟩,
+    .sector ⟨16, [14, 11, 23, 8], 2⟩,
+    .sector ⟨18, [8, 23, 13, 20], 1⟩,
+    .sector ⟨18, [8, 23, 13, 20], 2⟩,
+    .sector ⟨18, [8, 23, 13, 20], 3⟩,
+    .sector ⟨18, [23, 13, 20, 8], 2⟩,
+    .sector ⟨20, [10, 18, 15], 1⟩,
+    .sector ⟨20, [10, 18, 15], 2⟩,
+    .sector ⟨22, [12, 17, 19], 1⟩]
+  tree := tree5491
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5491_checked
+
+def tree5498 : CoherenceTree 12 := .split (206743370393976) (.split (205265626766245) (.split (204526754952379) (.split (204157319045446) (box5498_0) (box5498_1)) (.split (204896190859312) (box5498_2) (box5498_3))) (.split (206004498580110) (.split (205635062673177) (box5498_4) (box5498_5)) (.split (206373934487043) (box5498_6) (box5498_7)))) (.split (208221114021707) (.split (207482242207841) (.split (207112806300908) (box5498_8) (box5498_9)) (.split (207851678114774) (box5498_10) (box5498_11))) (.split (208959985835573) (.split (208590549928640) (box5498_12) (box5498_13)) (.split (209329421742506) (box5498_14) (box5498_15))))
+
+theorem tree5498_checked : tree5498.withAngles row5498Pattern row5498Orientation.signs row5498Cuts
+    (fun _ _ => false) Order12.bounds = true :=
+  (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5498_0_checked box5498_1_checked) (CoherenceTree.withAngles_split_of box5498_2_checked box5498_3_checked)) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5498_4_checked box5498_5_checked) (CoherenceTree.withAngles_split_of box5498_6_checked box5498_7_checked))) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5498_8_checked box5498_9_checked) (CoherenceTree.withAngles_split_of box5498_10_checked box5498_11_checked)) (CoherenceTree.withAngles_split_of (CoherenceTree.withAngles_split_of box5498_12_checked box5498_13_checked) (CoherenceTree.withAngles_split_of box5498_14_checked box5498_15_checked))))
+
+def case5498 : FaceCase 12 Order12.bounds tab12 where
+  index := 5498
+  code := ⟨"12 bcd,ade,afg,aghb,bij,ckI,cld,dKi,ehFL,eLk,fjH,gIJ",12,0x284001210000100490001001401004145,[0x1154920407,0x330804,0x8c03,0x1c613,0xd33aaca17,0x2b4e14,0x8838c25,0x77c5235,0xcb45445,0xb85da55,0x1d59d9866,0x1b7951e76,0x95e084,0x8da694,0x8be8a4,0xaba0b4]⟩
+  orientation := row5498Orientation
+  cuts := row5498Cuts
+  tree := tree5498
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree5498_checked
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

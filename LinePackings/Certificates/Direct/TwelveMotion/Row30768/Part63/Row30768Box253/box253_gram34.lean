@@ -1,0 +1,41 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part63.Row30768Box253.Bounds
+
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part63.Row30768Box253.Bounds
+
+/-! # Motion replay on coherence interval 253
+-/
+
+@[expose] public section
+namespace LinePackings.Certificates.Direct.TwelveMotion.Row30768
+open Census Census.PackedDisk RankThreeGram
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+
+private def box253_gram34_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box253_gram30_right.bind (run (encodedSigns sides) 32 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5a26471542154a89370828672b462a94287427642a542b890b5907590a6b852a842b7a8938672b462b062a94242b7a2b5b871b071b45176316431603197b0b250))).map Grid.toRows)
+private def box253_gram34_run0 : Option (Grid 12) := box253_gram34_run0Rows.map Grid.ofRows
+private theorem box253_gram34_run0_eq : (box253_gram30_right.bind (run (encodedSigns sides) 32 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5a26471542154a89370828672b462a94287427642a542b890b5907590a6b852a842b7a8938672b462b062a94242b7a2b5b871b071b45176316431603197b0b250)) = box253_gram34_run0 := by decide +kernel
+
+private def box253_gram34_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box253_gram34_run0.bind (run (encodedSigns sides) 32 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5))).map Grid.toRows)
+private def box253_gram34_run32 : Option (Grid 12) := box253_gram34_run32Rows.map Grid.ofRows
+private theorem box253_gram34_run32_eq : (box253_gram34_run0.bind (run (encodedSigns sides) 32 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5)) = box253_gram34_run32 := by decide +kernel
+
+private def box253_gram34_run64Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box253_gram34_run32.bind (run (encodedSigns sides) 12 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a542))).map Grid.toRows)
+private def box253_gram34_run64 : Option (Grid 12) := box253_gram34_run64Rows.map Grid.ofRows
+private theorem box253_gram34_run64_eq : (box253_gram34_run32.bind (run (encodedSigns sides) 12 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a542)) = box253_gram34_run64 := by decide +kernel
+
+private theorem box253_gram34_run : box253_gram30_right.bind (run (encodedSigns sides) 76 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5a26471542154a89370828672b462a94287427642a542b890b5907590a6b852a842b7a8938672b462b062a94242b7a2b5b871b071b45176316431603197b0b250) = box253_gram34_run64 :=
+  run_from_eq (encodedSigns sides) 32 44 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5a26471542154a89370828672b462a94287427642a542b890b5907590a6b852a842b7a8938672b462b062a94242b7a2b5b871b071b45176316431603197b0b250 box253_gram34_run0_eq (run_from_eq (encodedSigns sides) 32 12 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5 box253_gram34_run32_eq (box253_gram34_run64_eq))
+
+def box253_gram34 : Tree 12 := .close 76 0x6381b186b3a5b2a5a7b4a14376b28672b462b0528742a5427542b451504176316531843164316031403197b0b890b59043ba60b9a6b852a842b7b462b0527642a5429681b38173816381b871b07152a842b7b186a2b5b2a5a26471542154a89370828672b462a94287427642a542b890b5907590a6b852a842b7a8938672b462b062a94242b7a2b5b871b071b45176316431603197b0b250
+theorem box253_gram34_checked : box253_gram34.checkToFrom (encodedSigns sides) (finish box253Bounds) box253_gram30_right = true :=
+  Tree.checkToFrom_close_eq box253_gram34_run (by decide +kernel)
+
+end LinePackings.Certificates.Direct.TwelveMotion.Row30768

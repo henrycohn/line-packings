@@ -1,0 +1,37 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Geometry.Top30205.Part263.Row30205Box263.Bounds
+
+public import LinePackings.Certificates.Geometry.Top30205.Part263.Row30205Box263.Bounds
+
+/-! # Gram and frame checks on coherence interval 263
+-/
+
+@[expose] public section
+namespace LinePackings.Certificates.Geometry.Top30205
+open RankThreeGram Census Census.PackedDisk
+open Schur.Orientations
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+
+private def box263_gram30_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box263_gram29_left.bind (run signs 32 0x20b772b5b2757063765370b260b2658272b0b2a082a0ba7085b682b6a0b6b296a28672b5a894708386737063765360b265829862b0628062a051a9b0ba708210a9b698b685b692b682b681b621b6b296b096ba86a586b286b175a89476b37083867370637653715361536582a0729052a051a970983082303120))).map Grid.toRows)
+private def box263_gram30_run0 : Option (Grid 12) := box263_gram30_run0Rows.map Grid.ofRows
+private theorem box263_gram30_run0_eq : (box263_gram29_left.bind (run signs 32 0x20b772b5b2757063765370b260b2658272b0b2a082a0ba7085b682b6a0b6b296a28672b5a894708386737063765360b265829862b0628062a051a9b0ba708210a9b698b685b692b682b681b621b6b296b096ba86a586b286b175a89476b37083867370637653715361536582a0729052a051a970983082303120)) = box263_gram30_run0 := by decide +kernel
+
+private def box263_gram30_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box263_gram30_run0.bind (run signs 29 0x20b772b5b2757063765370b260b2658272b0b2a082a0ba7085b682b6a0b6b296a28672b5a894708386737063765360b265829862b0628062a051))).map Grid.toRows)
+private def box263_gram30_run32 : Option (Grid 12) := box263_gram30_run32Rows.map Grid.ofRows
+private theorem box263_gram30_run32_eq : (box263_gram30_run0.bind (run signs 29 0x20b772b5b2757063765370b260b2658272b0b2a082a0ba7085b682b6a0b6b296a28672b5a894708386737063765360b265829862b0628062a051)) = box263_gram30_run32 := by decide +kernel
+
+private theorem box263_gram30_run : box263_gram29_left.bind (run signs 61 0x20b772b5b2757063765370b260b2658272b0b2a082a0ba7085b682b6a0b6b296a28672b5a894708386737063765360b265829862b0628062a051a9b0ba708210a9b698b685b692b682b681b621b6b296b096ba86a586b286b175a89476b37083867370637653715361536582a0729052a051a970983082303120) = box263_gram30_run32 :=
+  run_from_eq signs 32 29 0x20b772b5b2757063765370b260b2658272b0b2a082a0ba7085b682b6a0b6b296a28672b5a894708386737063765360b265829862b0628062a051a9b0ba708210a9b698b685b692b682b681b621b6b296b096ba86a586b286b175a89476b37083867370637653715361536582a0729052a051a970983082303120 box263_gram30_run0_eq (box263_gram30_run32_eq)
+
+def box263_gram30 : Tree 12 := .close 61 0x20b772b5b2757063765370b260b2658272b0b2a082a0ba7085b682b6a0b6b296a28672b5a894708386737063765360b265829862b0628062a051a9b0ba708210a9b698b685b692b682b681b621b6b296b096ba86a586b286b175a89476b37083867370637653715361536582a0729052a051a970983082303120
+theorem box263_gram30_checked : box263_gram30.checkToFrom signs ((TwelveFrame.finish placements) bounds263) box263_gram29_left = true :=
+  Tree.checkToFrom_close_eq box263_gram30_run (by decide +kernel)
+
+end LinePackings.Certificates.Geometry.Top30205

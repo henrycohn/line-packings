@@ -1,0 +1,207 @@
+module
+
+public import LinePackings.Certificates.Geometry.SphericalStressBank
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes0
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes1
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes2
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes3
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes4
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes5
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes6
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes7
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes8
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes9
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes10
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes11
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes12
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes13
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes14
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes15
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes16
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes17
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes18
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes19
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes20
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes21
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes22
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes23
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes24
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes25
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes26
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes27
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes28
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes29
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes30
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes31
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes32
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes33
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes34
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes35
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes36
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes37
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes38
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes39
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes40
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes41
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes42
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes43
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes44
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes45
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes46
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes47
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes48
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes49
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes50
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes51
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes52
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes53
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes54
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes55
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes56
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes57
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes58
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes59
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes60
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes61
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes62
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes63
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes64
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes65
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes66
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes67
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes68
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes69
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes70
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes71
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes72
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes73
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes74
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes75
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes76
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes77
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes78
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes79
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes80
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes81
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes82
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes83
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes84
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes85
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes86
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes87
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes88
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes89
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes90
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes91
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes92
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes93
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes94
+public import LinePackings.Certificates.Geometry.SchurCases.Order10.Routes95
+
+/-! # The fully routed Schur stress rows for 10 lines
+The generic theorem
+`impossible_of_covered` applies to membership in this bank. -/
+
+@[expose] public section
+namespace LinePackings.Certificates.Schur.Cases.Order10
+open Census.PackedDisk
+
+noncomputable def bank : List (Bank 10 tab10) := [
+  ⟨Block0.rows, Block0.checked, Routes0.accepted⟩,
+  ⟨Block1.rows, Block1.checked, Routes1.accepted⟩,
+  ⟨Block2.rows, Block2.checked, Routes2.accepted⟩,
+  ⟨Block3.rows, Block3.checked, Routes3.accepted⟩,
+  ⟨Block4.rows, Block4.checked, Routes4.accepted⟩,
+  ⟨Block5.rows, Block5.checked, Routes5.accepted⟩,
+  ⟨Block6.rows, Block6.checked, Routes6.accepted⟩,
+  ⟨Block7.rows, Block7.checked, Routes7.accepted⟩,
+  ⟨Block8.rows, Block8.checked, Routes8.accepted⟩,
+  ⟨Block9.rows, Block9.checked, Routes9.accepted⟩,
+  ⟨Block10.rows, Block10.checked, Routes10.accepted⟩,
+  ⟨Block11.rows, Block11.checked, Routes11.accepted⟩,
+  ⟨Block12.rows, Block12.checked, Routes12.accepted⟩,
+  ⟨Block13.rows, Block13.checked, Routes13.accepted⟩,
+  ⟨Block14.rows, Block14.checked, Routes14.accepted⟩,
+  ⟨Block15.rows, Block15.checked, Routes15.accepted⟩,
+  ⟨Block16.rows, Block16.checked, Routes16.accepted⟩,
+  ⟨Block17.rows, Block17.checked, Routes17.accepted⟩,
+  ⟨Block18.rows, Block18.checked, Routes18.accepted⟩,
+  ⟨Block19.rows, Block19.checked, Routes19.accepted⟩,
+  ⟨Block20.rows, Block20.checked, Routes20.accepted⟩,
+  ⟨Block21.rows, Block21.checked, Routes21.accepted⟩,
+  ⟨Block22.rows, Block22.checked, Routes22.accepted⟩,
+  ⟨Block23.rows, Block23.checked, Routes23.accepted⟩,
+  ⟨Block24.rows, Block24.checked, Routes24.accepted⟩,
+  ⟨Block25.rows, Block25.checked, Routes25.accepted⟩,
+  ⟨Block26.rows, Block26.checked, Routes26.accepted⟩,
+  ⟨Block27.rows, Block27.checked, Routes27.accepted⟩,
+  ⟨Block28.rows, Block28.checked, Routes28.accepted⟩,
+  ⟨Block29.rows, Block29.checked, Routes29.accepted⟩,
+  ⟨Block30.rows, Block30.checked, Routes30.accepted⟩,
+  ⟨Block31.rows, Block31.checked, Routes31.accepted⟩,
+  ⟨Block32.rows, Block32.checked, Routes32.accepted⟩,
+  ⟨Block33.rows, Block33.checked, Routes33.accepted⟩,
+  ⟨Block34.rows, Block34.checked, Routes34.accepted⟩,
+  ⟨Block35.rows, Block35.checked, Routes35.accepted⟩,
+  ⟨Block36.rows, Block36.checked, Routes36.accepted⟩,
+  ⟨Block37.rows, Block37.checked, Routes37.accepted⟩,
+  ⟨Block38.rows, Block38.checked, Routes38.accepted⟩,
+  ⟨Block39.rows, Block39.checked, Routes39.accepted⟩,
+  ⟨Block40.rows, Block40.checked, Routes40.accepted⟩,
+  ⟨Block41.rows, Block41.checked, Routes41.accepted⟩,
+  ⟨Block42.rows, Block42.checked, Routes42.accepted⟩,
+  ⟨Block43.rows, Block43.checked, Routes43.accepted⟩,
+  ⟨Block44.rows, Block44.checked, Routes44.accepted⟩,
+  ⟨Block45.rows, Block45.checked, Routes45.accepted⟩,
+  ⟨Block46.rows, Block46.checked, Routes46.accepted⟩,
+  ⟨Block47.rows, Block47.checked, Routes47.accepted⟩,
+  ⟨Block48.rows, Block48.checked, Routes48.accepted⟩,
+  ⟨Block49.rows, Block49.checked, Routes49.accepted⟩,
+  ⟨Block50.rows, Block50.checked, Routes50.accepted⟩,
+  ⟨Block51.rows, Block51.checked, Routes51.accepted⟩,
+  ⟨Block52.rows, Block52.checked, Routes52.accepted⟩,
+  ⟨Block53.rows, Block53.checked, Routes53.accepted⟩,
+  ⟨Block54.rows, Block54.checked, Routes54.accepted⟩,
+  ⟨Block55.rows, Block55.checked, Routes55.accepted⟩,
+  ⟨Block56.rows, Block56.checked, Routes56.accepted⟩,
+  ⟨Block57.rows, Block57.checked, Routes57.accepted⟩,
+  ⟨Block58.rows, Block58.checked, Routes58.accepted⟩,
+  ⟨Block59.rows, Block59.checked, Routes59.accepted⟩,
+  ⟨Block60.rows, Block60.checked, Routes60.accepted⟩,
+  ⟨Block61.rows, Block61.checked, Routes61.accepted⟩,
+  ⟨Block62.rows, Block62.checked, Routes62.accepted⟩,
+  ⟨Block63.rows, Block63.checked, Routes63.accepted⟩,
+  ⟨Block64.rows, Block64.checked, Routes64.accepted⟩,
+  ⟨Block65.rows, Block65.checked, Routes65.accepted⟩,
+  ⟨Block66.rows, Block66.checked, Routes66.accepted⟩,
+  ⟨Block67.rows, Block67.checked, Routes67.accepted⟩,
+  ⟨Block68.rows, Block68.checked, Routes68.accepted⟩,
+  ⟨Block69.rows, Block69.checked, Routes69.accepted⟩,
+  ⟨Block70.rows, Block70.checked, Routes70.accepted⟩,
+  ⟨Block71.rows, Block71.checked, Routes71.accepted⟩,
+  ⟨Block72.rows, Block72.checked, Routes72.accepted⟩,
+  ⟨Block73.rows, Block73.checked, Routes73.accepted⟩,
+  ⟨Block74.rows, Block74.checked, Routes74.accepted⟩,
+  ⟨Block75.rows, Block75.checked, Routes75.accepted⟩,
+  ⟨Block76.rows, Block76.checked, Routes76.accepted⟩,
+  ⟨Block77.rows, Block77.checked, Routes77.accepted⟩,
+  ⟨Block78.rows, Block78.checked, Routes78.accepted⟩,
+  ⟨Block79.rows, Block79.checked, Routes79.accepted⟩,
+  ⟨Block80.rows, Block80.checked, Routes80.accepted⟩,
+  ⟨Block81.rows, Block81.checked, Routes81.accepted⟩,
+  ⟨Block82.rows, Block82.checked, Routes82.accepted⟩,
+  ⟨Block83.rows, Block83.checked, Routes83.accepted⟩,
+  ⟨Block84.rows, Block84.checked, Routes84.accepted⟩,
+  ⟨Block85.rows, Block85.checked, Routes85.accepted⟩,
+  ⟨Block86.rows, Block86.checked, Routes86.accepted⟩,
+  ⟨Block87.rows, Block87.checked, Routes87.accepted⟩,
+  ⟨Block88.rows, Block88.checked, Routes88.accepted⟩,
+  ⟨Block89.rows, Block89.checked, Routes89.accepted⟩,
+  ⟨Block90.rows, Block90.checked, Routes90.accepted⟩,
+  ⟨Block91.rows, Block91.checked, Routes91.accepted⟩,
+  ⟨Block92.rows, Block92.checked, Routes92.accepted⟩,
+  ⟨Block93.rows, Block93.checked, Routes93.accepted⟩,
+  ⟨Block94.rows, Block94.checked, Routes94.accepted⟩,
+  ⟨Block95.rows, Block95.checked, Routes95.accepted⟩]
+
+end LinePackings.Certificates.Schur.Cases.Order10

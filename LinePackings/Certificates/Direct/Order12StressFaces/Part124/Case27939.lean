@@ -1,0 +1,48 @@
+module
+
+public import LinePackings.Certificates.Direct.FaceCases
+public import LinePackings.Certificates.Direct.Order12.Bank
+public import LinePackings.Census.PackedDisk.Tables.Order12
+
+/-! # Ordered-face row 27939
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+def row27939Code : RotationCode := ⟨"12 bcd,adef,agh,aijb,bkH,blg,cfKh,cgKEi,dhL,dLk,ejGH,fIJ",12,0x281001284000040404048410400404145,[0x4628405,0x6838805,0x8c03,0x1c613,0x35b4a15,0x57c4e15,0x8a48c25,0x1568bd026,0x79d5235,0x12e85d636,0x39843,0x35e53,0x95e064,0x8da674,0x3e883,0x55c93,0xcaceca5,0x17951ab5,0x3aac3,0x51ed3]⟩
+
+def row27939Orientation : OrientationData 12 := .signed 0x1f443c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000022f4200000000000000000000000000000000000000000000000000000000000000000000000022252000000000000000006281200000000000000000000000000000000000000000000000000000000000000000000000014f4200000000000078948000000000000000017a048000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000148120000000000000000000000000000000000000000000000000000000000000000000000000000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,7,2,10,0⟩,⟨0,16,10,12,0⟩,⟨0,10,12,4,0⟩,⟨0,1,4,0,2⟩,⟨2,6,6,2,0⟩,⟨7,14,8,15,2⟩,⟨7,5,15,17,1⟩,⟨7,13,17,22,2⟩,⟨16,8,19,21,3⟩,⟨16,18,21,12,10⟩,⟨1,9,14,16,0⟩,⟨1,12,16,6,0⟩,⟨6,17,18,20,2⟩,⟨14,19,20,15,8⟩,⟨5,3,1,7,3⟩,⟨5,11,15,5,1⟩,⟨5,4,5,1,3⟩,⟨8,15,9,21,3⟩]
+
+def row27939Cuts : List (AngleCut 12) := [.sector ⟨0, [4, 6, 2], 1⟩,
+    .sector ⟨6, [16, 18, 2, 0], 2⟩,
+    .sector ⟨8, [2, 20, 15], 1⟩,
+    .sector ⟨8, [2, 20, 15], 2⟩,
+    .sector ⟨12, [10, 21, 14, 4], 2⟩,
+    .sector ⟨14, [4, 12, 21, 9, 16], 4⟩,
+    .sector ⟨14, [21, 9, 16, 4, 12], 2⟩,
+    .sector ⟨14, [9, 16, 4, 12, 21], 1⟩,
+    .sector ⟨22, [10, 17, 19], 1⟩,
+    .fan ⟨14,4,12,21⟩]
+
+def tree27939 : CoherenceTree 12 := .box (.close 13 0xa2818231a8212130321021a8a174817471545481547121303210)
+
+set_option maxHeartbeats 2000000 in
+theorem tree27939_checked : tree27939.withAngles (PackedGram.pattern row27939Code.edges)
+    (row27939Orientation : OrientationData 12).signs row27939Cuts (fun _ _ => false)
+    Order12.bounds = true := by decide +kernel
+
+def case27939 : FaceCase 12 Order12.bounds tab12 where
+  index := 27939
+  code := row27939Code
+  orientation := row27939Orientation
+  cuts := row27939Cuts
+  tree := tree27939
+  rotationVerified := by decide +kernel
+  signsValid := by decide +kernel
+  cutsValid := by decide +kernel
+  checked := tree27939_checked
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

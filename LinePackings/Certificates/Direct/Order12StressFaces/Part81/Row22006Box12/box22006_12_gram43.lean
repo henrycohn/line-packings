@@ -1,0 +1,32 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Direct.Order12StressFaces.Part81.Row22006Box12.Bounds
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part81.Row22006Box12.Bounds
+
+/-! # Gram checks for row 22006 on coherence interval 12
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+private def box22006_12_gram43_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22006_12_gram3_right.bind (run row22006Orientation.signs 2 0xa7b8a8b7))).map Grid.toRows)
+private def box22006_12_gram43_run0 : Option (Grid 12) := box22006_12_gram43_run0Rows.map Grid.ofRows
+private theorem box22006_12_gram43_run0_eq : (box22006_12_gram3_right.bind (run row22006Orientation.signs 2 0xa7b8a8b7)) = box22006_12_gram43_run0 := by decide +kernel
+
+private theorem box22006_12_gram43_run : box22006_12_gram3_right.bind (run row22006Orientation.signs 2 0xa7b8a8b7) = box22006_12_gram43_run0 :=
+  box22006_12_gram43_run0_eq
+
+def box22006_12_gram43 : Tree 12 := .close 2 0xa7b8a8b7
+theorem box22006_12_gram43_checked : box22006_12_gram43.checkToFrom row22006Orientation.signs (fun _ => false) box22006_12_gram3_right = true :=
+  Tree.checkToFrom_close_eq box22006_12_gram43_run (by decide +kernel)
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

@@ -1,0 +1,28 @@
+module
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part19.Row10458Box10.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part19.Row10458Box10.box10458_10_gram1
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part19.Row10458Box10.box10458_10_gram12
+
+/-! # Gram checks for row 10458 on coherence interval 10
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+def box10458_10_gram0 : Tree 12 := .split 11 0x429692767692427121309276327086bab4a842976372 3 9 (-125259490421124) box10458_10_gram1 box10458_10_gram12
+private theorem box10458_10_gram0_checked : box10458_10_gram0.checkToFrom row10458Orientation.signs (fun _ => false) box10458_10_start = true :=
+  Tree.checkToFrom_split_eq box10458_10_gram0_run box10458_10_gram0_left_eq box10458_10_gram0_right_eq box10458_10_gram1_checked box10458_10_gram12_checked
+
+def box10458_10 : CoherenceTree 12 := .box box10458_10_gram0
+
+theorem box10458_10_checked : box10458_10.withAngles row10458Pattern row10458Orientation.signs row10458Cuts
+    (fun _ _ => false) (208221114021707, 208590549928640) = true :=
+  CoherenceTree.withAngles_box_of_eq (p := row10458Pattern) (s := row10458Orientation.signs) (cuts := row10458Cuts)
+    (finish := (fun _ _ => false)) (b := (208221114021707, 208590549928640)) (t := box10458_10_gram0)
+    box10458_10_start_eq box10458_10_gram0_checked
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

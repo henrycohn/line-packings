@@ -1,0 +1,72 @@
+module
+
+public import LinePackings.DimensionThree.Nine.HoleCover.Data
+public import LinePackings.Geometry.Spherical.ProjectiveCubeParts
+
+/-! # Checked cell pairs for the common heptagonal core -/
+
+@[expose] public section
+namespace LinePackings.NineHoleCover.Block49
+open ProjectiveCube
+
+def parts196 : List Part := [
+  ⟨⟨1,(140737488355328,149533581377536),(-52776558133248,-35184372088832)⟩,⟨2,(-35184372088832,-17592186044416),(-228698418577408,-211106232532992)⟩,14,0x998b31bffffccc5996cfacc677fffffccb67d6effffffffff3319f31be637ffff998cf998cfb9dfffccc67ddfffccef99dffffffffccb31bff598dffffe6598c677feefb9dfffcc677ddf77dceffffffaccef99dfffffff98c6f98dff98df77fff319df33bff77dcefbbfffffff62d6cfaddffad9f5bbfffad9f5bbff5b3eeffffffb16efffec5ad9f5bbff73bff5b3eb77feefffff62ddffffec67d8cfbbeefb19f77ddffbbff633eeffd8cfb9df77fec67ddffffeb31beefb9dffbbee77ddf77fff5bbff5bbeb77fff5b9df77feb77feb77ddfffdcefbbeefb9df77ddffffff⟩,
+  ⟨⟨1,(149533581377536,158329674399744),(-52776558133248,-35184372088832)⟩,⟨2,(-35184372088832,-17592186044416),(-228698418577408,-211106232532992)⟩,12,0x2637cc6ffcc6f98dfffd8b31bfffb16b67d6effd6cfbbff5b3eb77feeffffffb1665b3eb77fff32d9f5bbfffffff62d6cfbbeefad9f77ddfffffffb19f31be637fff633ee77ddf77ddfffd8cf998cfbbff33bff33beefffec67dceffffffacc6ffd6637fff5b9df77ddf77feb77fff599cefbbff339dffffeb33be677ffffaddf5bbffffcc6fbbe637ddffb9df77fe677ddf77dceffddffffff⟩,
+  ⟨⟨1,(140737488355328,158329674399744),(-52776558133248,-35184372088832)⟩,⟨2,(-17592186044416,0),(-246290604621824,-211106232532992)⟩,10,0x2c633ff6319fffd8c67fec633ffffd8c31bfffb18c633ff63bff6319ffbbfffffec6198c67fff3318cfffffffd8c63beefbbfffffff⟩,
+  ⟨⟨1,(158329674399744,175921860444160),(-70368744177664,-52776558133248)⟩,⟨2,(-35184372088832,0),(-246290604621824,-211106232532992)⟩,15,0xb18cffd8c67fff6319ffb18cfffff630cc77fec77ddffffec63bfffb18c77ddf77fff631dffffff3316677d6cfbbeeffffffb16632d9f77fffffd8b77ffff998cfb9dfffd8cf98ceffddffb19f77ffff996efaddfffd6633bfffaddffaddf77fff33bee77ddf77ffffb16effd8effd8b77feeffd8cfbbeefbbff73beefbbeefffec599df5b3eefbbffffd8b77fff62dcefbbeefffec5bbffffd8cfb9dffb19f77fec67dceffddfffd6efaddffaddf77feb77d6effddffb9df77ddfffd8efbbee77feefb9dffffe677dcefbbeeffccefbbff73bff73beeffdcefbbeefbbee77feefffff⟩,
+  ⟨⟨1,(158329674399744,175921860444160),(-52776558133248,-35184372088832)⟩,⟨2,(-35184372088832,0),(-246290604621824,-211106232532992)⟩,15,0x998c67fff3318cfffff3318637ffff998c3198effffffffff318df31bff31be637ffff98c662cc65b3eeffffffffe63319f319dffbbfffffe632cc677fff5bbffffcc673beeffffffffe631be637fe637cc6fffff318ce77ddfffcc677fff319dffbbfffffff⟩,
+  ⟨⟨1,(140737488355328,175921860444160),(-35184372088832,0)⟩,⟨2,(-70368744177664,0),(-281474976710656,-211106232532992)⟩,8,0x98c637cc6ffcc6f98dffffff318c6f98dff98df31bfffffff318c6f98dff98df31bfffffe6318df31bff31be637ffffffff⟩,
+  ⟨⟨1,(175921860444160,211106232532992),(-70368744177664,-35184372088832)⟩,⟨2,(-70368744177664,-35184372088832),(-281474976710656,-211106232532992)⟩,14,0x98c637cc6ffcc6fbbfff98ce77ddff99dff99df77fe677ddf77ffff98c6fbbee77fff339df77ffff99cefbbff339df77fff33be677fffffcc6f98dff98df31bfff98df31bff31be637fff73beefbbee77feefb9dfffcce77ddff99cefbbfff99df33bfff99df33bff77fee77ddfffcc6fbbee77feefb9df77ddfffcc6fbbee77feefb9df77ddffb9dffffff319df33bff33beeffdcefffe637cc6ffcc6f98dfffdcefbbeefb9dffffff⟩,
+  ⟨⟨1,(175921860444160,211106232532992),(-70368744177664,-35184372088832)⟩,⟨2,(-35184372088832,0),(-281474976710656,-246290604621824)⟩,12,0x98cc31be637ffff998663bff33bff33beeffffff998cf98df77fff3319f73bfffffe631be637fee77fff319df77ddf77fff339df77fe677fffffcc6f98dff98df31bfffb0c6f98dfffd8c77ddf77ddfffd8663bff33bff33beefffec73bffffd8cf98df77fec67ddffb19f73bff633eefffff31beefb9dffb9df77fee77ddf77fee77ddf77ddffffff⟩]
+
+set_option maxRecDepth 30000 in
+theorem checked196 : parts196.all (Part.check table) = true := by decide +kernel
+
+def group196 : PartGroup table := ⟨parts196,checked196⟩
+
+def parts197 : List Part := [
+  ⟨⟨1,(175921860444160,193514046488576),(-70368744177664,-52776558133248)⟩,⟨2,(-35184372088832,-17592186044416),(-246290604621824,-228698418577408)⟩,10,0x98df31bff31be637fff31beefb9dffbbee77ddf77fee77ddffb9dfffcc637ddf73bfff99cefbbfff99df33bfff99df33bff77fee77ddf77dcefffff⟩,
+  ⟨⟨1,(175921860444160,193514046488576),(-70368744177664,-52776558133248)⟩,⟨2,(-35184372088832,-17592186044416),(-228698418577408,-211106232532992)⟩,13,0x98df31bff31be637fff62cc6fffec5ad9f77ddf77ffffb1665b3eeffccefffff62ddffffec67cc6f98dfffd8cfb9dfffd8cf99df77ddffb19f77ffffacc6ffd6effd6efbbff5b9dffaddffaddf77fff73beefbbee77ddf77fffffccc598dffffe662ccb67ddff99dfffffff998cf98df31bffffccc67ccefbbeeffffff996637feb77fff32ccefbbff5bbffffcc637ddf77fe673beeffffffb16b67ddf77dcefffff62ddfffd8b77fec5bbffffd8cfb9dffb19f77fec67ddf77fff5bbeb77feefaddf77ddffb9dffffff⟩,
+  ⟨⟨1,(175921860444160,193514046488576),(-70368744177664,-52776558133248)⟩,⟨2,(-17592186044416,0),(-246290604621824,-211106232532992)⟩,10,0x2c633ff6319fffd8c67fec633ffffd8c31bfffb18c633ff63bff63beeffffffb1866319fffccc77fffffd8c63beefbbfffffff⟩,
+  ⟨⟨1,(175921860444160,193514046488576),(-52776558133248,-35184372088832)⟩,⟨2,(-35184372088832,0),(-246290604621824,-211106232532992)⟩,4,0x98df31bff31be637fff⟩,
+  ⟨⟨1,(193514046488576,211106232532992),(-70368744177664,-35184372088832)⟩,⟨2,(-35184372088832,0),(-246290604621824,-211106232532992)⟩,16,0x98cc633fff998c67ffff998c31bffffccc6198c67fff3318cfffffffffff98c6f98dff98df31bffffcc662cc6fffff331665b3eeffccefffffffccc67cc6f98dffffe6633e677ddf77fffffccb31bff5bbfff996efaddffffe673beeffcce77ffffffff318df31bff31be637ffff98c637ddf73bfff99cefbbfff99df33bfff99df33bff77ffffffff⟩,
+  ⟨⟨1,(175921860444160,211106232532992),(-35184372088832,0)⟩,⟨2,(-70368744177664,0),(-281474976710656,-211106232532992)⟩,1,0x26⟩,
+  ⟨⟨1,(140737488355328,175921860444160),(-70368744177664,0)⟩,⟨2,(-70368744177664,0),(-211106232532992,-140737488355328)⟩,17,0xad6632cc6ffd6637ffffffff5ad665acc6fffff32d6632d6efffffffffffaccb31bff598dffffe6598cefffeb319dfffffffffeb5accefaddf77ffffad6efffeb5addf77dcefffff5addffffff5adceffd6effd6efbbff5bbeb77fee77ffffffeb5acc6fffeb5ad6effd6effd6b77feb77ffffffeb5996b31bffffccb5b9dffffffffd6b5addffbbeb5bbff77ffffffff5acc6ffd6637fff5addf77ddf5bbeefbbfffadcefffff5996efaddfffccb77d6effffffacce77ddff99ceffffffadcefbbee77fff5bbfffffff5ad6effd6b77fff5addffaddffffeb5bbeb77feefaddf77ddfffffffffff⟩,
+  ⟨⟨1,(175921860444160,211106232532992),(-70368744177664,0)⟩,⟨2,(-70368744177664,0),(-211106232532992,-140737488355328)⟩,15,0x265accb32d6637ffff996b32ddff99dffffffffd66598dffaddfffccb73bff5bbffffffffacc6ffd6637fff5ad6637fff5ad6efbbee77fffffd6b32ddff996effffffad6effffffad6637feb31bfffaddf5bbfffaccef99dfffd6effd6efbbffffffffffff⟩]
+
+set_option maxRecDepth 30000 in
+theorem checked197 : parts197.all (Part.check table) = true := by decide +kernel
+
+def group197 : PartGroup table := ⟨parts197,checked197⟩
+
+def parts198 : List Part := [
+  ⟨⟨1,(211106232532992,281474976710656),(-140737488355328,-70368744177664)⟩,⟨2,(-140737488355328,-70368744177664),(-281474976710656,-211106232532992)⟩,11,0x98df31bff31beeffdcefbbeeffccef99dffb9dffb9dffb9df77fff31beefb9dffb9dffb9df77ddfffdcefbbeefb9df77fee77fff73beefb9dffb9dffb9dfffccefbbeefb9dffb9dffb9df77ddffb9df77dcefffee77ddf77fee77dcefffff⟩,
+  ⟨⟨1,(211106232532992,281474976710656),(-140737488355328,-70368744177664)⟩,⟨2,(-140737488355328,-70368744177664),(-211106232532992,-140737488355328)⟩,13,0x2b598dff98df31bfffadcefbbeefb9df77fff73beefbbfffacce77ddff99cefbbffffccb77fe677fe677ddfffd6e77fee77fffffd6b31bfffad6efffeb5b9dfffd6b77ffff98df77dceffdcefbbff73beefb9dffb9dffffff5addf73bff73bff5bbeefbbfffaddf77d6efbbff73beefffff5accefb9df77ddfffccefaddf77fee77fff5bbee77fff5b9df77dcefffeb77ddf73bff77feb77dceffffffad6e77fff5addfffd6b77feb5bbffffdcefbbee77fee77ddf77ffffad6efbbeefb9df77fff5bbeefaddf77feefffff⟩,
+  ⟨⟨1,(211106232532992,246290604621824),(-140737488355328,-105553116266496)⟩,⟨2,(-70368744177664,0),(-281474976710656,-211106232532992)⟩,14,0xb18cffd8c67fff6319ffb18cfffff631dffb18efffec63bff63bffffd8efbbeefbbeefb9df77fee77ddf77fee77ddf77fff6319ffb1dffb1df77fec77ddf77fee77fff6319ffb1dffb18cffd8efffec77ddf73bfffb9df77ddffb9df77ddf73bffffd8efb1dffb1df77fec67ddf77ddffb9dffb9df77fee77ddf73bffffdcefbbeefb9df77ddffb9df77fff⟩,
+  ⟨⟨1,(211106232532992,246290604621824),(-105553116266496,-70368744177664)⟩,⟨2,(-70368744177664,-35184372088832),(-281474976710656,-211106232532992)⟩,15,0x26319df77dcefffe673beefffe673bff33bfff99df33bff77fff31be637fe637cc6fffe637ddf73bff73bff73beefbbff73beeffdcefffff319df77ddf73bfff98df31bff73bff73beefffff339df77fe637ddf77ddff99df73bffffdcefbbeefbbee77fee77ddffb9df77ddffb9df77ddffb9dfffcc673beefffe633bfff98ceffddffb9df77ddf77dcefffe673bff73beefbbff33beeffdceffdcefbbfff99df77dceffddf73beefbbfffb9df77ddf73beeffddffb9df77ddf77dcefffff339dffb9df77ddff99df77fee77fee77ddffb9df77ddf73bff73beefffff⟩,
+  ⟨⟨1,(211106232532992,228698418577408),(-105553116266496,-70368744177664)⟩,⟨2,(-35184372088832,0),(-281474976710656,-246290604621824)⟩,12,0x2c3198c77ffff98cc77fffffd8c63bff63bff63beeffd8efbbeefffff6198effd8c77fec77fff33bec77ddffffec73beefbbffffd8cf98ceffccefffec67dcefffec67ccefbbeeffd8cfbbffffcc677fe677fee77fee77ddff99df77ddf73bff73bfffb9df77ddf73beefffff639dffb1dffb1df77fec67ddf77dcefffee77ddf77fff⟩,
+  ⟨⟨1,(228698418577408,246290604621824),(-105553116266496,-70368744177664)⟩,⟨2,(-35184372088832,0),(-281474976710656,-246290604621824)⟩,14,0x266198c319dffffff3318efffff330cefbbfff998e77ffffffff618df31bfffb18c31bfffb18efffec63bff63bfffb1ceffd8effd8efbbfffffff3319f3319f77fe6633eefffe673beeffcceffffffb19f31be637fff633ec67ddf77dceffddffffff318cefbbeeffcce77ddfffccef99dfffccefbbeefffe637cc6ffcc6f98dfffdcefbbeefb9dffbbee77ffff98cefbbeefbbff31be637fee77fee77ddffffff6318effd8effd8c77fec77fff63beefb1df77ffffb1cefbbeefffec63beefb9dffbbff639dffffec67dcefbbeeffd8cfb9dfffd8cfb9dffb19f77ffffb9df77ddf77dceffdcefbbeeffdcefbbeefffff⟩,
+  ⟨⟨1,(211106232532992,228698418577408),(-105553116266496,-87960930222080)⟩,⟨2,(-35184372088832,0),(-246290604621824,-211106232532992)⟩,11,0x2c633ff6319fffd8c67fec633ffffd8c63beefbbfffb18efffec63bff63bffffd8b77fec77fec5bbff63bfffb19f77ddf73bfffb9df77ddffb9df77ddffb1df77dceffddf73bff73beefffee77ddf77dcefbbeefffff⟩,
+  ⟨⟨1,(211106232532992,228698418577408),(-87960930222080,-70368744177664)⟩,⟨2,(-35184372088832,-17592186044416),(-246290604621824,-228698418577408)⟩,12,0x26318df31bff31beefffff319cefbbffffcc673bfff98cefffff33bec77ddff99df77fee77fee77ddffb9df77ddf77fee77ddf77ddffb9dfffcc677cceffddf73bfff98df31bff31beeffdcefbbfff99cefbbff73beefbbfff99df73bff77fee77ddf77ddf77dcefffff⟩]
+
+set_option maxRecDepth 30000 in
+theorem checked198 : parts198.all (Part.check table) = true := by decide +kernel
+
+def group198 : PartGroup table := ⟨parts198,checked198⟩
+
+def parts199 : List Part := [
+  ⟨⟨1,(211106232532992,219902325555200),(-87960930222080,-70368744177664)⟩,⟨2,(-35184372088832,-17592186044416),(-228698418577408,-211106232532992)⟩,12,0x998b32d9f5bbfff996cfbbfffffff62cc6fffec5ad9f5bbff5b3eeffd6cfbbeefffffffccc67cce77fe677fe677ddffffec67cc6f98dfffd8cfb9df77ddffffff32ccef99dfffd6efffeb31bff598dfffd6efaddffffe673beeffcc6fbbee77fee77fffffd8b5b3eefbbeefffec5bbfffb16effd8efffec67dceffd8cfbbff633eefbbfffaddf77ddf5bbeefbbff77fff⟩,
+  ⟨⟨1,(219902325555200,228698418577408),(-87960930222080,-70368744177664)⟩,⟨2,(-35184372088832,-17592186044416),(-228698418577408,-211106232532992)⟩,12,0x263316637fffffcc6633e637cc6fffffffcc6598dffacc6ffffff98c637ddf73bfffffff62ccb67d6efffeb67d6effd6cfbbfffffec5ad9f77ddf73bfffffec5ad9f5bbff5b3eeffd6cfbbeefffff62ddffffec67ccc67ddffb19f77ddff99df77fff633ee77fff633ec67ddf77ddf77fec67ddffffeb33bee77ddfffd6effd6efbbff5bbeb77feb77ddfffdcefbbeefb9df77ddffffff⟩,
+  ⟨⟨1,(211106232532992,228698418577408),(-87960930222080,-70368744177664)⟩,⟨2,(-17592186044416,0),(-246290604621824,-211106232532992)⟩,10,0xb18cffd8c67fff6319ffb18cfffff630c66319fffffffb18c633ff6319fffd8c67fec77ffffffec6198c67fff6319ffb18cfffffffd8c63beefb1df77ffffffff⟩,
+  ⟨⟨1,(228698418577408,246290604621824),(-105553116266496,-87960930222080)⟩,⟨2,(-35184372088832,-17592186044416),(-246290604621824,-228698418577408)⟩,13,0xb18cffd8effd8c67fec77fff63beefb1df77fff73beeffdcefbbeefbbff63beefb9dffbbee77fee77ddfffdcefbbeefbbee77ddf77fff73beefbbff73beefbbeeffdcefbbeefb9df77feefb9dffb9df77fff⟩,
+  ⟨⟨1,(228698418577408,237494511599616),(-105553116266496,-87960930222080)⟩,⟨2,(-35184372088832,-17592186044416),(-228698418577408,-211106232532992)⟩,12,0xb16b67ddf77dcefbbffffd8b77fff62ddffb16efffff633ee77fec67ddffb19f73bff633eefffff5bbeefbbeb77ddf77fee77ddfffd8efbbec77ddffb9df77fee77fff⟩,
+  ⟨⟨1,(237494511599616,246290604621824),(-105553116266496,-87960930222080)⟩,⟨2,(-35184372088832,-17592186044416),(-228698418577408,-211106232532992)⟩,16,0x2c5ad9f599df633eefbbffffd6cfaddfffd6cfadcefffeb67d6efffffffd8b5b3eefbbeb67ddf77fffffd8b5b3eb77feb67ddffad9f5bbff5b3eeffffffb16e77ddffffff633ec67dcefbbff633eeffd8cfb9dffb19f77fff73beefbbee77ddf77ffffb19f73beefbbfffb19f633eefbbec67ddf77feeffd8cfb9dffffff599df77ddf77ddf73beefbbfffaddffaddf77feb73beeffd6effd6efbbfffb9df77ddf77ddf73beefbbffffd8b77fec77fec5bbff63bfffb19f77ddf633eefbbfffb9df77ddf77fff⟩,
+  ⟨⟨1,(228698418577408,246290604621824),(-105553116266496,-87960930222080)⟩,⟨2,(-17592186044416,0),(-246290604621824,-211106232532992)⟩,10,0x2c633ff6319fffd8c67fec633ffffd8c6319ffb18cfffec633ff6319fffffffb18c77ddf63beeffffffb18c633ff63bff63beefffff631dffffff⟩,
+  ⟨⟨1,(228698418577408,246290604621824),(-87960930222080,-70368744177664)⟩,⟨2,(-35184372088832,-17592186044416),(-246290604621824,-228698418577408)⟩,13,0x26318cc633ffffcc663bffffcc673beefffe633bfffffe63318cfffec633ff63bfff998effd8efbbfff99df73bff77ffff98c663bfff98cefffe677ddfffcc677dceffddf73bfffffe633beefbbff339df77fff33be677fffffcc6f98dff98df31bfff98df31bff31be637fff6319ffb1dffb1df77fec77ddf77fee77fff3318cfffe663bfff998effccefffe677ddf77fec77ddf77ddf77fff31be637fee77fee77ddff99df77ddf77ddfffdcefbbeefb9df77ddffb9dffffff⟩]
+
+set_option maxRecDepth 30000 in
+theorem checked199 : parts199.all (Part.check table) = true := by decide +kernel
+
+def group199 : PartGroup table := ⟨parts199,checked199⟩
+
+end LinePackings.NineHoleCover.Block49

@@ -1,0 +1,61 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part51.Row30768Box205.Bounds
+
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part51.Row30768Box205.Bounds
+
+/-! # Motion replay on coherence interval 205
+-/
+
+@[expose] public section
+namespace LinePackings.Certificates.Direct.TwelveMotion.Row30768
+open Census Census.PackedDisk RankThreeGram
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+
+private def box205_gram41_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box205_gram1_right.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853a153a7b16381435153416021a1302130))).map Grid.toRows)
+private def box205_gram41_run0 : Option (Grid 12) := box205_gram41_run0Rows.map Grid.ofRows
+private theorem box205_gram41_run0_eq : (box205_gram1_right.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853a153a7b16381435153416021a1302130)) = box205_gram41_run0 := by decide +kernel
+
+private def box205_gram41_run8Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box205_gram41_run0.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853))).map Grid.toRows)
+private def box205_gram41_run8 : Option (Grid 12) := box205_gram41_run8Rows.map Grid.ofRows
+private theorem box205_gram41_run8_eq : (box205_gram41_run0.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853)) = box205_gram41_run8 := by decide +kernel
+
+private def box205_gram41_run16Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box205_gram41_run8.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310))).map Grid.toRows)
+private def box205_gram41_run16 : Option (Grid 12) := box205_gram41_run16Rows.map Grid.ofRows
+private theorem box205_gram41_run16_eq : (box205_gram41_run8.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310)) = box205_gram41_run16 := by decide +kernel
+
+private def box205_gram41_run24Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box205_gram41_run16.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651))).map Grid.toRows)
+private def box205_gram41_run24 : Option (Grid 12) := box205_gram41_run24Rows.map Grid.ofRows
+private theorem box205_gram41_run24_eq : (box205_gram41_run16.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651)) = box205_gram41_run24 := by decide +kernel
+
+private def box205_gram41_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box205_gram41_run24.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a49183908384639853))).map Grid.toRows)
+private def box205_gram41_run32 : Option (Grid 12) := box205_gram41_run32Rows.map Grid.ofRows
+private theorem box205_gram41_run32_eq : (box205_gram41_run24.bind (run (encodedSigns sides) 8 0x70437082879173514351403187217590917031508730731043104097948571a49183908384639853)) = box205_gram41_run32 := by decide +kernel
+
+private def box205_gram41_run40Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box205_gram41_run32.bind (run (encodedSigns sides) 8 0x704370828791735143514031872175909170315087307310))).map Grid.toRows)
+private def box205_gram41_run40 : Option (Grid 12) := box205_gram41_run40Rows.map Grid.ofRows
+private theorem box205_gram41_run40_eq : (box205_gram41_run32.bind (run (encodedSigns sides) 8 0x704370828791735143514031872175909170315087307310)) = box205_gram41_run40 := by decide +kernel
+
+private def box205_gram41_run48Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box205_gram41_run40.bind (run (encodedSigns sides) 4 0x7043708287917351))).map Grid.toRows)
+private def box205_gram41_run48 : Option (Grid 12) := box205_gram41_run48Rows.map Grid.ofRows
+private theorem box205_gram41_run48_eq : (box205_gram41_run40.bind (run (encodedSigns sides) 4 0x7043708287917351)) = box205_gram41_run48 := by decide +kernel
+
+private theorem box205_gram41_run : box205_gram1_right.bind (run (encodedSigns sides) 52 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853a153a7b16381435153416021a1302130) = box205_gram41_run48 :=
+  run_from_eq (encodedSigns sides) 8 44 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853a153a7b16381435153416021a1302130 box205_gram41_run0_eq (run_from_eq (encodedSigns sides) 8 36 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853 box205_gram41_run8_eq (run_from_eq (encodedSigns sides) 8 28 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310 box205_gram41_run16_eq (run_from_eq (encodedSigns sides) 8 20 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651 box205_gram41_run24_eq (run_from_eq (encodedSigns sides) 8 12 0x70437082879173514351403187217590917031508730731043104097948571a49183908384639853 box205_gram41_run32_eq (run_from_eq (encodedSigns sides) 8 4 0x704370828791735143514031872175909170315087307310 box205_gram41_run40_eq (box205_gram41_run48_eq))))))
+
+def box205_gram41 : Tree 12 := .close 52 0x70437082879173514351403187217590917031508730731043104097948571a4918390838463985380538672706287b1b891806150617651645143515341a7317531653173106310b1a843a681a671a43154b89391839853a153a7b16381435153416021a1302130
+theorem box205_gram41_checked : box205_gram41.checkToFrom (encodedSigns sides) (finish box205Bounds) box205_gram1_right = true :=
+  Tree.checkToFrom_close_eq box205_gram41_run (by decide +kernel)
+
+end LinePackings.Certificates.Direct.TwelveMotion.Row30768

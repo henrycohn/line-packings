@@ -1,0 +1,38 @@
+module
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part135.Row30129Box01.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part135.Row30129Box01.box30129_1_gram3
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part135.Row30129Box01.box30129_1_gram36
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part135.Row30129Box01.box30129_1_gram51
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part135.Row30129Box01.box30129_1_gram98
+
+/-! # Gram checks for row 30129 on coherence interval 1
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+def box30129_1_gram2 : Tree 12 := .split 0 0x0 2 8 (-126506814609016) box30129_1_gram3 box30129_1_gram36
+private theorem box30129_1_gram2_checked : box30129_1_gram2.checkToFrom row30129Orientation.signs (fun _ => false) box30129_1_gram1_left = true :=
+  Tree.checkToFrom_split_eq box30129_1_gram2_run box30129_1_gram2_left_eq box30129_1_gram2_right_eq box30129_1_gram3_checked box30129_1_gram36_checked
+
+def box30129_1_gram1 : Tree 12 := .split 0 0x0 4 5 (112005162850217) box30129_1_gram2 box30129_1_gram51
+private theorem box30129_1_gram1_checked : box30129_1_gram1.checkToFrom row30129Orientation.signs (fun _ => false) box30129_1_gram0_left = true :=
+  Tree.checkToFrom_split_eq box30129_1_gram1_run box30129_1_gram1_left_eq box30129_1_gram1_right_eq box30129_1_gram2_checked box30129_1_gram51_checked
+
+def box30129_1_gram0 : Tree 12 := .split 4 0x85ba82b581a465b2 2 8 (-48486874265652) box30129_1_gram1 box30129_1_gram98
+private theorem box30129_1_gram0_checked : box30129_1_gram0.checkToFrom row30129Orientation.signs (fun _ => false) box30129_1_start = true :=
+  Tree.checkToFrom_split_eq box30129_1_gram0_run box30129_1_gram0_left_eq box30129_1_gram0_right_eq box30129_1_gram1_checked box30129_1_gram98_checked
+
+def box30129_1 : CoherenceTree 12 := .box box30129_1_gram0
+
+theorem box30129_1_checked : box30129_1.withAngles row30129Pattern row30129Orientation.signs row30129Cuts
+    (fun _ _ => false) (204157319045446, 204526754952379) = true :=
+  CoherenceTree.withAngles_box_of_eq (p := row30129Pattern) (s := row30129Orientation.signs) (cuts := row30129Cuts)
+    (finish := (fun _ _ => false)) (b := (204157319045446, 204526754952379)) (t := box30129_1_gram0)
+    box30129_1_start_eq box30129_1_gram0_checked
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

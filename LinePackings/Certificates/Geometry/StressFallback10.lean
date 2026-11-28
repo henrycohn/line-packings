@@ -1,0 +1,62 @@
+module
+
+public import LinePackings.Census.PackedDisk.Tables.Order10
+public import LinePackings.Certificates.Map.OrientSound
+public import LinePackings.Certificates.Cases.LocalAngleRows
+public import LinePackings.Certificates.Angles.Parameters
+public import LinePackings.Certificates.Geometry.IsolatedFaceRows
+public import LinePackings.Certificates.GeometryTables.Checks
+
+
+/-! # Angle, orientation and isolated-face replacements for stress rows
+-/
+
+@[expose] public section
+namespace LinePackings.Certificates.StressFallback10
+open Census.PackedDisk GeometryTables LinePackings.Certificates.Map
+
+def orientationIndices : List ℕ := [47, 76, 80, 115, 123, 208, 219, 225, 234, 746, 753, 832, 888, 893, 1538, 1542, 1655, 1657, 1660, 1974, 2004, 2177, 2183, 2283, 2311, 2900, 2914, 3049, 3532, 12446, 12516, 12535, 12627, 12762, 12805]
+
+private def orientationHints : List ℕ := [0x915036000000000328800352000082412c721a444074e08080200, 0x915036000000000328800352000082412c723b643874e08080200, 0x9150360000000002a080035200000020904b1c845074c08080200, 0xc561460000000002a0801462000000f0c4581cc510a8c08080200, 0xc561460000000003288014620003c3116103be4508a8e08080200, 0xc481460000000003290114820003c3116103be4508a8e08080200, 0xe02846000000000320012842000703e3d6ec37c728e4e08080200, 0xc481460000000003b10114820f0c45834f013e4508a9008080200, 0xe02846000000000190004822020904b40ac93d044875008080200, 0xac17360000000003200117320003c313a2df408698b0e08080200, 0xac17360000000003a80117320f0c4e8b7cd2404698b1008080200, 0x9070360000000003b1010372020904b40af93b043875008080200, 0xe459460000000002a101459200000379004d40af93b0c08080200, 0x9070360000000003b1010372020904b40af93b043875008080200, 0xcb124600000000028800241200004180f8711a438040e08080200, 0xcb124600000000020800241200000010603e1c439040c08080200, 0xcb124600000000028800241200004180f87138636840e08080200, 0xcb1246000000000308002412010603e1c4edb7c36841008080200, 0xcb124600000000028800241200004180f8e9b7c36840e08080200, 0x916036000000000328800362000082433ef51d251078e08080200, 0x9160360000000003b080036202090cfc04f93b04f879008080200, 0x9150360000000003aa010532010603e2e6db19a38041008080200, 0xa87636000000000210806732000001d128723b6bb0fec08080200, 0xac173600000000019000371200004180f8b9b9c37840e08080200, 0xac1736000000000218003712010603e2e6e71ce39041008080200, 0xac1736000000000298011732000000f0c4e8c0c698b0c08080200, 0xac17360000000003a80117320f0c4e8b7cae338658b1008080200, 0xa88636000000000310013862000a85734ec53d074944e08080200, 0x91503600000000032181053200004180f8b9b9c37840e08080200, 0x916036000000000328800362000082433ec53a04f878e08080200, 0x915036000000000328800352000082412cf6bb043874e08080200, 0xc571460000000003288014720003c31372d23d45c8ace08080200, 0xcb124600000000020800241200000010603e37636840c08080200, 0xac17360000000003a80117320f0c4e8b7cae338658b1008080200, 0x91503600000000032181053200004180f8b9b9c37840e08080200]
+
+theorem orientation : ∀ i ∈ orientationIndices, Conflict true (entry tab10 i) :=
+  orientChunk_sound (by decide +kernel : orientChunk true tab10 orientationIndices orientationHints = true)
+
+theorem orientationGeometry {i : ℕ} (hi : i ∈ orientationIndices) :
+    ∃ e, decodeRotation? 10 (entry tab10 i) = some e ∧
+      checkRotation 10 (entry tab10 i) e = true ∧
+      extra (by decide : 0 < 10) (entry tab10 i) e .oriented = true :=
+  decode_checked (checkSortedRows_sound _ tab10 orientationIndices 0
+    (by decide +kernel : checkSortedRows
+      (fun t => checkCode (by decide : 0 < 10) t Need.oriented.code) orientationIndices tab10 0 = true) i hi)
+
+def isolatedIndices : List ℕ := [13445]
+
+private def isolatedHints : List ℕ := [0x5719c6e9a4ca8398f72f1400491386695a85899cd4a84c1525d8d501225a280044934babcd0001b5d1579b48000b0dbb4865c0003c2b18f266000000744a108c201e9eb7606fa03030313722ad01048318b80fa800010603e0450e]
+
+theorem isolated : ∀ i ∈ isolatedIndices, IsoFace 10 (entry tab10 i) :=
+  isoChunk_sound (by decide +kernel : isoChunk 10 tab10 isolatedIndices isolatedHints = true)
+
+theorem isolatedRotations : checkSortedRows rotationValid isolatedIndices tab10 0 = true := by
+  decide +kernel
+
+def angleIndices : List ℕ := [10898]
+
+private def angleHints : List ℕ := [0xc300000000000f424070000000000100000000000f42406000000000c000000000000f424070000000000000000000000f4240700000000000000000000000000bc00002d2624700000000000f42402000941c205300000000000f42402000000000c600000000000f42404000000000c500000000000f4240a000000000c400000000000f42404000000000c300000000000f424040000000000200000000000f42404000000000c000000000000f4240a0000000000160de70ccd40000000000158c66a4b34000000003c2b18f800a3500000000000807a74c6f40000000000078623805a40000000000000060604a30000000000010482b83e40347]
+
+theorem angle : ∀ i ∈ angleIndices, LocallyInfeasible par10 (entry tab10 i) := by
+  have h := angleChunk_local
+    (by decide +kernel : angleChunk par10 tab10 angleIndices angleHints = true)
+    (by decide +kernel : localRowsB angleHints 0x1 = true)
+  have hall : selectedRows angleIndices 0x1 = angleIndices := by decide +kernel
+  simpa only [hall] using h
+
+theorem angleGeometry {i : ℕ} (hi : i ∈ angleIndices) :
+    ∃ e, decodeRotation? 10 (entry tab10 i) = some e ∧
+      checkRotation 10 (entry tab10 i) e = true ∧
+      extra (by decide : 0 < 10) (entry tab10 i) e .angles = true :=
+  decode_checked (checkSortedRows_sound _ tab10 angleIndices 0
+    (by decide +kernel : checkSortedRows
+      (fun t => checkCode (by decide : 0 < 10) t Need.angles.code) angleIndices tab10 0 = true) i hi)
+
+end LinePackings.Certificates.StressFallback10

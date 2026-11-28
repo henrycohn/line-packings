@@ -1,0 +1,47 @@
+module
+
+public import LinePackings.Certificates.Direct.FaceCases
+public import LinePackings.Certificates.Direct.Order11.Bank
+public import LinePackings.Census.PackedDisk.Tables.Order11
+public import LinePackings.Geometry.Gram.RankThreeAngleSplitChecks
+
+/-! # Rotation data for ordered-face row 36653
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order11StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+def row36653Pattern : ScaledGramReplay.Pattern 11 := PackedGram.pattern 0xa1000a100214001000401404045
+
+def row36653Orientation : OrientationData 11 := .signed 0x28f91c00000000000a4907000000000000000000000000000064689234524000000d0aac24689000000000000000000000051479dab8cb0000000000000000165149000000000006846240000000000142a87000000a288944aa1c000000000000000028811c000000000000000000000000000000000000000000009360d0000009410d0000000000000000000000000000000000000000000000000000000000000000005126b40000066c208000000000000000000000000000000000000000000000000024811c0000000000000000000000000000000000000000000000000000000838cb00000000000000000532291b04340000008c8a400000000000000000000018a8890000000000051030c0000044880d02203000000140c320600c00000000001800430000000000018670800000000000000000000000000000000000000000000000000000000000000000000000000001019c20000000000000000000000000000628890000000000000000000000000000000004cc2080000058030800000184008000000000000000014811c000000000000000000000122841404504508010000003090310600c00000000001009030000003100244600c20801 [⟨0,2,0,2,4⟩,⟨0,6,2,10,0⟩,⟨0,8,10,4,0⟩,⟨0,1,4,0,2⟩,⟨2,10,6,16,0⟩,⟨2,12,16,8,0⟩,⟨6,5,18,15,1⟩,⟨6,11,15,20,2⟩,⟨8,13,17,12,4⟩,⟨1,7,19,14,0⟩,⟨10,9,21,16,5⟩,⟨5,3,1,7,3⟩,⟨5,4,5,1,3⟩]
+
+def row36653Cuts : List (AngleCut 11) := [.sector ⟨0, [2, 4, 6], 2⟩,
+    .sector ⟨0, [4, 6, 2], 1⟩,
+    .sector ⟨2, [0, 8, 10], 1⟩,
+    .sector ⟨2, [8, 10, 0], 1⟩,
+    .sector ⟨4, [0, 10, 12], 1⟩,
+    .sector ⟨4, [0, 10, 12], 2⟩,
+    .sector ⟨4, [10, 12, 0], 1⟩,
+    .sector ⟨6, [0, 14, 16], 2⟩,
+    .sector ⟨8, [2, 16, 18], 1⟩,
+    .sector ⟨10, [2, 20, 4], 1⟩,
+    .sector ⟨10, [2, 20, 4], 2⟩,
+    .sector ⟨10, [20, 4, 2], 1⟩,
+    .sector ⟨12, [4, 17, 19], 1⟩,
+    .sector ⟨12, [4, 17, 19], 2⟩,
+    .sector ⟨12, [17, 19, 4], 1⟩,
+    .sector ⟨14, [6, 19, 21], 1⟩,
+    .sector ⟨14, [19, 21, 6], 1⟩,
+    .sector ⟨16, [6, 21, 13, 8], 1⟩,
+    .sector ⟨16, [6, 21, 13, 8], 2⟩,
+    .sector ⟨16, [6, 21, 13, 8], 3⟩,
+    .sector ⟨16, [21, 13, 8, 6], 1⟩,
+    .sector ⟨16, [21, 13, 8, 6], 2⟩,
+    .sector ⟨16, [13, 8, 6, 21], 1⟩,
+    .sector ⟨18, [8, 13, 15], 2⟩,
+    .sector ⟨18, [13, 15, 8], 1⟩,
+    .sector ⟨20, [10, 15, 17], 2⟩]
+
+end LinePackings.DirectSubgraphs.Order11StressFaces

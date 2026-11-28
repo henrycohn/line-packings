@@ -1,0 +1,1188 @@
+module
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram36
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram71
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram127
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram170
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram173
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram204
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram234
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram251
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram276
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram281
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram293
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram299
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram306
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram334
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram346
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram348
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram353
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram366
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram389
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram399
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram411
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram422
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram434
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram440
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram451
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram473
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram478
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram488
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram497
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram510
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram525
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram536
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram547
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram550
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram558
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram569
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram581
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram588
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram606
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram619
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram636
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram655
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram672
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram679
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram700
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram722
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram742
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram753
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram767
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram782
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram798
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram813
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram829
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram836
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram853
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram881
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram900
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram922
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram933
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram949
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram960
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram973
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram984
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram992
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1003
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1012
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1024
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1032
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1039
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1044
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1051
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1056
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1065
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1073
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1080
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1092
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1102
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1113
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1122
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1127
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1138
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1147
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1155
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1193
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1232
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1244
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1247
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1264
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1266
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1273
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1283
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1287
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1294
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1307
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1336
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1370
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1382
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1389
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1400
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1411
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1425
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1436
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1453
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1466
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1471
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1481
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1490
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1505
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1518
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1535
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1542
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1554
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1565
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1578
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1593
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1621
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1624
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1633
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1643
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1654
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1672
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1688
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1691
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1702
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1719
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1735
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1783
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1788
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1805
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1829
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1849
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1856
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1869
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1884
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1907
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1922
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1936
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1951
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1968
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1978
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1981
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram1995
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2008
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2020
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2032
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2041
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2058
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2081
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2094
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2119
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2139
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2160
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2170
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2201
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2218
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2225
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2240
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2255
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2274
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2291
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2302
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2307
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2328
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2346
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2365
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2385
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2397
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2419
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2432
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2444
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2452
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2459
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2471
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2479
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2486
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2495
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2510
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2528
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2548
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2563
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2576
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2586
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2597
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2602
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2619
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2628
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2646
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2657
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2674
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2694
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2707
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2721
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2736
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2761
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2768
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2777
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2786
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2793
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2804
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2814
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2829
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2844
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2850
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2852
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2867
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2876
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2893
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2899
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2914
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2930
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2945
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2960
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2973
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram2984
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3008
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3027
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3033
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3050
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3055
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3067
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3088
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3095
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3120
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3139
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3143
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3155
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3159
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3161
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3174
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3177
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3194
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3195
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part118.Row27686Box30.box27686_30_gram3196
+
+/-! # Gram checks for row 27686 on coherence interval 30
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+def box27686_30_gram35 : Tree 12 := .split 0 0x0 3 7 (-25117840290958) box27686_30_gram36 box27686_30_gram71
+private theorem box27686_30_gram35_checked : box27686_30_gram35.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram34_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram35_run box27686_30_gram35_left_eq box27686_30_gram35_right_eq box27686_30_gram36_checked box27686_30_gram71_checked
+
+def box27686_30_gram172 : Tree 12 := .split 0 0x0 1 10 (142149976792583) box27686_30_gram173 box27686_30_gram204
+private theorem box27686_30_gram172_checked : box27686_30_gram172.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram171_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram172_run box27686_30_gram172_left_eq box27686_30_gram172_right_eq box27686_30_gram173_checked box27686_30_gram204_checked
+
+def box27686_30_gram233 : Tree 12 := .split 1 0x9173 1 10 (142149976792583) box27686_30_gram234 box27686_30_gram251
+private theorem box27686_30_gram233_checked : box27686_30_gram233.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram171_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram233_run box27686_30_gram233_left_eq box27686_30_gram233_right_eq box27686_30_gram234_checked box27686_30_gram251_checked
+
+def box27686_30_gram171 : Tree 12 := .split 1 0xa471 3 7 (-1654642292265) box27686_30_gram172 box27686_30_gram233
+private theorem box27686_30_gram171_checked : box27686_30_gram171.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram169_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram171_run box27686_30_gram171_left_eq box27686_30_gram171_right_eq box27686_30_gram172_checked box27686_30_gram233_checked
+
+def box27686_30_gram169 : Tree 12 := .split 0 0x0 1 7 (-159317358948813) box27686_30_gram170 box27686_30_gram171
+private theorem box27686_30_gram169_checked : box27686_30_gram169.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram168_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram169_run box27686_30_gram169_left_eq box27686_30_gram169_right_eq box27686_30_gram170_checked box27686_30_gram171_checked
+
+def box27686_30_gram168 : Tree 12 := .split 0 0x0 1 10 (164604697760379) box27686_30_gram169 box27686_30_gram276
+private theorem box27686_30_gram168_checked : box27686_30_gram168.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram126_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram168_run box27686_30_gram168_left_eq box27686_30_gram168_right_eq box27686_30_gram169_checked box27686_30_gram276_checked
+
+def box27686_30_gram126 : Tree 12 := .split 0 0x0 3 7 (-25117840290958) box27686_30_gram127 box27686_30_gram168
+private theorem box27686_30_gram126_checked : box27686_30_gram126.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram34_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram126_run box27686_30_gram126_left_eq box27686_30_gram126_right_eq box27686_30_gram127_checked box27686_30_gram168_checked
+
+def box27686_30_gram34 : Tree 12 := .split 0 0x0 1 10 (119695255824787) box27686_30_gram35 box27686_30_gram126
+private theorem box27686_30_gram34_checked : box27686_30_gram34.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram33_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram34_run box27686_30_gram34_left_eq box27686_30_gram34_right_eq box27686_30_gram35_checked box27686_30_gram126_checked
+
+def box27686_30_gram298 : Tree 12 := .split 0 0x0 1 10 (97240534856990) box27686_30_gram299 box27686_30_gram306
+private theorem box27686_30_gram298_checked : box27686_30_gram298.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram292_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram298_run box27686_30_gram298_left_eq box27686_30_gram298_right_eq box27686_30_gram299_checked box27686_30_gram306_checked
+
+def box27686_30_gram292 : Tree 12 := .split 0 0x0 3 7 (-48581038289651) box27686_30_gram293 box27686_30_gram298
+private theorem box27686_30_gram292_checked : box27686_30_gram292.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram280_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram292_run box27686_30_gram292_left_eq box27686_30_gram292_right_eq box27686_30_gram293_checked box27686_30_gram298_checked
+
+def box27686_30_gram280 : Tree 12 := .split 0 0x0 1 10 (74785813889194) box27686_30_gram281 box27686_30_gram292
+private theorem box27686_30_gram280_checked : box27686_30_gram280.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram279_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram280_run box27686_30_gram280_left_eq box27686_30_gram280_right_eq box27686_30_gram281_checked box27686_30_gram292_checked
+
+def box27686_30_gram347 : Tree 12 := .split 13 0x7132213032102173213032102173321021733210217321303270 1 10 (97240534856990) box27686_30_gram348 box27686_30_gram353
+private theorem box27686_30_gram347_checked : box27686_30_gram347.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram345_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram347_run box27686_30_gram347_left_eq box27686_30_gram347_right_eq box27686_30_gram348_checked box27686_30_gram353_checked
+
+def box27686_30_gram345 : Tree 12 := .split 0 0x0 3 7 (-48581038289651) box27686_30_gram346 box27686_30_gram347
+private theorem box27686_30_gram345_checked : box27686_30_gram345.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram333_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram345_run box27686_30_gram345_left_eq box27686_30_gram345_right_eq box27686_30_gram346_checked box27686_30_gram347_checked
+
+def box27686_30_gram333 : Tree 12 := .split 3 0x703287317031 1 10 (74785813889194) box27686_30_gram334 box27686_30_gram345
+private theorem box27686_30_gram333_checked : box27686_30_gram333.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram279_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram333_run box27686_30_gram333_left_eq box27686_30_gram333_right_eq box27686_30_gram334_checked box27686_30_gram345_checked
+
+def box27686_30_gram279 : Tree 12 := .split 0 0x0 1 7 (-74785813889195) box27686_30_gram280 box27686_30_gram333
+private theorem box27686_30_gram279_checked : box27686_30_gram279.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram278_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram279_run box27686_30_gram279_left_eq box27686_30_gram279_right_eq box27686_30_gram280_checked box27686_30_gram333_checked
+
+def box27686_30_gram410 : Tree 12 := .split 10 0x4031923091434371a94195413270437554715371 3 7 (-13386241291612) box27686_30_gram411 box27686_30_gram422
+private theorem box27686_30_gram410_checked : box27686_30_gram410.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram398_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram410_run box27686_30_gram410_left_eq box27686_30_gram410_right_eq box27686_30_gram411_checked box27686_30_gram422_checked
+
+def box27686_30_gram398 : Tree 12 := .split 4 0x437575a154a1a471 1 7 (-97240534856991) box27686_30_gram399 box27686_30_gram410
+private theorem box27686_30_gram398_checked : box27686_30_gram398.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram388_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram398_run box27686_30_gram398_left_eq box27686_30_gram398_right_eq box27686_30_gram399_checked box27686_30_gram410_checked
+
+def box27686_30_gram388 : Tree 12 := .split 0 0x0 1 10 (97240534856990) box27686_30_gram389 box27686_30_gram398
+private theorem box27686_30_gram388_checked : box27686_30_gram388.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram387_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram388_run box27686_30_gram388_left_eq box27686_30_gram388_right_eq box27686_30_gram389_checked box27686_30_gram398_checked
+
+def box27686_30_gram439 : Tree 12 := .split 0 0x0 1 7 (-97240534856991) box27686_30_gram440 box27686_30_gram451
+private theorem box27686_30_gram439_checked : box27686_30_gram439.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram433_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram439_run box27686_30_gram439_left_eq box27686_30_gram439_right_eq box27686_30_gram440_checked box27686_30_gram451_checked
+
+def box27686_30_gram433 : Tree 12 := .split 0 0x0 1 10 (97240534856990) box27686_30_gram434 box27686_30_gram439
+private theorem box27686_30_gram433_checked : box27686_30_gram433.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram387_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram433_run box27686_30_gram433_left_eq box27686_30_gram433_right_eq box27686_30_gram434_checked box27686_30_gram439_checked
+
+def box27686_30_gram387 : Tree 12 := .split 0 0x0 3 7 (-1654642292265) box27686_30_gram388 box27686_30_gram433
+private theorem box27686_30_gram387_checked : box27686_30_gram387.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram365_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram387_run box27686_30_gram387_left_eq box27686_30_gram387_right_eq box27686_30_gram388_checked box27686_30_gram433_checked
+
+def box27686_30_gram365 : Tree 12 := .split 0 0x0 1 10 (74785813889194) box27686_30_gram366 box27686_30_gram387
+private theorem box27686_30_gram365_checked : box27686_30_gram365.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram364_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram365_run box27686_30_gram365_left_eq box27686_30_gram365_right_eq box27686_30_gram366_checked box27686_30_gram387_checked
+
+def box27686_30_gram472 : Tree 12 := .split 3 0x327070327031 1 10 (52331092921398) box27686_30_gram473 box27686_30_gram478
+private theorem box27686_30_gram472_checked : box27686_30_gram472.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram471_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram472_run box27686_30_gram472_left_eq box27686_30_gram472_right_eq box27686_30_gram473_checked box27686_30_gram478_checked
+
+def box27686_30_gram487 : Tree 12 := .split 3 0x327070327031 1 7 (-52331092921399) box27686_30_gram488 box27686_30_gram497
+private theorem box27686_30_gram487_checked : box27686_30_gram487.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram471_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram487_run box27686_30_gram487_left_eq box27686_30_gram487_right_eq box27686_30_gram488_checked box27686_30_gram497_checked
+
+def box27686_30_gram471 : Tree 12 := .split 0 0x0 3 7 (-1654642292265) box27686_30_gram472 box27686_30_gram487
+private theorem box27686_30_gram471_checked : box27686_30_gram471.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram470_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram471_run box27686_30_gram471_left_eq box27686_30_gram471_right_eq box27686_30_gram472_checked box27686_30_gram487_checked
+
+def box27686_30_gram524 : Tree 12 := .split 6 0x40314371a94143a7a471a371 3 7 (-13386241291612) box27686_30_gram525 box27686_30_gram536
+private theorem box27686_30_gram524_checked : box27686_30_gram524.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram523_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram524_run box27686_30_gram524_left_eq box27686_30_gram524_right_eq box27686_30_gram525_checked box27686_30_gram536_checked
+
+def box27686_30_gram523 : Tree 12 := .split 25 0x9230213032102173213032102173713275a12130321021732130321021732130321021732130321021732130321021732130 1 7 (-53371718615244) box27686_30_gram524 box27686_30_gram547
+private theorem box27686_30_gram523_checked : box27686_30_gram523.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram509_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram523_run box27686_30_gram523_left_eq box27686_30_gram523_right_eq box27686_30_gram524_checked box27686_30_gram547_checked
+
+def box27686_30_gram509 : Tree 12 := .split 6 0x327087a375a37032a3717031 1 10 (97240534856990) box27686_30_gram510 box27686_30_gram523
+private theorem box27686_30_gram509_checked : box27686_30_gram509.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram508_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram509_run box27686_30_gram509_left_eq box27686_30_gram509_right_eq box27686_30_gram510_checked box27686_30_gram523_checked
+
+def box27686_30_gram557 : Tree 12 := .split 3 0x43a7a471a371 3 7 (10076956707081) box27686_30_gram558 box27686_30_gram569
+private theorem box27686_30_gram557_checked : box27686_30_gram557.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram549_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram557_run box27686_30_gram557_left_eq box27686_30_gram557_right_eq box27686_30_gram558_checked box27686_30_gram569_checked
+
+def box27686_30_gram549 : Tree 12 := .split 2 0x87a3a371 1 10 (97240534856990) box27686_30_gram550 box27686_30_gram557
+private theorem box27686_30_gram549_checked : box27686_30_gram549.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram548_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram549_run box27686_30_gram549_left_eq box27686_30_gram549_right_eq box27686_30_gram550_checked box27686_30_gram557_checked
+
+def box27686_30_gram580 : Tree 12 := .split 12 0x2173213032102173321021732130321087a32173a3712130 1 10 (97240534856990) box27686_30_gram581 box27686_30_gram588
+private theorem box27686_30_gram580_checked : box27686_30_gram580.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram548_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram580_run box27686_30_gram580_left_eq box27686_30_gram580_right_eq box27686_30_gram581_checked box27686_30_gram588_checked
+
+def box27686_30_gram548 : Tree 12 := .split 2 0x32707031 1 7 (-52331092921399) box27686_30_gram549 box27686_30_gram580
+private theorem box27686_30_gram548_checked : box27686_30_gram548.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram508_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram548_run box27686_30_gram548_left_eq box27686_30_gram548_right_eq box27686_30_gram549_checked box27686_30_gram580_checked
+
+def box27686_30_gram508 : Tree 12 := .split 0 0x0 3 7 (-1654642292265) box27686_30_gram509 box27686_30_gram548
+private theorem box27686_30_gram508_checked : box27686_30_gram508.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram470_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram508_run box27686_30_gram508_left_eq box27686_30_gram508_right_eq box27686_30_gram509_checked box27686_30_gram548_checked
+
+def box27686_30_gram470 : Tree 12 := .split 0 0x0 1 10 (74785813889194) box27686_30_gram471 box27686_30_gram508
+private theorem box27686_30_gram470_checked : box27686_30_gram470.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram364_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram470_run box27686_30_gram470_left_eq box27686_30_gram470_right_eq box27686_30_gram471_checked box27686_30_gram508_checked
+
+def box27686_30_gram364 : Tree 12 := .split 0 0x0 1 7 (-74785813889195) box27686_30_gram365 box27686_30_gram470
+private theorem box27686_30_gram364_checked : box27686_30_gram364.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram278_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram364_run box27686_30_gram364_left_eq box27686_30_gram364_right_eq box27686_30_gram365_checked box27686_30_gram470_checked
+
+def box27686_30_gram278 : Tree 12 := .split 0 0x0 3 7 (-25117840290958) box27686_30_gram279 box27686_30_gram364
+private theorem box27686_30_gram278_checked : box27686_30_gram278.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram277_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram278_run box27686_30_gram278_left_eq box27686_30_gram278_right_eq box27686_30_gram279_checked box27686_30_gram364_checked
+
+def box27686_30_gram605 : Tree 12 := .split 0 0x0 1 7 (-101636715934457) box27686_30_gram606 box27686_30_gram619
+private theorem box27686_30_gram605_checked : box27686_30_gram605.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram604_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram605_run box27686_30_gram605_left_eq box27686_30_gram605_right_eq box27686_30_gram606_checked box27686_30_gram619_checked
+
+def box27686_30_gram604 : Tree 12 := .split 5 0x4375957475a154a1a471 1 10 (139298551167353) box27686_30_gram605 box27686_30_gram636
+private theorem box27686_30_gram604_checked : box27686_30_gram604.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram603_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram604_run box27686_30_gram604_left_eq box27686_30_gram604_right_eq box27686_30_gram605_checked box27686_30_gram636_checked
+
+def box27686_30_gram603 : Tree 12 := .split 0 0x0 1 7 (-83578176044127) box27686_30_gram604 box27686_30_gram655
+private theorem box27686_30_gram603_checked : box27686_30_gram603.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram602_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram603_run box27686_30_gram603_left_eq box27686_30_gram603_right_eq box27686_30_gram604_checked box27686_30_gram655_checked
+
+def box27686_30_gram602 : Tree 12 := .split 1 0x75a3 1 10 (158901846509920) box27686_30_gram603 box27686_30_gram672
+private theorem box27686_30_gram602_checked : box27686_30_gram602.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram601_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram602_run box27686_30_gram602_left_eq box27686_30_gram602_right_eq box27686_30_gram603_checked box27686_30_gram672_checked
+
+def box27686_30_gram678 : Tree 12 := .split 0 0x0 3 7 (-13386241291612) box27686_30_gram679 box27686_30_gram700
+private theorem box27686_30_gram678_checked : box27686_30_gram678.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram677_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram678_run box27686_30_gram678_left_eq box27686_30_gram678_right_eq box27686_30_gram679_checked box27686_30_gram700_checked
+
+def box27686_30_gram741 : Tree 12 := .split 0 0x0 1 7 (-108467895340889) box27686_30_gram742 box27686_30_gram753
+private theorem box27686_30_gram741_checked : box27686_30_gram741.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram721_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram741_run box27686_30_gram741_left_eq box27686_30_gram741_right_eq box27686_30_gram742_checked box27686_30_gram753_checked
+
+def box27686_30_gram721 : Tree 12 := .split 1 0x87a1 3 7 (-13386241291612) box27686_30_gram722 box27686_30_gram741
+private theorem box27686_30_gram721_checked : box27686_30_gram721.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram677_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram721_run box27686_30_gram721_left_eq box27686_30_gram721_right_eq box27686_30_gram722_checked box27686_30_gram741_checked
+
+def box27686_30_gram677 : Tree 12 := .split 9 0x923091434371a941954132704375a4715471 1 10 (141304104904575) box27686_30_gram678 box27686_30_gram721
+private theorem box27686_30_gram677_checked : box27686_30_gram677.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram676_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram677_run box27686_30_gram677_left_eq box27686_30_gram677_right_eq box27686_30_gram678_checked box27686_30_gram721_checked
+
+def box27686_30_gram766 : Tree 12 := .split 1 0x75a3 1 7 (-86013174373093) box27686_30_gram767 box27686_30_gram782
+private theorem box27686_30_gram766_checked : box27686_30_gram766.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram765_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram766_run box27686_30_gram766_left_eq box27686_30_gram766_right_eq box27686_30_gram767_checked box27686_30_gram782_checked
+
+def box27686_30_gram797 : Tree 12 := .split 0 0x0 1 7 (-86013174373093) box27686_30_gram798 box27686_30_gram813
+private theorem box27686_30_gram797_checked : box27686_30_gram797.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram765_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram797_run box27686_30_gram797_left_eq box27686_30_gram797_right_eq box27686_30_gram798_checked box27686_30_gram813_checked
+
+def box27686_30_gram765 : Tree 12 := .split 1 0x75a1 3 7 (-13386241291612) box27686_30_gram766 box27686_30_gram797
+private theorem box27686_30_gram765_checked : box27686_30_gram765.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram764_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram765_run box27686_30_gram765_left_eq box27686_30_gram765_right_eq box27686_30_gram766_checked box27686_30_gram797_checked
+
+def box27686_30_gram828 : Tree 12 := .split 0 0x0 3 7 (-13386241291612) box27686_30_gram829 box27686_30_gram836
+private theorem box27686_30_gram828_checked : box27686_30_gram828.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram764_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram828_run box27686_30_gram828_left_eq box27686_30_gram828_right_eq box27686_30_gram829_checked box27686_30_gram836_checked
+
+def box27686_30_gram764 : Tree 12 := .split 8 0x9230a94195413270437575a1a4715471 1 10 (141304104904575) box27686_30_gram765 box27686_30_gram828
+private theorem box27686_30_gram764_checked : box27686_30_gram764.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram676_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram764_run box27686_30_gram764_left_eq box27686_30_gram764_right_eq box27686_30_gram765_checked box27686_30_gram828_checked
+
+def box27686_30_gram676 : Tree 12 := .split 0 0x0 1 7 (-97240534856991) box27686_30_gram677 box27686_30_gram764
+private theorem box27686_30_gram676_checked : box27686_30_gram676.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram675_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram676_run box27686_30_gram676_left_eq box27686_30_gram676_right_eq box27686_30_gram677_checked box27686_30_gram764_checked
+
+def box27686_30_gram880 : Tree 12 := .split 1 0x9541 3 7 (10076956707081) box27686_30_gram881 box27686_30_gram900
+private theorem box27686_30_gram880_checked : box27686_30_gram880.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram852_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram880_run box27686_30_gram880_left_eq box27686_30_gram880_right_eq box27686_30_gram881_checked box27686_30_gram900_checked
+
+def box27686_30_gram852 : Tree 12 := .split 2 0x43755471 1 10 (141304104904575) box27686_30_gram853 box27686_30_gram880
+private theorem box27686_30_gram852_checked : box27686_30_gram852.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram851_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram852_run box27686_30_gram852_left_eq box27686_30_gram852_right_eq box27686_30_gram853_checked box27686_30_gram880_checked
+
+def box27686_30_gram921 : Tree 12 := .split 0 0x0 1 7 (-86013174373093) box27686_30_gram922 box27686_30_gram933
+private theorem box27686_30_gram921_checked : box27686_30_gram921.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram920_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram921_run box27686_30_gram921_left_eq box27686_30_gram921_right_eq box27686_30_gram922_checked box27686_30_gram933_checked
+
+def box27686_30_gram948 : Tree 12 := .split 0 0x0 1 7 (-86013174373093) box27686_30_gram949 box27686_30_gram960
+private theorem box27686_30_gram948_checked : box27686_30_gram948.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram920_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram948_run box27686_30_gram948_left_eq box27686_30_gram948_right_eq box27686_30_gram949_checked box27686_30_gram960_checked
+
+def box27686_30_gram920 : Tree 12 := .split 3 0x95415471a941 3 7 (10076956707081) box27686_30_gram921 box27686_30_gram948
+private theorem box27686_30_gram920_checked : box27686_30_gram920.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram919_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram920_run box27686_30_gram920_left_eq box27686_30_gram920_right_eq box27686_30_gram921_checked box27686_30_gram948_checked
+
+def box27686_30_gram972 : Tree 12 := .split 0 0x0 1 7 (-86013174373093) box27686_30_gram973 box27686_30_gram984
+private theorem box27686_30_gram972_checked : box27686_30_gram972.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram971_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram972_run box27686_30_gram972_left_eq box27686_30_gram972_right_eq box27686_30_gram973_checked box27686_30_gram984_checked
+
+def box27686_30_gram991 : Tree 12 := .split 3 0x87a3a3414371 1 7 (-86013174373093) box27686_30_gram992 box27686_30_gram1003
+private theorem box27686_30_gram991_checked : box27686_30_gram991.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram971_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram991_run box27686_30_gram991_left_eq box27686_30_gram991_right_eq box27686_30_gram992_checked box27686_30_gram1003_checked
+
+def box27686_30_gram971 : Tree 12 := .split 4 0x954154a1a471a931 3 7 (10076956707081) box27686_30_gram972 box27686_30_gram991
+private theorem box27686_30_gram971_checked : box27686_30_gram971.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram919_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram971_run box27686_30_gram971_left_eq box27686_30_gram971_right_eq box27686_30_gram972_checked box27686_30_gram991_checked
+
+def box27686_30_gram919 : Tree 12 := .split 5 0x9230327043a7a471a371 1 10 (141304104904575) box27686_30_gram920 box27686_30_gram971
+private theorem box27686_30_gram919_checked : box27686_30_gram919.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram851_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram919_run box27686_30_gram919_left_eq box27686_30_gram919_right_eq box27686_30_gram920_checked box27686_30_gram971_checked
+
+def box27686_30_gram851 : Tree 12 := .split 0 0x0 1 7 (-97240534856991) box27686_30_gram852 box27686_30_gram919
+private theorem box27686_30_gram851_checked : box27686_30_gram851.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram675_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram851_run box27686_30_gram851_left_eq box27686_30_gram851_right_eq box27686_30_gram852_checked box27686_30_gram919_checked
+
+def box27686_30_gram675 : Tree 12 := .split 1 0x75a1 3 7 (-1654642292265) box27686_30_gram676 box27686_30_gram851
+private theorem box27686_30_gram675_checked : box27686_30_gram675.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram674_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram675_run box27686_30_gram675_left_eq box27686_30_gram675_right_eq box27686_30_gram676_checked box27686_30_gram851_checked
+
+def box27686_30_gram674 : Tree 12 := .split 0 0x0 1 10 (162912953984364) box27686_30_gram675 box27686_30_gram1012
+private theorem box27686_30_gram674_checked : box27686_30_gram674.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram673_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram674_run box27686_30_gram674_left_eq box27686_30_gram674_right_eq box27686_30_gram675_checked box27686_30_gram1012_checked
+
+def box27686_30_gram1031 : Tree 12 := .split 12 0x217321303210217321303210957421732130321021739731 1 7 (-64076943892717) box27686_30_gram1032 box27686_30_gram1039
+private theorem box27686_30_gram1031_checked : box27686_30_gram1031.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1023_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1031_run box27686_30_gram1031_left_eq box27686_30_gram1031_right_eq box27686_30_gram1032_checked box27686_30_gram1039_checked
+
+def box27686_30_gram1023 : Tree 12 := .split 2 0x54a1a471 3 7 (-13386241291612) box27686_30_gram1024 box27686_30_gram1031
+private theorem box27686_30_gram1023_checked : box27686_30_gram1023.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1022_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1023_run box27686_30_gram1023_left_eq box27686_30_gram1023_right_eq box27686_30_gram1024_checked box27686_30_gram1031_checked
+
+def box27686_30_gram1022 : Tree 12 := .split 5 0x92304375637254715371 1 10 (133544014438662) box27686_30_gram1023 box27686_30_gram1044
+private theorem box27686_30_gram1022_checked : box27686_30_gram1022.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1021_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1022_run box27686_30_gram1022_left_eq box27686_30_gram1022_right_eq box27686_30_gram1023_checked box27686_30_gram1044_checked
+
+def box27686_30_gram1021 : Tree 12 := .split 23 0x75a121732130321021732130321021732130321021732130321021732130321021733270213075a3703270313270 1 7 (-53368073896238) box27686_30_gram1022 box27686_30_gram1051
+private theorem box27686_30_gram1021_checked : box27686_30_gram1021.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1020_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1021_run box27686_30_gram1021_left_eq box27686_30_gram1021_right_eq box27686_30_gram1022_checked box27686_30_gram1051_checked
+
+def box27686_30_gram1055 : Tree 12 := .split 9 0x213063203210217321303210217360727031 1 7 (-63558453405297) box27686_30_gram1056 box27686_30_gram1065
+private theorem box27686_30_gram1055_checked : box27686_30_gram1055.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1054_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1055_run box27686_30_gram1055_left_eq box27686_30_gram1055_right_eq box27686_30_gram1056_checked box27686_30_gram1065_checked
+
+def box27686_30_gram1072 : Tree 12 := .split 5 0x21303210217332102173 1 7 (-63558453405297) box27686_30_gram1073 box27686_30_gram1080
+private theorem box27686_30_gram1072_checked : box27686_30_gram1072.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1054_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1072_run box27686_30_gram1072_left_eq box27686_30_gram1072_right_eq box27686_30_gram1073_checked box27686_30_gram1080_checked
+
+def box27686_30_gram1054 : Tree 12 := .split 0 0x0 3 7 (10076956707081) box27686_30_gram1055 box27686_30_gram1072
+private theorem box27686_30_gram1054_checked : box27686_30_gram1054.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1053_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1054_run box27686_30_gram1054_left_eq box27686_30_gram1054_right_eq box27686_30_gram1055_checked box27686_30_gram1072_checked
+
+def box27686_30_gram1101 : Tree 12 := .split 9 0x632032106052527321735031321021735371 1 7 (-63558453405297) box27686_30_gram1102 box27686_30_gram1113
+private theorem box27686_30_gram1101_checked : box27686_30_gram1101.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1091_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1101_run box27686_30_gram1101_left_eq box27686_30_gram1101_right_eq box27686_30_gram1102_checked box27686_30_gram1113_checked
+
+def box27686_30_gram1091 : Tree 12 := .split 5 0x3210217387a175a12130 3 7 (10076956707081) box27686_30_gram1092 box27686_30_gram1101
+private theorem box27686_30_gram1091_checked : box27686_30_gram1091.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1053_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1091_run box27686_30_gram1091_left_eq box27686_30_gram1091_right_eq box27686_30_gram1092_checked box27686_30_gram1101_checked
+
+def box27686_30_gram1053 : Tree 12 := .split 5 0xa931923043a7a471a371 1 10 (133544014438662) box27686_30_gram1054 box27686_30_gram1091
+private theorem box27686_30_gram1053_checked : box27686_30_gram1053.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1052_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1053_run box27686_30_gram1053_left_eq box27686_30_gram1053_right_eq box27686_30_gram1054_checked box27686_30_gram1091_checked
+
+def box27686_30_gram1121 : Tree 12 := .split 1 0x54a1 3 7 (10076956707081) box27686_30_gram1122 box27686_30_gram1127
+private theorem box27686_30_gram1121_checked : box27686_30_gram1121.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1120_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1121_run box27686_30_gram1121_left_eq box27686_30_gram1121_right_eq box27686_30_gram1122_checked box27686_30_gram1127_checked
+
+def box27686_30_gram1120 : Tree 12 := .split 11 0x6152527321737653537121303210217375a192302130 1 10 (133544014438662) box27686_30_gram1121 box27686_30_gram1138
+private theorem box27686_30_gram1120_checked : box27686_30_gram1120.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1052_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1120_run box27686_30_gram1120_left_eq box27686_30_gram1120_right_eq box27686_30_gram1121_checked box27686_30_gram1138_checked
+
+def box27686_30_gram1052 : Tree 12 := .split 3 0x327070327031 1 7 (-52331092921399) box27686_30_gram1053 box27686_30_gram1120
+private theorem box27686_30_gram1052_checked : box27686_30_gram1052.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1020_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1052_run box27686_30_gram1052_left_eq box27686_30_gram1052_right_eq box27686_30_gram1053_checked box27686_30_gram1120_checked
+
+def box27686_30_gram1020 : Tree 12 := .split 0 0x0 3 7 (-1654642292265) box27686_30_gram1021 box27686_30_gram1052
+private theorem box27686_30_gram1020_checked : box27686_30_gram1020.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1019_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1020_run box27686_30_gram1020_left_eq box27686_30_gram1020_right_eq box27686_30_gram1021_checked box27686_30_gram1052_checked
+
+def box27686_30_gram1019 : Tree 12 := .split 1 0xa173 1 10 (147392773052537) box27686_30_gram1020 box27686_30_gram1147
+private theorem box27686_30_gram1019_checked : box27686_30_gram1019.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram673_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1019_run box27686_30_gram1019_left_eq box27686_30_gram1019_right_eq box27686_30_gram1020_checked box27686_30_gram1147_checked
+
+def box27686_30_gram673 : Tree 12 := .split 0 0x0 1 7 (-74785813889195) box27686_30_gram674 box27686_30_gram1019
+private theorem box27686_30_gram673_checked : box27686_30_gram673.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram601_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram673_run box27686_30_gram673_left_eq box27686_30_gram673_right_eq box27686_30_gram674_checked box27686_30_gram1019_checked
+
+def box27686_30_gram601 : Tree 12 := .split 0 0x0 3 7 (-25117840290958) box27686_30_gram602 box27686_30_gram673
+private theorem box27686_30_gram601_checked : box27686_30_gram601.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram277_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram601_run box27686_30_gram601_left_eq box27686_30_gram601_right_eq box27686_30_gram602_checked box27686_30_gram673_checked
+
+def box27686_30_gram277 : Tree 12 := .split 0 0x0 1 10 (119695255824787) box27686_30_gram278 box27686_30_gram601
+private theorem box27686_30_gram277_checked : box27686_30_gram277.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram33_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram277_run box27686_30_gram277_left_eq box27686_30_gram277_right_eq box27686_30_gram278_checked box27686_30_gram601_checked
+
+def box27686_30_gram33 : Tree 12 := .split 0 0x0 1 7 (-119695255824787) box27686_30_gram34 box27686_30_gram277
+private theorem box27686_30_gram33_checked : box27686_30_gram33.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram33_run box27686_30_gram33_left_eq box27686_30_gram33_right_eq box27686_30_gram34_checked box27686_30_gram277_checked
+
+def box27686_30_gram1 : Tree 12 := .split 0 0x0 3 7 (-72044236288344) box27686_30_gram2 box27686_30_gram33
+private theorem box27686_30_gram1_checked : box27686_30_gram1.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram0_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1_run box27686_30_gram1_left_eq box27686_30_gram1_right_eq box27686_30_gram2_checked box27686_30_gram33_checked
+
+def box27686_30_gram1243 : Tree 12 := .split 2 0x817387a1 1 7 (-51781600320115) box27686_30_gram1244 box27686_30_gram1247
+private theorem box27686_30_gram1243_checked : box27686_30_gram1243.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1231_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1243_run box27686_30_gram1243_left_eq box27686_30_gram1243_right_eq box27686_30_gram1244_checked box27686_30_gram1247_checked
+
+def box27686_30_gram1231 : Tree 12 := .split 0 0x0 1 10 (52331092921398) box27686_30_gram1232 box27686_30_gram1243
+private theorem box27686_30_gram1231_checked : box27686_30_gram1231.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1230_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1231_run box27686_30_gram1231_left_eq box27686_30_gram1231_right_eq box27686_30_gram1232_checked box27686_30_gram1243_checked
+
+def box27686_30_gram1265 : Tree 12 := .split 2 0xa0717031 3 7 (57003352704467) box27686_30_gram1266 box27686_30_gram1273
+private theorem box27686_30_gram1265_checked : box27686_30_gram1265.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1263_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1265_run box27686_30_gram1265_left_eq box27686_30_gram1265_right_eq box27686_30_gram1266_checked box27686_30_gram1273_checked
+
+def box27686_30_gram1263 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1264 box27686_30_gram1265
+private theorem box27686_30_gram1263_checked : box27686_30_gram1263.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1262_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1263_run box27686_30_gram1263_left_eq box27686_30_gram1263_right_eq box27686_30_gram1264_checked box27686_30_gram1265_checked
+
+def box27686_30_gram1286 : Tree 12 := .split 0 0x0 3 7 (57003352704467) box27686_30_gram1287 box27686_30_gram1294
+private theorem box27686_30_gram1286_checked : box27686_30_gram1286.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1282_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1286_run box27686_30_gram1286_left_eq box27686_30_gram1286_right_eq box27686_30_gram1287_checked box27686_30_gram1294_checked
+
+def box27686_30_gram1282 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1283 box27686_30_gram1286
+private theorem box27686_30_gram1282_checked : box27686_30_gram1282.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1262_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1282_run box27686_30_gram1282_left_eq box27686_30_gram1282_right_eq box27686_30_gram1283_checked box27686_30_gram1286_checked
+
+def box27686_30_gram1262 : Tree 12 := .split 0 0x0 1 10 (52331092921398) box27686_30_gram1263 box27686_30_gram1282
+private theorem box27686_30_gram1262_checked : box27686_30_gram1262.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1230_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1262_run box27686_30_gram1262_left_eq box27686_30_gram1262_right_eq box27686_30_gram1263_checked box27686_30_gram1282_checked
+
+def box27686_30_gram1230 : Tree 12 := .split 0 0x0 3 7 (45271753705121) box27686_30_gram1231 box27686_30_gram1262
+private theorem box27686_30_gram1230_checked : box27686_30_gram1230.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1192_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1230_run box27686_30_gram1230_left_eq box27686_30_gram1230_right_eq box27686_30_gram1231_checked box27686_30_gram1262_checked
+
+def box27686_30_gram1192 : Tree 12 := .split 0 0x0 1 7 (-73686828686628) box27686_30_gram1193 box27686_30_gram1230
+private theorem box27686_30_gram1192_checked : box27686_30_gram1192.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1191_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1192_run box27686_30_gram1192_left_eq box27686_30_gram1192_right_eq box27686_30_gram1193_checked box27686_30_gram1230_checked
+
+def box27686_30_gram1306 : Tree 12 := .split 0 0x0 3 7 (45271753705121) box27686_30_gram1307 box27686_30_gram1336
+private theorem box27686_30_gram1306_checked : box27686_30_gram1306.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1305_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1306_run box27686_30_gram1306_left_eq box27686_30_gram1306_right_eq box27686_30_gram1307_checked box27686_30_gram1336_checked
+
+def box27686_30_gram1381 : Tree 12 := .split 12 0x21733210217332102130321021303210213087a375a1a371 3 7 (33540154705774) box27686_30_gram1382 box27686_30_gram1389
+private theorem box27686_30_gram1381_checked : box27686_30_gram1381.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1369_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1381_run box27686_30_gram1381_left_eq box27686_30_gram1381_right_eq box27686_30_gram1382_checked box27686_30_gram1389_checked
+
+def box27686_30_gram1369 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1370 box27686_30_gram1381
+private theorem box27686_30_gram1369_checked : box27686_30_gram1369.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1368_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1369_run box27686_30_gram1369_left_eq box27686_30_gram1369_right_eq box27686_30_gram1370_checked box27686_30_gram1381_checked
+
+def box27686_30_gram1399 : Tree 12 := .split 6 0x954143a7a4715471a3717031 3 7 (33540154705774) box27686_30_gram1400 box27686_30_gram1411
+private theorem box27686_30_gram1399_checked : box27686_30_gram1399.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1398_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1399_run box27686_30_gram1399_left_eq box27686_30_gram1399_right_eq box27686_30_gram1400_checked box27686_30_gram1411_checked
+
+def box27686_30_gram1424 : Tree 12 := .split 14 0x21732130321021733210217332102173321021303210213032102130 3 7 (33540154705774) box27686_30_gram1425 box27686_30_gram1436
+private theorem box27686_30_gram1424_checked : box27686_30_gram1424.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1398_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1424_run box27686_30_gram1424_left_eq box27686_30_gram1424_right_eq box27686_30_gram1425_checked box27686_30_gram1436_checked
+
+def box27686_30_gram1398 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1399 box27686_30_gram1424
+private theorem box27686_30_gram1398_checked : box27686_30_gram1398.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1368_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1398_run box27686_30_gram1398_left_eq box27686_30_gram1398_right_eq box27686_30_gram1399_checked box27686_30_gram1424_checked
+
+def box27686_30_gram1368 : Tree 12 := .split 0 0x0 1 10 (97240534856990) box27686_30_gram1369 box27686_30_gram1398
+private theorem box27686_30_gram1368_checked : box27686_30_gram1368.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1367_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1368_run box27686_30_gram1368_left_eq box27686_30_gram1368_right_eq box27686_30_gram1369_checked box27686_30_gram1398_checked
+
+def box27686_30_gram1465 : Tree 12 := .split 15 0x217321303210217321303210217321303210217321303210213032102130 1 10 (86013174373092) box27686_30_gram1466 box27686_30_gram1471
+private theorem box27686_30_gram1465_checked : box27686_30_gram1465.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1464_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1465_run box27686_30_gram1465_left_eq box27686_30_gram1465_right_eq box27686_30_gram1466_checked box27686_30_gram1471_checked
+
+def box27686_30_gram1480 : Tree 12 := .split 3 0x637232707031 1 10 (86013174373092) box27686_30_gram1481 box27686_30_gram1490
+private theorem box27686_30_gram1480_checked : box27686_30_gram1480.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1464_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1480_run box27686_30_gram1480_left_eq box27686_30_gram1480_right_eq box27686_30_gram1481_checked box27686_30_gram1490_checked
+
+def box27686_30_gram1464 : Tree 12 := .split 0 0x0 3 7 (57003352704467) box27686_30_gram1465 box27686_30_gram1480
+private theorem box27686_30_gram1464_checked : box27686_30_gram1464.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1452_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1464_run box27686_30_gram1464_left_eq box27686_30_gram1464_right_eq box27686_30_gram1465_checked box27686_30_gram1480_checked
+
+def box27686_30_gram1452 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1453 box27686_30_gram1464
+private theorem box27686_30_gram1452_checked : box27686_30_gram1452.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1451_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1452_run box27686_30_gram1452_left_eq box27686_30_gram1452_right_eq box27686_30_gram1453_checked box27686_30_gram1464_checked
+
+def box27686_30_gram1504 : Tree 12 := .split 3 0x43a7a471a371 3 7 (57003352704467) box27686_30_gram1505 box27686_30_gram1518
+private theorem box27686_30_gram1504_checked : box27686_30_gram1504.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1503_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1504_run box27686_30_gram1504_left_eq box27686_30_gram1504_right_eq box27686_30_gram1505_checked box27686_30_gram1518_checked
+
+def box27686_30_gram1534 : Tree 12 := .split 14 0x21732130321021733210217332102173321021303210213087a3a371 1 10 (108467895340888) box27686_30_gram1535 box27686_30_gram1542
+private theorem box27686_30_gram1534_checked : box27686_30_gram1534.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1533_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1534_run box27686_30_gram1534_left_eq box27686_30_gram1534_right_eq box27686_30_gram1535_checked box27686_30_gram1542_checked
+
+def box27686_30_gram1553 : Tree 12 := .split 2 0x87a3a371 1 10 (108467895340888) box27686_30_gram1554 box27686_30_gram1565
+private theorem box27686_30_gram1553_checked : box27686_30_gram1553.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1533_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1553_run box27686_30_gram1553_left_eq box27686_30_gram1553_right_eq box27686_30_gram1554_checked box27686_30_gram1565_checked
+
+def box27686_30_gram1533 : Tree 12 := .split 0 0x0 3 7 (57003352704467) box27686_30_gram1534 box27686_30_gram1553
+private theorem box27686_30_gram1533_checked : box27686_30_gram1533.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1503_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1533_run box27686_30_gram1533_left_eq box27686_30_gram1533_right_eq box27686_30_gram1534_checked box27686_30_gram1553_checked
+
+def box27686_30_gram1503 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1504 box27686_30_gram1533
+private theorem box27686_30_gram1503_checked : box27686_30_gram1503.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1451_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1503_run box27686_30_gram1503_left_eq box27686_30_gram1503_right_eq box27686_30_gram1504_checked box27686_30_gram1533_checked
+
+def box27686_30_gram1451 : Tree 12 := .split 0 0x0 1 10 (97240534856990) box27686_30_gram1452 box27686_30_gram1503
+private theorem box27686_30_gram1451_checked : box27686_30_gram1451.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1367_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1451_run box27686_30_gram1451_left_eq box27686_30_gram1451_right_eq box27686_30_gram1452_checked box27686_30_gram1503_checked
+
+def box27686_30_gram1367 : Tree 12 := .split 0 0x0 3 7 (45271753705121) box27686_30_gram1368 box27686_30_gram1451
+private theorem box27686_30_gram1367_checked : box27686_30_gram1367.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1305_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1367_run box27686_30_gram1367_left_eq box27686_30_gram1367_right_eq box27686_30_gram1368_checked box27686_30_gram1451_checked
+
+def box27686_30_gram1305 : Tree 12 := .split 0 0x0 1 7 (-73686828686628) box27686_30_gram1306 box27686_30_gram1367
+private theorem box27686_30_gram1305_checked : box27686_30_gram1305.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1191_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1305_run box27686_30_gram1305_left_eq box27686_30_gram1305_right_eq box27686_30_gram1306_checked box27686_30_gram1367_checked
+
+def box27686_30_gram1191 : Tree 12 := .split 0 0x0 1 10 (74785813889194) box27686_30_gram1192 box27686_30_gram1305
+private theorem box27686_30_gram1191_checked : box27686_30_gram1191.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1190_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1191_run box27686_30_gram1191_left_eq box27686_30_gram1191_right_eq box27686_30_gram1192_checked box27686_30_gram1305_checked
+
+def box27686_30_gram1623 : Tree 12 := .split 4 0x9230637232707031 1 10 (63558453405296) box27686_30_gram1624 box27686_30_gram1633
+private theorem box27686_30_gram1623_checked : box27686_30_gram1623.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1622_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1623_run box27686_30_gram1623_left_eq box27686_30_gram1623_right_eq box27686_30_gram1624_checked box27686_30_gram1633_checked
+
+def box27686_30_gram1642 : Tree 12 := .split 3 0x923032707031 1 10 (63558453405296) box27686_30_gram1643 box27686_30_gram1654
+private theorem box27686_30_gram1642_checked : box27686_30_gram1642.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1622_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1642_run box27686_30_gram1642_left_eq box27686_30_gram1642_right_eq box27686_30_gram1643_checked box27686_30_gram1654_checked
+
+def box27686_30_gram1622 : Tree 12 := .split 0 0x0 3 7 (80466550703160) box27686_30_gram1623 box27686_30_gram1642
+private theorem box27686_30_gram1622_checked : box27686_30_gram1622.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1620_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1622_run box27686_30_gram1622_left_eq box27686_30_gram1622_right_eq box27686_30_gram1623_checked box27686_30_gram1642_checked
+
+def box27686_30_gram1620 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1621 box27686_30_gram1622
+private theorem box27686_30_gram1620_checked : box27686_30_gram1620.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1592_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1620_run box27686_30_gram1620_left_eq box27686_30_gram1620_right_eq box27686_30_gram1621_checked box27686_30_gram1622_checked
+
+def box27686_30_gram1592 : Tree 12 := .split 1 0x7031 1 10 (52331092921398) box27686_30_gram1593 box27686_30_gram1620
+private theorem box27686_30_gram1592_checked : box27686_30_gram1592.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1591_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1592_run box27686_30_gram1592_left_eq box27686_30_gram1592_right_eq box27686_30_gram1593_checked box27686_30_gram1620_checked
+
+def box27686_30_gram1690 : Tree 12 := .split 7 0x917397839830807387a192747031 1 10 (63558453405296) box27686_30_gram1691 box27686_30_gram1702
+private theorem box27686_30_gram1690_checked : box27686_30_gram1690.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1689_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1690_run box27686_30_gram1690_left_eq box27686_30_gram1690_right_eq box27686_30_gram1691_checked box27686_30_gram1702_checked
+
+def box27686_30_gram1689 : Tree 12 := .split 0 0x0 3 7 (103929748701853) box27686_30_gram1690 box27686_30_gram1719
+private theorem box27686_30_gram1689_checked : box27686_30_gram1689.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1687_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1689_run box27686_30_gram1689_left_eq box27686_30_gram1689_right_eq box27686_30_gram1690_checked box27686_30_gram1719_checked
+
+def box27686_30_gram1687 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1688 box27686_30_gram1689
+private theorem box27686_30_gram1687_checked : box27686_30_gram1687.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1671_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1687_run box27686_30_gram1687_left_eq box27686_30_gram1687_right_eq box27686_30_gram1688_checked box27686_30_gram1689_checked
+
+def box27686_30_gram1671 : Tree 12 := .split 1 0x8431 1 10 (52331092921398) box27686_30_gram1672 box27686_30_gram1687
+private theorem box27686_30_gram1671_checked : box27686_30_gram1671.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1591_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1671_run box27686_30_gram1671_left_eq box27686_30_gram1671_right_eq box27686_30_gram1672_checked box27686_30_gram1687_checked
+
+def box27686_30_gram1591 : Tree 12 := .split 1 0x4371 3 7 (92198149702507) box27686_30_gram1592 box27686_30_gram1671
+private theorem box27686_30_gram1591_checked : box27686_30_gram1591.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1577_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1591_run box27686_30_gram1591_left_eq box27686_30_gram1591_right_eq box27686_30_gram1592_checked box27686_30_gram1671_checked
+
+def box27686_30_gram1577 : Tree 12 := .split 0 0x0 1 7 (-73686828686628) box27686_30_gram1578 box27686_30_gram1591
+private theorem box27686_30_gram1577_checked : box27686_30_gram1577.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1576_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1577_run box27686_30_gram1577_left_eq box27686_30_gram1577_right_eq box27686_30_gram1578_checked box27686_30_gram1591_checked
+
+def box27686_30_gram1787 : Tree 12 := .split 3 0x923032707031 1 10 (86013174373092) box27686_30_gram1788 box27686_30_gram1805
+private theorem box27686_30_gram1787_checked : box27686_30_gram1787.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1786_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1787_run box27686_30_gram1787_left_eq box27686_30_gram1787_right_eq box27686_30_gram1788_checked box27686_30_gram1805_checked
+
+def box27686_30_gram1848 : Tree 12 := .split 0 0x0 1 7 (-40828986136859) box27686_30_gram1849 box27686_30_gram1856
+private theorem box27686_30_gram1848_checked : box27686_30_gram1848.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1828_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1848_run box27686_30_gram1848_left_eq box27686_30_gram1848_right_eq box27686_30_gram1849_checked box27686_30_gram1856_checked
+
+def box27686_30_gram1828 : Tree 12 := .split 3 0x923032707031 1 10 (86013174373092) box27686_30_gram1829 box27686_30_gram1848
+private theorem box27686_30_gram1828_checked : box27686_30_gram1828.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1786_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1828_run box27686_30_gram1828_left_eq box27686_30_gram1828_right_eq box27686_30_gram1829_checked box27686_30_gram1848_checked
+
+def box27686_30_gram1786 : Tree 12 := .split 0 0x0 3 7 (80466550703160) box27686_30_gram1787 box27686_30_gram1828
+private theorem box27686_30_gram1786_checked : box27686_30_gram1786.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1782_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1786_run box27686_30_gram1786_left_eq box27686_30_gram1786_right_eq box27686_30_gram1787_checked box27686_30_gram1828_checked
+
+def box27686_30_gram1782 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1783 box27686_30_gram1786
+private theorem box27686_30_gram1782_checked : box27686_30_gram1782.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1781_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1782_run box27686_30_gram1782_left_eq box27686_30_gram1782_right_eq box27686_30_gram1783_checked box27686_30_gram1786_checked
+
+def box27686_30_gram1868 : Tree 12 := .split 2 0x75a1a471 3 7 (80466550703160) box27686_30_gram1869 box27686_30_gram1884
+private theorem box27686_30_gram1868_checked : box27686_30_gram1868.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1867_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1868_run box27686_30_gram1868_left_eq box27686_30_gram1868_right_eq box27686_30_gram1869_checked box27686_30_gram1884_checked
+
+def box27686_30_gram1906 : Tree 12 := .split 1 0x2130 1 10 (108467895340888) box27686_30_gram1907 box27686_30_gram1922
+private theorem box27686_30_gram1906_checked : box27686_30_gram1906.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1905_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1906_run box27686_30_gram1906_left_eq box27686_30_gram1906_right_eq box27686_30_gram1907_checked box27686_30_gram1922_checked
+
+def box27686_30_gram1935 : Tree 12 := .split 0 0x0 1 10 (108467895340888) box27686_30_gram1936 box27686_30_gram1951
+private theorem box27686_30_gram1935_checked : box27686_30_gram1935.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1905_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1935_run box27686_30_gram1935_left_eq box27686_30_gram1935_right_eq box27686_30_gram1936_checked box27686_30_gram1951_checked
+
+def box27686_30_gram1905 : Tree 12 := .split 0 0x0 3 7 (80466550703160) box27686_30_gram1906 box27686_30_gram1935
+private theorem box27686_30_gram1905_checked : box27686_30_gram1905.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1867_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1905_run box27686_30_gram1905_left_eq box27686_30_gram1905_right_eq box27686_30_gram1906_checked box27686_30_gram1935_checked
+
+def box27686_30_gram1867 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1868 box27686_30_gram1905
+private theorem box27686_30_gram1867_checked : box27686_30_gram1867.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1781_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1867_run box27686_30_gram1867_left_eq box27686_30_gram1867_right_eq box27686_30_gram1868_checked box27686_30_gram1905_checked
+
+def box27686_30_gram1781 : Tree 12 := .split 0 0x0 1 10 (97240534856990) box27686_30_gram1782 box27686_30_gram1867
+private theorem box27686_30_gram1781_checked : box27686_30_gram1781.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1780_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1781_run box27686_30_gram1781_left_eq box27686_30_gram1781_right_eq box27686_30_gram1782_checked box27686_30_gram1867_checked
+
+def box27686_30_gram1977 : Tree 12 := .split 0 0x0 1 7 (-40828986136859) box27686_30_gram1978 box27686_30_gram1981
+private theorem box27686_30_gram1977_checked : box27686_30_gram1977.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1976_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1977_run box27686_30_gram1977_left_eq box27686_30_gram1977_right_eq box27686_30_gram1978_checked box27686_30_gram1981_checked
+
+def box27686_30_gram1994 : Tree 12 := .split 0 0x0 1 7 (-40828986136859) box27686_30_gram1995 box27686_30_gram2008
+private theorem box27686_30_gram1994_checked : box27686_30_gram1994.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1976_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1994_run box27686_30_gram1994_left_eq box27686_30_gram1994_right_eq box27686_30_gram1995_checked box27686_30_gram2008_checked
+
+def box27686_30_gram1976 : Tree 12 := .split 3 0x923032707031 1 10 (86013174373092) box27686_30_gram1977 box27686_30_gram1994
+private theorem box27686_30_gram1976_checked : box27686_30_gram1976.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1975_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1976_run box27686_30_gram1976_left_eq box27686_30_gram1976_right_eq box27686_30_gram1977_checked box27686_30_gram1994_checked
+
+def box27686_30_gram2031 : Tree 12 := .split 3 0x9273a273a371 1 7 (-40828986136859) box27686_30_gram2032 box27686_30_gram2041
+private theorem box27686_30_gram2031_checked : box27686_30_gram2031.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2019_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2031_run box27686_30_gram2031_left_eq box27686_30_gram2031_right_eq box27686_30_gram2032_checked box27686_30_gram2041_checked
+
+def box27686_30_gram2019 : Tree 12 := .split 3 0x403143717031 1 10 (86013174373092) box27686_30_gram2020 box27686_30_gram2031
+private theorem box27686_30_gram2019_checked : box27686_30_gram2019.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1975_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2019_run box27686_30_gram2019_left_eq box27686_30_gram2019_right_eq box27686_30_gram2020_checked box27686_30_gram2031_checked
+
+def box27686_30_gram1975 : Tree 12 := .split 0 0x0 3 7 (103929748701853) box27686_30_gram1976 box27686_30_gram2019
+private theorem box27686_30_gram1975_checked : box27686_30_gram1975.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1967_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1975_run box27686_30_gram1975_left_eq box27686_30_gram1975_right_eq box27686_30_gram1976_checked box27686_30_gram2019_checked
+
+def box27686_30_gram1967 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram1968 box27686_30_gram1975
+private theorem box27686_30_gram1967_checked : box27686_30_gram1967.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1966_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1967_run box27686_30_gram1967_left_eq box27686_30_gram1967_right_eq box27686_30_gram1968_checked box27686_30_gram1975_checked
+
+def box27686_30_gram2057 : Tree 12 := .split 6 0xa273507375a1a37132717031 3 7 (103929748701853) box27686_30_gram2058 box27686_30_gram2081
+private theorem box27686_30_gram2057_checked : box27686_30_gram2057.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2056_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2057_run box27686_30_gram2057_left_eq box27686_30_gram2057_right_eq box27686_30_gram2058_checked box27686_30_gram2081_checked
+
+def box27686_30_gram2093 : Tree 12 := .split 0 0x0 1 10 (108467895340888) box27686_30_gram2094 box27686_30_gram2119
+private theorem box27686_30_gram2093_checked : box27686_30_gram2093.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2092_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2093_run box27686_30_gram2093_left_eq box27686_30_gram2093_right_eq box27686_30_gram2094_checked box27686_30_gram2119_checked
+
+def box27686_30_gram2138 : Tree 12 := .split 1 0x4371 1 10 (108467895340888) box27686_30_gram2139 box27686_30_gram2160
+private theorem box27686_30_gram2138_checked : box27686_30_gram2138.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2092_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2138_run box27686_30_gram2138_left_eq box27686_30_gram2138_right_eq box27686_30_gram2139_checked box27686_30_gram2160_checked
+
+def box27686_30_gram2092 : Tree 12 := .split 0 0x0 3 7 (103929748701853) box27686_30_gram2093 box27686_30_gram2138
+private theorem box27686_30_gram2092_checked : box27686_30_gram2092.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2056_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2092_run box27686_30_gram2092_left_eq box27686_30_gram2092_right_eq box27686_30_gram2093_checked box27686_30_gram2138_checked
+
+def box27686_30_gram2056 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram2057 box27686_30_gram2092
+private theorem box27686_30_gram2056_checked : box27686_30_gram2056.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1966_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2056_run box27686_30_gram2056_left_eq box27686_30_gram2056_right_eq box27686_30_gram2057_checked box27686_30_gram2092_checked
+
+def box27686_30_gram1966 : Tree 12 := .split 0 0x0 1 10 (97240534856990) box27686_30_gram1967 box27686_30_gram2056
+private theorem box27686_30_gram1966_checked : box27686_30_gram1966.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1780_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1966_run box27686_30_gram1966_left_eq box27686_30_gram1966_right_eq box27686_30_gram1967_checked box27686_30_gram2056_checked
+
+def box27686_30_gram1780 : Tree 12 := .split 0 0x0 3 7 (92198149702507) box27686_30_gram1781 box27686_30_gram1966
+private theorem box27686_30_gram1780_checked : box27686_30_gram1780.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1734_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1780_run box27686_30_gram1780_left_eq box27686_30_gram1780_right_eq box27686_30_gram1781_checked box27686_30_gram1966_checked
+
+def box27686_30_gram1734 : Tree 12 := .split 0 0x0 1 7 (-73686828686628) box27686_30_gram1735 box27686_30_gram1780
+private theorem box27686_30_gram1734_checked : box27686_30_gram1734.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1576_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1734_run box27686_30_gram1734_left_eq box27686_30_gram1734_right_eq box27686_30_gram1735_checked box27686_30_gram1780_checked
+
+def box27686_30_gram1576 : Tree 12 := .split 0 0x0 1 10 (74785813889194) box27686_30_gram1577 box27686_30_gram1734
+private theorem box27686_30_gram1576_checked : box27686_30_gram1576.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1190_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1576_run box27686_30_gram1576_left_eq box27686_30_gram1576_right_eq box27686_30_gram1577_checked box27686_30_gram1734_checked
+
+def box27686_30_gram1190 : Tree 12 := .split 0 0x0 3 7 (68734951703814) box27686_30_gram1191 box27686_30_gram1576
+private theorem box27686_30_gram1190_checked : box27686_30_gram1190.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1154_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1190_run box27686_30_gram1190_left_eq box27686_30_gram1190_right_eq box27686_30_gram1191_checked box27686_30_gram1576_checked
+
+def box27686_30_gram1154 : Tree 12 := .split 0 0x0 1 7 (-117497285419654) box27686_30_gram1155 box27686_30_gram1190
+private theorem box27686_30_gram1154_checked : box27686_30_gram1154.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1153_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1154_run box27686_30_gram1154_left_eq box27686_30_gram1154_right_eq box27686_30_gram1155_checked box27686_30_gram1190_checked
+
+def box27686_30_gram2217 : Tree 12 := .split 2 0x92303270 1 10 (130922616308685) box27686_30_gram2218 box27686_30_gram2225
+private theorem box27686_30_gram2217_checked : box27686_30_gram2217.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2216_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2217_run box27686_30_gram2217_left_eq box27686_30_gram2217_right_eq box27686_30_gram2218_checked box27686_30_gram2225_checked
+
+def box27686_30_gram2216 : Tree 12 := .split 2 0x95417031 3 7 (33540154705774) box27686_30_gram2217 box27686_30_gram2240
+private theorem box27686_30_gram2216_checked : box27686_30_gram2216.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2200_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2216_run box27686_30_gram2216_left_eq box27686_30_gram2216_right_eq box27686_30_gram2217_checked box27686_30_gram2240_checked
+
+def box27686_30_gram2200 : Tree 12 := .split 4 0x4351a94154a1a471 1 7 (-95592057053141) box27686_30_gram2201 box27686_30_gram2216
+private theorem box27686_30_gram2200_checked : box27686_30_gram2200.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2199_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2200_run box27686_30_gram2200_left_eq box27686_30_gram2200_right_eq box27686_30_gram2201_checked box27686_30_gram2216_checked
+
+def box27686_30_gram2254 : Tree 12 := .split 12 0x98a397a395415041a940a073a341403154a1a47143717031 3 7 (33540154705774) box27686_30_gram2255 box27686_30_gram2274
+private theorem box27686_30_gram2254_checked : box27686_30_gram2254.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2253_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2254_run box27686_30_gram2254_left_eq box27686_30_gram2254_right_eq box27686_30_gram2255_checked box27686_30_gram2274_checked
+
+def box27686_30_gram2290 : Tree 12 := .split 1 0x7031 1 10 (153377337276481) box27686_30_gram2291 box27686_30_gram2302
+private theorem box27686_30_gram2290_checked : box27686_30_gram2290.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2289_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2290_run box27686_30_gram2290_left_eq box27686_30_gram2290_right_eq box27686_30_gram2291_checked box27686_30_gram2302_checked
+
+def box27686_30_gram2289 : Tree 12 := .split 5 0x92309541327054717031 3 7 (33540154705774) box27686_30_gram2290 box27686_30_gram2307
+private theorem box27686_30_gram2289_checked : box27686_30_gram2289.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2253_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2289_run box27686_30_gram2289_left_eq box27686_30_gram2289_right_eq box27686_30_gram2290_checked box27686_30_gram2307_checked
+
+def box27686_30_gram2253 : Tree 12 := .split 4 0x43a7a471a351a931 1 7 (-95592057053141) box27686_30_gram2254 box27686_30_gram2289
+private theorem box27686_30_gram2253_checked : box27686_30_gram2253.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2199_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2253_run box27686_30_gram2253_left_eq box27686_30_gram2253_right_eq box27686_30_gram2254_checked box27686_30_gram2289_checked
+
+def box27686_30_gram2199 : Tree 12 := .split 0 0x0 1 10 (142149976792583) box27686_30_gram2200 box27686_30_gram2253
+private theorem box27686_30_gram2199_checked : box27686_30_gram2199.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2198_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2199_run box27686_30_gram2199_left_eq box27686_30_gram2199_right_eq box27686_30_gram2200_checked box27686_30_gram2253_checked
+
+def box27686_30_gram2345 : Tree 12 := .split 1 0x75a1 3 7 (57003352704467) box27686_30_gram2346 box27686_30_gram2365
+private theorem box27686_30_gram2345_checked : box27686_30_gram2345.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2327_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2345_run box27686_30_gram2345_left_eq box27686_30_gram2345_right_eq box27686_30_gram2346_checked box27686_30_gram2365_checked
+
+def box27686_30_gram2327 : Tree 12 := .split 3 0x435154a1a471 1 7 (-95592057053141) box27686_30_gram2328 box27686_30_gram2345
+private theorem box27686_30_gram2327_checked : box27686_30_gram2327.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2326_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2327_run box27686_30_gram2327_left_eq box27686_30_gram2327_right_eq box27686_30_gram2328_checked box27686_30_gram2345_checked
+
+def box27686_30_gram2418 : Tree 12 := .split 2 0x92409731 1 10 (153377337276481) box27686_30_gram2419 box27686_30_gram2432
+private theorem box27686_30_gram2418_checked : box27686_30_gram2418.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2396_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2418_run box27686_30_gram2418_left_eq box27686_30_gram2418_right_eq box27686_30_gram2419_checked box27686_30_gram2432_checked
+
+def box27686_30_gram2396 : Tree 12 := .split 2 0x954154a1 3 7 (57003352704467) box27686_30_gram2397 box27686_30_gram2418
+private theorem box27686_30_gram2396_checked : box27686_30_gram2396.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2384_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2396_run box27686_30_gram2396_left_eq box27686_30_gram2396_right_eq box27686_30_gram2397_checked box27686_30_gram2418_checked
+
+def box27686_30_gram2384 : Tree 12 := .split 0 0x0 1 7 (-95592057053141) box27686_30_gram2385 box27686_30_gram2396
+private theorem box27686_30_gram2384_checked : box27686_30_gram2384.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2326_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2384_run box27686_30_gram2384_left_eq box27686_30_gram2384_right_eq box27686_30_gram2385_checked box27686_30_gram2396_checked
+
+def box27686_30_gram2326 : Tree 12 := .split 0 0x0 1 10 (142149976792583) box27686_30_gram2327 box27686_30_gram2384
+private theorem box27686_30_gram2326_checked : box27686_30_gram2326.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2198_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2326_run box27686_30_gram2326_left_eq box27686_30_gram2326_right_eq box27686_30_gram2327_checked box27686_30_gram2384_checked
+
+def box27686_30_gram2198 : Tree 12 := .split 0 0x0 3 7 (45271753705121) box27686_30_gram2199 box27686_30_gram2326
+private theorem box27686_30_gram2198_checked : box27686_30_gram2198.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2197_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2198_run box27686_30_gram2198_left_eq box27686_30_gram2198_right_eq box27686_30_gram2199_checked box27686_30_gram2326_checked
+
+def box27686_30_gram2451 : Tree 12 := .split 1 0x75a1 1 7 (-62734214503372) box27686_30_gram2452 box27686_30_gram2459
+private theorem box27686_30_gram2451_checked : box27686_30_gram2451.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2443_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2451_run box27686_30_gram2451_left_eq box27686_30_gram2451_right_eq box27686_30_gram2452_checked box27686_30_gram2459_checked
+
+def box27686_30_gram2443 : Tree 12 := .split 1 0x9230 1 10 (130922616308685) box27686_30_gram2444 box27686_30_gram2451
+private theorem box27686_30_gram2443_checked : box27686_30_gram2443.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2442_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2443_run box27686_30_gram2443_left_eq box27686_30_gram2443_right_eq box27686_30_gram2444_checked box27686_30_gram2451_checked
+
+def box27686_30_gram2478 : Tree 12 := .split 0 0x0 1 7 (-62734214503372) box27686_30_gram2479 box27686_30_gram2486
+private theorem box27686_30_gram2478_checked : box27686_30_gram2478.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2470_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2478_run box27686_30_gram2478_left_eq box27686_30_gram2478_right_eq box27686_30_gram2479_checked box27686_30_gram2486_checked
+
+def box27686_30_gram2470 : Tree 12 := .split 1 0x9230 1 10 (130922616308685) box27686_30_gram2471 box27686_30_gram2478
+private theorem box27686_30_gram2470_checked : box27686_30_gram2470.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2442_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2470_run box27686_30_gram2470_left_eq box27686_30_gram2470_right_eq box27686_30_gram2471_checked box27686_30_gram2478_checked
+
+def box27686_30_gram2442 : Tree 12 := .split 6 0xa941954143a7a4715471a371 3 7 (33540154705774) box27686_30_gram2443 box27686_30_gram2470
+private theorem box27686_30_gram2442_checked : box27686_30_gram2442.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2441_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2442_run box27686_30_gram2442_left_eq box27686_30_gram2442_right_eq box27686_30_gram2443_checked box27686_30_gram2470_checked
+
+def box27686_30_gram2494 : Tree 12 := .split 10 0x765361522130321052732173a371537121303210 1 10 (130922616308685) box27686_30_gram2495 box27686_30_gram2510
+private theorem box27686_30_gram2494_checked : box27686_30_gram2494.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2493_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2494_run box27686_30_gram2494_left_eq box27686_30_gram2494_right_eq box27686_30_gram2495_checked box27686_30_gram2510_checked
+
+def box27686_30_gram2547 : Tree 12 := .split 1 0x54a1 1 7 (-40828986136859) box27686_30_gram2548 box27686_30_gram2563
+private theorem box27686_30_gram2547_checked : box27686_30_gram2547.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2527_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2547_run box27686_30_gram2547_left_eq box27686_30_gram2547_right_eq box27686_30_gram2548_checked box27686_30_gram2563_checked
+
+def box27686_30_gram2527 : Tree 12 := .split 5 0x32102173213032102173 1 10 (130922616308685) box27686_30_gram2528 box27686_30_gram2547
+private theorem box27686_30_gram2527_checked : box27686_30_gram2527.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2493_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2527_run box27686_30_gram2527_left_eq box27686_30_gram2527_right_eq box27686_30_gram2528_checked box27686_30_gram2547_checked
+
+def box27686_30_gram2493 : Tree 12 := .split 11 0x92302130632032102173213032102173607275a17031 3 7 (33540154705774) box27686_30_gram2494 box27686_30_gram2527
+private theorem box27686_30_gram2493_checked : box27686_30_gram2493.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2441_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2493_run box27686_30_gram2493_left_eq box27686_30_gram2493_right_eq box27686_30_gram2494_checked box27686_30_gram2527_checked
+
+def box27686_30_gram2441 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram2442 box27686_30_gram2493
+private theorem box27686_30_gram2441_checked : box27686_30_gram2441.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2440_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2441_run box27686_30_gram2441_left_eq box27686_30_gram2441_right_eq box27686_30_gram2442_checked box27686_30_gram2493_checked
+
+def box27686_30_gram2585 : Tree 12 := .split 1 0x7031 1 10 (153377337276481) box27686_30_gram2586 box27686_30_gram2597
+private theorem box27686_30_gram2585_checked : box27686_30_gram2585.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2575_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2585_run box27686_30_gram2585_left_eq box27686_30_gram2585_right_eq box27686_30_gram2586_checked box27686_30_gram2597_checked
+
+def box27686_30_gram2575 : Tree 12 := .split 6 0x9230954143a7a4715471a371 3 7 (33540154705774) box27686_30_gram2576 box27686_30_gram2585
+private theorem box27686_30_gram2575_checked : box27686_30_gram2575.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2574_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2575_run box27686_30_gram2575_left_eq box27686_30_gram2575_right_eq box27686_30_gram2576_checked box27686_30_gram2585_checked
+
+def box27686_30_gram2574 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram2575 box27686_30_gram2602
+private theorem box27686_30_gram2574_checked : box27686_30_gram2574.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2440_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2574_run box27686_30_gram2574_left_eq box27686_30_gram2574_right_eq box27686_30_gram2575_checked box27686_30_gram2602_checked
+
+def box27686_30_gram2440 : Tree 12 := .split 2 0x32707031 1 10 (142149976792583) box27686_30_gram2441 box27686_30_gram2574
+private theorem box27686_30_gram2440_checked : box27686_30_gram2440.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2439_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2440_run box27686_30_gram2440_left_eq box27686_30_gram2440_right_eq box27686_30_gram2441_checked box27686_30_gram2574_checked
+
+def box27686_30_gram2618 : Tree 12 := .split 3 0x923032707031 1 10 (130922616308685) box27686_30_gram2619 box27686_30_gram2628
+private theorem box27686_30_gram2618_checked : box27686_30_gram2618.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2617_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2618_run box27686_30_gram2618_left_eq box27686_30_gram2618_right_eq box27686_30_gram2619_checked box27686_30_gram2628_checked
+
+def box27686_30_gram2645 : Tree 12 := .split 3 0x923032707031 1 10 (130922616308685) box27686_30_gram2646 box27686_30_gram2657
+private theorem box27686_30_gram2645_checked : box27686_30_gram2645.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2617_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2645_run box27686_30_gram2645_left_eq box27686_30_gram2645_right_eq box27686_30_gram2646_checked box27686_30_gram2657_checked
+
+def box27686_30_gram2617 : Tree 12 := .split 0 0x0 3 7 (57003352704467) box27686_30_gram2618 box27686_30_gram2645
+private theorem box27686_30_gram2617_checked : box27686_30_gram2617.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2616_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2617_run box27686_30_gram2617_left_eq box27686_30_gram2617_right_eq box27686_30_gram2618_checked box27686_30_gram2645_checked
+
+def box27686_30_gram2693 : Tree 12 := .split 12 0x321021732130321043a7637275a154a1a471a37121303210 1 7 (-40828986136859) box27686_30_gram2694 box27686_30_gram2707
+private theorem box27686_30_gram2693_checked : box27686_30_gram2693.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2673_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2693_run box27686_30_gram2693_left_eq box27686_30_gram2693_right_eq box27686_30_gram2694_checked box27686_30_gram2707_checked
+
+def box27686_30_gram2673 : Tree 12 := .split 13 0x2173321021732130321021733210217332102130321092302130 1 10 (130922616308685) box27686_30_gram2674 box27686_30_gram2693
+private theorem box27686_30_gram2673_checked : box27686_30_gram2673.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2672_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2673_run box27686_30_gram2673_left_eq box27686_30_gram2673_right_eq box27686_30_gram2674_checked box27686_30_gram2693_checked
+
+def box27686_30_gram2720 : Tree 12 := .split 3 0x923032707031 1 10 (130922616308685) box27686_30_gram2721 box27686_30_gram2736
+private theorem box27686_30_gram2720_checked : box27686_30_gram2720.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2672_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2720_run box27686_30_gram2720_left_eq box27686_30_gram2720_right_eq box27686_30_gram2721_checked box27686_30_gram2736_checked
+
+def box27686_30_gram2672 : Tree 12 := .split 0 0x0 3 7 (57003352704467) box27686_30_gram2673 box27686_30_gram2720
+private theorem box27686_30_gram2672_checked : box27686_30_gram2672.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2616_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2672_run box27686_30_gram2672_left_eq box27686_30_gram2672_right_eq box27686_30_gram2673_checked box27686_30_gram2720_checked
+
+def box27686_30_gram2616 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram2617 box27686_30_gram2672
+private theorem box27686_30_gram2616_checked : box27686_30_gram2616.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2615_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2616_run box27686_30_gram2616_left_eq box27686_30_gram2616_right_eq box27686_30_gram2617_checked box27686_30_gram2672_checked
+
+def box27686_30_gram2760 : Tree 12 := .split 0 0x0 1 7 (-62734214503372) box27686_30_gram2761 box27686_30_gram2768
+private theorem box27686_30_gram2760_checked : box27686_30_gram2760.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2759_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2760_run box27686_30_gram2760_left_eq box27686_30_gram2760_right_eq box27686_30_gram2761_checked box27686_30_gram2768_checked
+
+def box27686_30_gram2759 : Tree 12 := .split 2 0x92303270 1 10 (153377337276481) box27686_30_gram2760 box27686_30_gram2777
+private theorem box27686_30_gram2759_checked : box27686_30_gram2759.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2758_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2759_run box27686_30_gram2759_left_eq box27686_30_gram2759_right_eq box27686_30_gram2760_checked box27686_30_gram2777_checked
+
+def box27686_30_gram2785 : Tree 12 := .split 0 0x0 1 7 (-62734214503372) box27686_30_gram2786 box27686_30_gram2793
+private theorem box27686_30_gram2785_checked : box27686_30_gram2785.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2784_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2785_run box27686_30_gram2785_left_eq box27686_30_gram2785_right_eq box27686_30_gram2786_checked box27686_30_gram2793_checked
+
+def box27686_30_gram2784 : Tree 12 := .split 4 0x923043a7a3713270 1 10 (153377337276481) box27686_30_gram2785 box27686_30_gram2804
+private theorem box27686_30_gram2784_checked : box27686_30_gram2784.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2758_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2784_run box27686_30_gram2784_left_eq box27686_30_gram2784_right_eq box27686_30_gram2785_checked box27686_30_gram2804_checked
+
+def box27686_30_gram2758 : Tree 12 := .split 2 0xa4717031 3 7 (57003352704467) box27686_30_gram2759 box27686_30_gram2784
+private theorem box27686_30_gram2758_checked : box27686_30_gram2758.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2757_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2758_run box27686_30_gram2758_left_eq box27686_30_gram2758_right_eq box27686_30_gram2759_checked box27686_30_gram2784_checked
+
+def box27686_30_gram2813 : Tree 12 := .split 4 0x92303270a4717031 3 7 (57003352704467) box27686_30_gram2814 box27686_30_gram2829
+private theorem box27686_30_gram2813_checked : box27686_30_gram2813.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2757_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2813_run box27686_30_gram2813_left_eq box27686_30_gram2813_right_eq box27686_30_gram2814_checked box27686_30_gram2829_checked
+
+def box27686_30_gram2757 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram2758 box27686_30_gram2813
+private theorem box27686_30_gram2757_checked : box27686_30_gram2757.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2615_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2757_run box27686_30_gram2757_left_eq box27686_30_gram2757_right_eq box27686_30_gram2758_checked box27686_30_gram2813_checked
+
+def box27686_30_gram2615 : Tree 12 := .split 0 0x0 1 10 (142149976792583) box27686_30_gram2616 box27686_30_gram2757
+private theorem box27686_30_gram2615_checked : box27686_30_gram2615.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2439_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2615_run box27686_30_gram2615_left_eq box27686_30_gram2615_right_eq box27686_30_gram2616_checked box27686_30_gram2757_checked
+
+def box27686_30_gram2439 : Tree 12 := .split 0 0x0 3 7 (45271753705121) box27686_30_gram2440 box27686_30_gram2615
+private theorem box27686_30_gram2439_checked : box27686_30_gram2439.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2197_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2439_run box27686_30_gram2439_left_eq box27686_30_gram2439_right_eq box27686_30_gram2440_checked box27686_30_gram2615_checked
+
+def box27686_30_gram2197 : Tree 12 := .split 0 0x0 1 7 (-73686828686628) box27686_30_gram2198 box27686_30_gram2439
+private theorem box27686_30_gram2197_checked : box27686_30_gram2197.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2196_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2197_run box27686_30_gram2197_left_eq box27686_30_gram2197_right_eq box27686_30_gram2198_checked box27686_30_gram2439_checked
+
+def box27686_30_gram2196 : Tree 12 := .split 0 0x0 1 10 (164604697760379) box27686_30_gram2197 box27686_30_gram2844
+private theorem box27686_30_gram2196_checked : box27686_30_gram2196.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2195_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2196_run box27686_30_gram2196_left_eq box27686_30_gram2196_right_eq box27686_30_gram2197_checked box27686_30_gram2844_checked
+
+def box27686_30_gram2851 : Tree 12 := .split 1 0x75a1 3 7 (80466550703160) box27686_30_gram2852 box27686_30_gram2867
+private theorem box27686_30_gram2851_checked : box27686_30_gram2851.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2849_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2851_run box27686_30_gram2851_left_eq box27686_30_gram2851_right_eq box27686_30_gram2852_checked box27686_30_gram2867_checked
+
+def box27686_30_gram2849 : Tree 12 := .split 0 0x0 1 7 (-95592057053141) box27686_30_gram2850 box27686_30_gram2851
+private theorem box27686_30_gram2849_checked : box27686_30_gram2849.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2848_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2849_run box27686_30_gram2849_left_eq box27686_30_gram2849_right_eq box27686_30_gram2850_checked box27686_30_gram2851_checked
+
+def box27686_30_gram2848 : Tree 12 := .split 0 0x0 1 10 (142149976792583) box27686_30_gram2849 box27686_30_gram2876
+private theorem box27686_30_gram2848_checked : box27686_30_gram2848.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2847_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2848_run box27686_30_gram2848_left_eq box27686_30_gram2848_right_eq box27686_30_gram2849_checked box27686_30_gram2876_checked
+
+def box27686_30_gram2847 : Tree 12 := .split 1 0x3271 3 7 (92198149702507) box27686_30_gram2848 box27686_30_gram2893
+private theorem box27686_30_gram2847_checked : box27686_30_gram2847.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2846_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2847_run box27686_30_gram2847_left_eq box27686_30_gram2847_right_eq box27686_30_gram2848_checked box27686_30_gram2893_checked
+
+def box27686_30_gram2898 : Tree 12 := .split 0 0x0 1 10 (130922616308685) box27686_30_gram2899 box27686_30_gram2914
+private theorem box27686_30_gram2898_checked : box27686_30_gram2898.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2897_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2898_run box27686_30_gram2898_left_eq box27686_30_gram2898_right_eq box27686_30_gram2899_checked box27686_30_gram2914_checked
+
+def box27686_30_gram2929 : Tree 12 := .split 0 0x0 1 10 (130922616308685) box27686_30_gram2930 box27686_30_gram2945
+private theorem box27686_30_gram2929_checked : box27686_30_gram2929.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2897_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2929_run box27686_30_gram2929_left_eq box27686_30_gram2929_right_eq box27686_30_gram2930_checked box27686_30_gram2945_checked
+
+def box27686_30_gram2897 : Tree 12 := .split 0 0x0 3 7 (80466550703160) box27686_30_gram2898 box27686_30_gram2929
+private theorem box27686_30_gram2897_checked : box27686_30_gram2897.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2896_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2897_run box27686_30_gram2897_left_eq box27686_30_gram2897_right_eq box27686_30_gram2898_checked box27686_30_gram2929_checked
+
+def box27686_30_gram2959 : Tree 12 := .split 0 0x0 1 10 (130922616308685) box27686_30_gram2960 box27686_30_gram2973
+private theorem box27686_30_gram2959_checked : box27686_30_gram2959.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2958_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2959_run box27686_30_gram2959_left_eq box27686_30_gram2959_right_eq box27686_30_gram2960_checked box27686_30_gram2973_checked
+
+def box27686_30_gram2958 : Tree 12 := .split 0 0x0 3 7 (80466550703160) box27686_30_gram2959 box27686_30_gram2984
+private theorem box27686_30_gram2958_checked : box27686_30_gram2958.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2896_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2958_run box27686_30_gram2958_left_eq box27686_30_gram2958_right_eq box27686_30_gram2959_checked box27686_30_gram2984_checked
+
+def box27686_30_gram2896 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram2897 box27686_30_gram2958
+private theorem box27686_30_gram2896_checked : box27686_30_gram2896.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2895_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2896_run box27686_30_gram2896_left_eq box27686_30_gram2896_right_eq box27686_30_gram2897_checked box27686_30_gram2958_checked
+
+def box27686_30_gram3007 : Tree 12 := .split 2 0xa3717031 1 10 (153377337276481) box27686_30_gram3008 box27686_30_gram3027
+private theorem box27686_30_gram3007_checked : box27686_30_gram3007.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3006_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3007_run box27686_30_gram3007_left_eq box27686_30_gram3007_right_eq box27686_30_gram3008_checked box27686_30_gram3027_checked
+
+def box27686_30_gram3032 : Tree 12 := .split 1 0x9230 1 10 (153377337276481) box27686_30_gram3033 box27686_30_gram3050
+private theorem box27686_30_gram3032_checked : box27686_30_gram3032.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3006_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3032_run box27686_30_gram3032_left_eq box27686_30_gram3032_right_eq box27686_30_gram3033_checked box27686_30_gram3050_checked
+
+def box27686_30_gram3006 : Tree 12 := .split 0 0x0 3 7 (80466550703160) box27686_30_gram3007 box27686_30_gram3032
+private theorem box27686_30_gram3006_checked : box27686_30_gram3006.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3005_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3006_run box27686_30_gram3006_left_eq box27686_30_gram3006_right_eq box27686_30_gram3007_checked box27686_30_gram3032_checked
+
+def box27686_30_gram3005 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram3006 box27686_30_gram3055
+private theorem box27686_30_gram3005_checked : box27686_30_gram3005.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2895_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3005_run box27686_30_gram3005_left_eq box27686_30_gram3005_right_eq box27686_30_gram3006_checked box27686_30_gram3055_checked
+
+def box27686_30_gram2895 : Tree 12 := .split 0 0x0 1 10 (142149976792583) box27686_30_gram2896 box27686_30_gram3005
+private theorem box27686_30_gram2895_checked : box27686_30_gram2895.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2894_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2895_run box27686_30_gram2895_left_eq box27686_30_gram2895_right_eq box27686_30_gram2896_checked box27686_30_gram3005_checked
+
+def box27686_30_gram3066 : Tree 12 := .split 2 0x75a13271 3 7 (103929748701853) box27686_30_gram3067 box27686_30_gram3088
+private theorem box27686_30_gram3066_checked : box27686_30_gram3066.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3065_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3066_run box27686_30_gram3066_left_eq box27686_30_gram3066_right_eq box27686_30_gram3067_checked box27686_30_gram3088_checked
+
+def box27686_30_gram3065 : Tree 12 := .split 0 0x0 1 7 (-51781600320115) box27686_30_gram3066 box27686_30_gram3095
+private theorem box27686_30_gram3065_checked : box27686_30_gram3065.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3064_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3065_run box27686_30_gram3065_left_eq box27686_30_gram3065_right_eq box27686_30_gram3066_checked box27686_30_gram3095_checked
+
+def box27686_30_gram3064 : Tree 12 := .split 0 0x0 1 10 (142149976792583) box27686_30_gram3065 box27686_30_gram3120
+private theorem box27686_30_gram3064_checked : box27686_30_gram3064.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2894_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3064_run box27686_30_gram3064_left_eq box27686_30_gram3064_right_eq box27686_30_gram3065_checked box27686_30_gram3120_checked
+
+def box27686_30_gram2894 : Tree 12 := .split 0 0x0 3 7 (92198149702507) box27686_30_gram2895 box27686_30_gram3064
+private theorem box27686_30_gram2894_checked : box27686_30_gram2894.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2846_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2894_run box27686_30_gram2894_left_eq box27686_30_gram2894_right_eq box27686_30_gram2895_checked box27686_30_gram3064_checked
+
+def box27686_30_gram2846 : Tree 12 := .split 0 0x0 1 7 (-73686828686628) box27686_30_gram2847 box27686_30_gram2894
+private theorem box27686_30_gram2846_checked : box27686_30_gram2846.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2845_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2846_run box27686_30_gram2846_left_eq box27686_30_gram2846_right_eq box27686_30_gram2847_checked box27686_30_gram2894_checked
+
+def box27686_30_gram2845 : Tree 12 := .split 0 0x0 1 10 (164604697760379) box27686_30_gram2846 box27686_30_gram3139
+private theorem box27686_30_gram2845_checked : box27686_30_gram2845.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2195_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2845_run box27686_30_gram2845_left_eq box27686_30_gram2845_right_eq box27686_30_gram2846_checked box27686_30_gram3139_checked
+
+def box27686_30_gram2195 : Tree 12 := .split 0 0x0 3 7 (68734951703814) box27686_30_gram2196 box27686_30_gram2845
+private theorem box27686_30_gram2195_checked : box27686_30_gram2195.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram2169_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2195_run box27686_30_gram2195_left_eq box27686_30_gram2195_right_eq box27686_30_gram2196_checked box27686_30_gram2845_checked
+
+def box27686_30_gram2169 : Tree 12 := .split 0 0x0 1 7 (-117497285419654) box27686_30_gram2170 box27686_30_gram2195
+private theorem box27686_30_gram2169_checked : box27686_30_gram2169.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1153_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram2169_run box27686_30_gram2169_left_eq box27686_30_gram2169_right_eq box27686_30_gram2170_checked box27686_30_gram2195_checked
+
+def box27686_30_gram1153 : Tree 12 := .split 0 0x0 1 10 (119695255824787) box27686_30_gram1154 box27686_30_gram2169
+private theorem box27686_30_gram1153_checked : box27686_30_gram1153.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1152_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1153_run box27686_30_gram1153_left_eq box27686_30_gram1153_right_eq box27686_30_gram1154_checked box27686_30_gram2169_checked
+
+def box27686_30_gram3160 : Tree 12 := .split 1 0xa471 3 7 (127392946700546) box27686_30_gram3161 box27686_30_gram3174
+private theorem box27686_30_gram3160_checked : box27686_30_gram3160.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3158_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3160_run box27686_30_gram3160_left_eq box27686_30_gram3160_right_eq box27686_30_gram3161_checked box27686_30_gram3174_checked
+
+def box27686_30_gram3158 : Tree 12 := .split 0 0x0 1 7 (-51391522361056) box27686_30_gram3159 box27686_30_gram3160
+private theorem box27686_30_gram3158_checked : box27686_30_gram3158.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3157_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3158_run box27686_30_gram3158_left_eq box27686_30_gram3158_right_eq box27686_30_gram3159_checked box27686_30_gram3160_checked
+
+def box27686_30_gram3157 : Tree 12 := .split 1 0xa273 1 10 (97240534856990) box27686_30_gram3158 box27686_30_gram3177
+private theorem box27686_30_gram3157_checked : box27686_30_gram3157.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3156_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3157_run box27686_30_gram3157_left_eq box27686_30_gram3157_right_eq box27686_30_gram3158_checked box27686_30_gram3177_checked
+
+def box27686_30_gram3156 : Tree 12 := .split 0 0x0 3 7 (139124545699893) box27686_30_gram3157 box27686_30_gram3194
+private theorem box27686_30_gram3156_checked : box27686_30_gram3156.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3154_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3156_run box27686_30_gram3156_left_eq box27686_30_gram3156_right_eq box27686_30_gram3157_checked box27686_30_gram3194_checked
+
+def box27686_30_gram3154 : Tree 12 := .split 0 0x0 1 7 (-72906672768509) box27686_30_gram3155 box27686_30_gram3156
+private theorem box27686_30_gram3154_checked : box27686_30_gram3154.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3142_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3154_run box27686_30_gram3154_left_eq box27686_30_gram3154_right_eq box27686_30_gram3155_checked box27686_30_gram3156_checked
+
+def box27686_30_gram3142 : Tree 12 := .split 0 0x0 1 10 (74785813889194) box27686_30_gram3143 box27686_30_gram3154
+private theorem box27686_30_gram3142_checked : box27686_30_gram3142.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3141_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3142_run box27686_30_gram3142_left_eq box27686_30_gram3142_right_eq box27686_30_gram3143_checked box27686_30_gram3154_checked
+
+def box27686_30_gram3141 : Tree 12 := .split 0 0x0 3 7 (162587743698586) box27686_30_gram3142 box27686_30_gram3195
+private theorem box27686_30_gram3141_checked : box27686_30_gram3141.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram3140_left = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3141_run box27686_30_gram3141_left_eq box27686_30_gram3141_right_eq box27686_30_gram3142_checked box27686_30_gram3195_checked
+
+def box27686_30_gram3140 : Tree 12 := .split 10 0x3210713221303210923021303210213070933271 1 10 (119695255824787) box27686_30_gram3141 box27686_30_gram3196
+private theorem box27686_30_gram3140_checked : box27686_30_gram3140.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram1152_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram3140_run box27686_30_gram3140_left_eq box27686_30_gram3140_right_eq box27686_30_gram3141_checked box27686_30_gram3196_checked
+
+def box27686_30_gram1152 : Tree 12 := .split 0 0x0 3 7 (115661347701200) box27686_30_gram1153 box27686_30_gram3140
+private theorem box27686_30_gram1152_checked : box27686_30_gram1152.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_gram0_right = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram1152_run box27686_30_gram1152_left_eq box27686_30_gram1152_right_eq box27686_30_gram1153_checked box27686_30_gram3140_checked
+
+def box27686_30_gram0 : Tree 12 := .split 3 0x439091403210 3 7 (21808555706428) box27686_30_gram1 box27686_30_gram1152
+private theorem box27686_30_gram0_checked : box27686_30_gram0.checkToFrom row27686Orientation.signs (fun _ => false) box27686_30_start = true :=
+  Tree.checkToFrom_split_eq box27686_30_gram0_run box27686_30_gram0_left_eq box27686_30_gram0_right_eq box27686_30_gram1_checked box27686_30_gram1152_checked
+
+def box27686_30 : CoherenceTree 12 := .box box27686_30_gram0
+
+theorem box27686_30_checked : box27686_30.withAngles row27686Pattern row27686Orientation.signs row27686Cuts
+    (fun _ _ => false) (209329421742506, 209514139695972) = true :=
+  CoherenceTree.withAngles_box_of_eq (p := row27686Pattern) (s := row27686Orientation.signs) (cuts := row27686Cuts)
+    (finish := (fun _ _ => false)) (b := (209329421742506, 209514139695972)) (t := box27686_30_gram0)
+    box27686_30_start_eq box27686_30_gram0_checked
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

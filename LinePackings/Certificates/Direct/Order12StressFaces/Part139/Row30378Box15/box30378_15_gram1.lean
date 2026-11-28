@@ -1,0 +1,42 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Direct.Order12StressFaces.Part139.Row30378Box15.Bounds
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part139.Row30378Box15.Bounds
+
+/-! # Gram checks for row 30378 on coherence interval 15
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+private def box30378_15_gram1_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box30378_15_gram0_left.bind (run row30378Orientation.signs 32 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97a697a597a38750939783987397ba96baa3b9b7a987a9b3a995b853b87598a9b798a7b3a7ba97a697a3879087978396baa3b987a9b3a998a7b3a7a697a3879873))).map Grid.toRows)
+private def box30378_15_gram1_run0 : Option (Grid 12) := box30378_15_gram1_run0Rows.map Grid.ofRows
+private theorem box30378_15_gram1_run0_eq : (box30378_15_gram0_left.bind (run row30378Orientation.signs 32 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97a697a597a38750939783987397ba96baa3b9b7a987a9b3a995b853b87598a9b798a7b3a7ba97a697a3879087978396baa3b987a9b3a998a7b3a7a697a3879873)) = box30378_15_gram1_run0 := by decide +kernel
+
+private def box30378_15_gram1_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box30378_15_gram1_run0.bind (run row30378Orientation.signs 32 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97))).map Grid.toRows)
+private def box30378_15_gram1_run32 : Option (Grid 12) := box30378_15_gram1_run32Rows.map Grid.ofRows
+private theorem box30378_15_gram1_run32_eq : (box30378_15_gram1_run0.bind (run row30378Orientation.signs 32 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97)) = box30378_15_gram1_run32 := by decide +kernel
+
+private def box30378_15_gram1_run64Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box30378_15_gram1_run32.bind (run row30378Orientation.signs 7 0x60a7a09670939783605296a06520))).map Grid.toRows)
+private def box30378_15_gram1_run64 : Option (Grid 12) := box30378_15_gram1_run64Rows.map Grid.ofRows
+private theorem box30378_15_gram1_run64_eq : (box30378_15_gram1_run32.bind (run row30378Orientation.signs 7 0x60a7a09670939783605296a06520)) = box30378_15_gram1_run64 := by decide +kernel
+
+private theorem box30378_15_gram1_run : box30378_15_gram0_left.bind (run row30378Orientation.signs 71 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97a697a597a38750939783987397ba96baa3b9b7a987a9b3a995b853b87598a9b798a7b3a7ba97a697a3879087978396baa3b987a9b3a998a7b3a7a697a3879873) = box30378_15_gram1_run64 :=
+  run_from_eq row30378Orientation.signs 32 39 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97a697a597a38750939783987397ba96baa3b9b7a987a9b3a995b853b87598a9b798a7b3a7ba97a697a3879087978396baa3b987a9b3a998a7b3a7a697a3879873 box30378_15_gram1_run0_eq (run_from_eq row30378Orientation.signs 32 7 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97 box30378_15_gram1_run32_eq (box30378_15_gram1_run64_eq))
+
+def box30378_15_gram1 : Tree 12 := .close 71 0x60a7a09670939783605296a0652065ba60a950a8a9b7a6b796b798a7a597a096908650939783a073a063605296ba65baa3b9b7a995b875b853b8a59865987098a9b7a6b796b798a7b3a763a7ba97a697a597a38750939783987397ba96baa3b9b7a987a9b3a995b853b87598a9b798a7b3a7ba97a697a3879087978396baa3b987a9b3a998a7b3a7a697a3879873
+theorem box30378_15_gram1_checked : box30378_15_gram1.checkToFrom row30378Orientation.signs (fun _ => false) box30378_15_gram0_left = true :=
+  Tree.checkToFrom_close_eq box30378_15_gram1_run (by decide +kernel)
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

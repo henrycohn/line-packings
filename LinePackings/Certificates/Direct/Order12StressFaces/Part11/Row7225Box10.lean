@@ -1,0 +1,43 @@
+module
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part11.Row7225Box10.Bounds
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part11.Row7225Box10.box7225_10_gram1
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part11.Row7225Box10.box7225_10_gram3
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part11.Row7225Box10.box7225_10_gram5
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part11.Row7225Box10.box7225_10_gram25
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part11.Row7225Box10.box7225_10_gram42
+
+/-! # Gram checks for row 7225 on coherence interval 10
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+def box7225_10_gram24 : Tree 12 := .split 1 0x5120 3 5 (-70267208676881) box7225_10_gram25 box7225_10_gram42
+private theorem box7225_10_gram24_checked : box7225_10_gram24.checkToFrom row7225Orientation.signs (fun _ => false) box7225_10_gram4_right = true :=
+  Tree.checkToFrom_split_eq box7225_10_gram24_run box7225_10_gram24_left_eq box7225_10_gram24_right_eq box7225_10_gram25_checked box7225_10_gram42_checked
+
+def box7225_10_gram4 : Tree 12 := .split 0 0x0 0 5 (100959297264348) box7225_10_gram5 box7225_10_gram24
+private theorem box7225_10_gram4_checked : box7225_10_gram4.checkToFrom row7225Orientation.signs (fun _ => false) box7225_10_gram2_right = true :=
+  Tree.checkToFrom_split_eq box7225_10_gram4_run box7225_10_gram4_left_eq box7225_10_gram4_right_eq box7225_10_gram5_checked box7225_10_gram24_checked
+
+def box7225_10_gram2 : Tree 12 := .split 19 0x2130321072613261a32121303210326121303210326121303210326121303210326121303210 3 10 (-110103790034047) box7225_10_gram3 box7225_10_gram4
+private theorem box7225_10_gram2_checked : box7225_10_gram2.checkToFrom row7225Orientation.signs (fun _ => false) box7225_10_gram0_right = true :=
+  Tree.checkToFrom_split_eq box7225_10_gram2_run box7225_10_gram2_left_eq box7225_10_gram2_right_eq box7225_10_gram3_checked box7225_10_gram4_checked
+
+def box7225_10_gram0 : Tree 12 := .split 9 0x826572635163658250623261403121303210 3 5 (-116128698489512) box7225_10_gram1 box7225_10_gram2
+private theorem box7225_10_gram0_checked : box7225_10_gram0.checkToFrom row7225Orientation.signs (fun _ => false) box7225_10_start = true :=
+  Tree.checkToFrom_split_eq box7225_10_gram0_run box7225_10_gram0_left_eq box7225_10_gram0_right_eq box7225_10_gram1_checked box7225_10_gram2_checked
+
+def box7225_10 : CoherenceTree 12 := .box box7225_10_gram0
+
+theorem box7225_10_checked : box7225_10.withAngles row7225Pattern row7225Orientation.signs row7225Cuts
+    (fun _ _ => false) (207482242207841, 207851678114774) = true :=
+  CoherenceTree.withAngles_box_of_eq (p := row7225Pattern) (s := row7225Orientation.signs) (cuts := row7225Cuts)
+    (finish := (fun _ _ => false)) (b := (207482242207841, 207851678114774)) (t := box7225_10_gram0)
+    box7225_10_start_eq box7225_10_gram0_checked
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

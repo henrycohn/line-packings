@@ -1,0 +1,65 @@
+module
+
+public import LinePackings.Certificates.Direct.Order11StressFaces.Part28.Row36609Data
+
+/-! # Gram checks for row 36609 on coherence interval 8
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order11StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+private def box36609_8_start : Option (Grid 11) :=
+  some (angleStart row36609Pattern row36609Cuts (197656654458315, 198086519524310))
+
+private def box36609_8_grid1 :=
+  splitChild? row36609Orientation.signs box36609_8_start 3 0x826550723270 0 5 (98478163586330) false
+
+private def box36609_8_grid2 :=
+  splitChild? row36609Orientation.signs box36609_8_grid1 3 0x547171202150 3 5 (-100187561889340) false
+
+def box36609_8_gram2 : Tree 11 := .split 3 0x40313175a365 0 5 (48673985617340) (.close 54 0x8641612084a964a5a46565426032a861643061205410421064a7a17432646573406360325021a45054104210321064a73175a0634063a450715021506430762064a7a365a0636032653140315021a4507620612032103175a075a06360327150215032104051502154702150) (.split 2 0x91848431 3 5 (-149137040706825) (.close 26 0x91a6918696a561a5a1658165a174a16391439681938186316531a170a450612095a83175a865a365a0655073a063615360536530) (.split 2 0x76206053 0 5 (73576074601835) (.split 14 0x64a7a450406364a7a450406364a7a4506430a063a075a35454717150 3 5 (-124662301298083) (.close 20 0x543154a631a664a5a465a174a3546143653164315431a4506430612054103175a063406361536053) (.close 32 0xa364a3545483a4636481a3815471a861715084a9a19864a7a187a3547083a453805391439381a861762061205410817531758075a17440638753a45361536053)) (.close 30 0x60434361645065206120541064a760a5a465a074a05440515470a45064505410a0634063643064a73175a354a4535471762065207120a07560532150)))
+
+set_option maxHeartbeats 2000000 in
+set_option maxRecDepth 32000 in
+private theorem box36609_8_gram2_checked : box36609_8_gram2.checkToFrom row36609Orientation.signs (fun _ => false) box36609_8_grid2 = true := by
+  decide +kernel
+
+private def box36609_8_grid3 :=
+  splitChild? row36609Orientation.signs box36609_8_grid1 3 0x547171202150 3 5 (-100187561889340) true
+
+def box36609_8_gram3 : Tree 11 := .split 3 0x403131805473 0 5 (48673985617340) (.close 14 0x3251325031503140532032a6a274a354a45340534251502154702150) (.split 6 0xa35454707120a07540512150 3 5 (-55447092765627) (.split 7 0x40a7a174a873a0638753a4536053 0 5 (73576074601835) (.close 24 0xa0545473a063a4534053603232514051a350435031503140543032a6a074a354a0545473a4534053a251547043502150) (.close 24 0xa0545473a0626032a2818231a470a4504350534031405430541040a732a6a174a0636053a072a281a251405171502150)) (.close 3 0x504340515430))
+
+set_option maxHeartbeats 2000000 in
+set_option maxRecDepth 32000 in
+private theorem box36609_8_gram3_checked : box36609_8_gram3.checkToFrom row36609Orientation.signs (fun _ => false) box36609_8_grid3 = true := by
+  decide +kernel
+
+def box36609_8_gram1 : Tree 11 := .split 3 0x547171202150 3 5 (-100187561889340) box36609_8_gram2 box36609_8_gram3
+
+private theorem box36609_8_gram1_checked : box36609_8_gram1.checkToFrom row36609Orientation.signs (fun _ => false) box36609_8_grid1 = true :=
+  Tree.checkToFrom_split_of box36609_8_gram2_checked box36609_8_gram3_checked
+
+private def box36609_8_grid4 :=
+  splitChild? row36609Orientation.signs box36609_8_start 3 0x826550723270 0 5 (98478163586330) true
+
+def box36609_8_gram4 : Tree 11 := .split 6 0x6430a0756052405154705370 3 5 (-87303354780150) (.close 31 0x40634051547064a74063a45353707620541064a75073706340636043405154706430762064a75073706340636053405154705370762064a7706376206053) (.close 22 0xa074a0634063a4536043405150416430541064a740a76084a0638043405176a864a78475a37554738753a453)
+
+set_option maxHeartbeats 2000000 in
+set_option maxRecDepth 32000 in
+private theorem box36609_8_gram4_checked : box36609_8_gram4.checkToFrom row36609Orientation.signs (fun _ => false) box36609_8_grid4 = true := by
+  decide +kernel
+
+def box36609_8_gram0 : Tree 11 := .split 3 0x826550723270 0 5 (98478163586330) box36609_8_gram1 box36609_8_gram4
+
+private theorem box36609_8_gram0_checked : box36609_8_gram0.checkToFrom row36609Orientation.signs (fun _ => false) box36609_8_start = true :=
+  Tree.checkToFrom_split_of box36609_8_gram1_checked box36609_8_gram4_checked
+
+def box36609_8 : CoherenceTree 11 := .box box36609_8_gram0
+
+theorem box36609_8_checked : box36609_8.withAngles row36609Pattern row36609Orientation.signs row36609Cuts
+    (fun _ _ => false) (197656654458315, 198086519524310) = true := box36609_8_gram0_checked
+
+end LinePackings.DirectSubgraphs.Order11StressFaces

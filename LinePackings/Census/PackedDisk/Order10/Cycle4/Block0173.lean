@@ -1,0 +1,242 @@
+module
+
+public import LinePackings.Census.PackedDisk.Hints
+public import LinePackings.Census.PackedDisk.Tables.Order10
+
+/-! # Disk census for 10 lines and a 4-cycle
+
+-/
+
+@[expose] public section
+
+namespace LinePackings.Census.PackedDisk.Order10.Cycle4.Block0173
+
+private def images : List Nat := [
+  0x1cc2291138c06200485c1af001c612150694025111074da700102339915944e6180442a51121c60114c8cc0372d313b080009c60114c8a40c8a8803090f04404624e35b80e1008c5a4f103040229313bc008a88c3392301206121527b44a3008c7c669128c0231f28a44871804532517b4f192902012087c9423008c9b9b0408c0228064080462a2f039b0408c022804718485426d012081198e9ae0e6c9023008a32080129af8cd0650804732711a5f19b166010d0200485b5f248d938bcea202510118938d6e58e0d9a4ee2012372e713b08058ded9a4f0200ce4080462a3312080341ed5cd636cd313b88064c40229313bc808c94c3392312a060118e4cc809a98e3412333880121706c848200ce6cd7148d738bcec201b07c9023008a58dd34c4ec20050200ce6ad3313880331734c4ed8be4a408041ae299b9a60100e11a134acad04984545e71a5a384d693b880048c2441ed2ac11119d34acad9022a230ce48c1022a4f69c69809c60114c9a6064080462a4f1c5699b984018e97c66c590029b92c200c2544cc1008a4ce2f61880121709bc6f4c64c510060394464e0919dc66100242a519b22a200c243ccc1008a4be708355279c692004e200cc5a63214c0672ca98b1426100683933120c0229af8cc4a3008c7c5336bd5289c69200483008a6c9f133040229317c8046184883973141c60114c9a44a011913a66e1010674e2b2b66e6100242a27301c464e291ac40511919a4ef01840229317b4006115179c69039840090a89c00309107b4ab1200453cf19b1ed8c942300890088884d6d3bc00119d14acad138c0229b28a453718045322901248119d05b448510067327112080339ab8c848200cc5c5f201102331f15cc48200ce6ae7112080331738bc04408ce8cd6d0104674d2b6c004309107b57301046645335b9a78be4a4080479e336a902011638a66d7980471840231698c9237c66b69804201cc54e271a48062a5179c6958d336be26010488180463a6b338801216d9c44a200d07b669749840090a89e6e0118919e2a101c64424d2ac80409528bced33840229319b5861008a4c5f233080121709bc4a6100683a69508c0231f14ce0d7c94230089,
+  0x83402448af3aa3258d2e61006201f2508c8835029b8c0511916c0ef92902012405b8c22220d98a2c3010453e625b8c04119190a2c3010453c6f626323a8807194400a086cc6f5a6323b08071a081018454a025b8c04119361944009c884dc29b0c04115101d4d7c46920013119cb495b0001f0510cc48c028b08a449e70194400a086bc066a04071151039023419359406510027220d01a081018453da7549f11a480801f2510cc48da6920407115189944009c89344f011923c52b64c04724e35c2426c0c0511c9419ea1020464d86510028224f701336104a89e029b8c05118941a4a101c464606920406114f3b5517c8a81006963e332acc01add14ccad30213200ce6ac6983402548af3a5428b080419d312c0674ca98b0d11008a4bdb2040801216d3bc523008a6bd31129c60124c8a4069b08e4416314080339b35a4489b8c051191649020122a3be27535f31a4803394400a086cde7536711a4801394401a6c4c4cc408048a9f314c80339ab4c453200cc5c52f9a404644677a80e9288c82467132060124e4add31008c5a4f1331020126a8bcce508049b13134080121726bc049c0c2521ed0126e309488344861804929f1121860120a93c048b0c2521d3149860110a83c4861006839732024a645c919c04408cc7c66b01102331f28ac809b98a444e32022c5490f38d638266d2bcc089daf92924009e76ce0a490022020e6291338de74c66d2a84064e2a200c243c8073152444e39b004724e35c1d24b08030951129c4019106cd928a8803090f834ef929020104a6100643a7174db0408c0229d21008c5a4f164840229313bdc09c0c2521a5902081198e595e75426d2a04014880331697c1e364a292acc00098401a0e5a40471848941ab002081198e595426100683a69011861220e9ae0e5cd861008974c04624678a8ce1008c5a63240a060118e9ac0271910934ab1020833993594409288c745273020e2315348da784dea4900269e4f8a92400a27549ed2a0401400672ca99b012119cb495b014806834ab4ba2374d2b2b4c07026c2291138d2764e2f2a8400098454a0f3a407545ed2a0400022c2290f38c0c011c938d700392c200c254586200485c9f1,
+  0x58a6e30104646605b8c22220d0096e30104644028b0c04114f3b54f9c0a8100049b98a444e33c5af92924008ed4c5f22a840409b03014474c029b8c8541a5]
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6920 : ∃ w, groupOk (mkPar 10 4) tab10 300 [7, 4, 0, 3, 0, 2, 0, 2, 3, 3, 2, 1, 0] 7 127 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (89, 0xf03410f03310f033f0f038b0f037e0fc3950fc39b0f03880f03970f038c0fc39a0f03890f03980e00ca0e00a00847d60e85060dc0ab0dc0ce0e00870e00810dc08a0c82b10c82810d11950d05d00c42a20c42bb0c823b0c820a0c42420bc552028ea40b0ae60ac0e201c9720996e00996de0996df0289ab020b8b020b880a169201c96f0996d30996d10996d2074567011e10096076096077011e1808a9d00663d20843ad07c5d50742f205d4640523d706e5d400dca700dca20663e405d4620523d004e994011e1f042b46039a4d011e24032f09011e2700de2401c97300173a00173c00173b0289aa0209f00209ed00176f01c970001773001775001774011e2500180000dac7001801)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6921 : ∃ w, groupOk (mkPar 10 4) tab10 300 [4, 0, 3, 0, 2, 0, 2, 3, 3, 2, 1, 0] 8 94 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (47, 0x1d097305c9aa1cd73b1cd73c1cd73a1c01841b8504188b8d188ff019d85d1b11f719d85b1b12041ac23b19d8611a50c51800e219d8621800e81940871889f2188eaf1800e917c5bd17c5b917c5ba17c5bb17c5c0175e1f16da4d166b4615ea00151abe14b23a1471db13f44b1331d412c37e12186211c20111722110c18310c18210c1841045051044fc104504)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6922 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 3, 0, 2, 0, 2, 3, 3, 2, 1, 0] 5 1 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6923 : ∃ w, groupOk (mkPar 10 4) tab10 300 [3, 0, 2, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6924 : ∃ w, groupOk (mkPar 10 4) tab10 300 [5, 0, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 7 127 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (96, 0x20e9912c0309305dbb2c03062fa3202f04e92ea5d42c02f22be3d72b05d52e14642da3d22983ad2d20771e69d02d20761a5e181a5e101889ea1889e91dcc9b1fc8d82c8b902c02f12be3d62b05d42ac9802a1a0c2983ab2912fd1e69d61dcc2a1a5ab41dcc2b281d7d288e68281182288e622805ba2805b92782832782822717ae26ce6822dd7d265b351dcca0188fea238b6325cb65238b64252b1a238b65248aba248ab9244ea3238b6223495221691921691a21a0d021a0d122dcce216917220b741f03cc2169342169351e91621e91632192c02169311e69d120e9991e9d6c1e9d6d1e69d220e9af1e6b7720e9b0200c48200c472010ee1dcc961dcca21dcc9e1fc8d91f08181e69d71dcc2c1e9d691dcc2e1e69d81dcc2d1e6b7c1dcc2f),
+      (26, 0x188b80188b7f2717541fc8d7314b7632ea3830806a2899e326d9df2899e126d9e31e69ce2899df322a3831c06a220b761a5c962899de20e9a2220b73314fe52dab8b3080672899e21e69cf2899e0)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6925 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 6 31 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (51, 0x2c0b6d3cc5cf2f0e723cc5d03cd1953cc5d13cd1973c33093bf34d3b71e033cae533cae633cae73af3523931de3a344b3931db39b23b3931da33cb03388cd433cb04388cd633cb05388cd51ac33f1ac33119418719415736985b36985d3852043851f737dc4935887f37d0753588803745062987d63745072987d436989836989936295335887e3531c534b19b33ca89340a7633ca8a3308c9)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6926 : ∃ w, groupOk (mkPar 10 4) tab10 300 [4, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 3 7 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (9, 0x3d41853d41813d41823d41833d41943d41913d41923d41843d4193)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6927 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 5, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 6 63 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6928 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 1, 5, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 6 63 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (96, 0x20eb2d491a5a48da4d20eb461a5e1f2909061889eb290d241fc92a2912eb1dd0a41dd0a522d18426ce6222d18222d183290d251fce7f23495329090721691822d0bb216914220fdd1f03ce481a5b22d0ba21692a481abe47ea00200c49290d27290d261fc92b1f081a1dd0a61dd0a746c6f14746a146c6f346c6f24607894607884607901c01814585a64544f9404b13404f3e188b87188fed44a529432936404b11404f3d4329314452c043293543d16343293443d1621ac2591a5cd91a50c843292a2810ba42da5b42317741f1cb4173be3ff1db40f44b35323a12c340404b14404f3f1940921889ec188eab1dd1081dd10b404b123ff1da3b723b3f71b13eb1d23eb1d43eb1d31ac37e1941f33698623588613e42013e41fa3df22134b194),
+      (15, 0x1fc92c188b8627175c1fc9294aa99126d9e026d9e24a29cf49eb8b31c067220fe51a5c9d20eb4e220fdc48da5a)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6929 : ∃ w, groupOk (mkPar 10 4) tab10 300 [1, 5, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6930 : ∃ w, groupOk (mkPar 10 4) tab10 300 [5, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 3 4 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6931 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 6, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 6 63 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (96, 0x314fdc4aab4e4c1c9d305a642be3905129942be3d02e14622da3e44c1ca24c1ca71889f3508b812be3cf2ac9782a1a1a4c1ca31a5ac3501b352811832805bb2782844fcabb4fcab94fcaba4fcab84fcab74c1ce14c10e64c1cd94c10c84c1cde4c10ce4c1ce44c10eb200c4a4c10e74c1cdf4c10cf4c1ce54c10ec47468b4f06c146071046070f4607111c01854e80711b84fe188b8f188ff1314b744e43cc281cce43291743291a4460d14329194460d01ac2a71a5ce11a50e63cc53e314fdd4e43ce2810bb4329144329183af3182e14634e439f3cc53f4db34d1940c81889f4188eb02ac9792780e03cc54039b1e04d029f4d02a24d02a34cf1cf4cf1d44cf1d31ac38b1942123698614c10c54b58df37d07c4b80ab4b80ac36989b4b58e0),
+      (6, 0x188b8e314b734aa9a226d9de4c1c964c1ca5)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6932 : ∃ w, groupOk (mkPar 10 4) tab10 300 [6, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6933 : ∃ w, groupOk (mkPar 10 4) tab10 300 [7, 4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 7 127 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (96, 0xfc5ce5b11955b05d00f02810f02b10f02a95b11975b05d10f02880f02b533c2a133c2a233c2a333c2ba33c2bb33c2bc0f023b0f023e0f020a0f020c33c24233c2435a84f80d053e4f073758ca5e4d0ae62e0ea40c45520c80b04d0ae72ace842a050c5a40e259c0a157c71157c70f57c7105746c157c79057c78857c78958c4f859437c5945a258c1ec53a3d454e55356c5d55542f253a3d75865d45616d35616d15616d25616e05616de5616df5545672e09ab57c67b57c67957c67a57463556c5d45542f153a3d655cb905616cf55cc2855cc305616dc55cc2955cc315545662e09ae53a3cd54e55053a3d054699453a3cf534b8152973a52973c52973b2e09aa521a09518883518885518884529773529775529774521a07518881518882),
+      (4, 0xf02a70f0259594cc359516c)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6934 : ∃ w, groupOk (mkPar 10 4) tab10 300 [4, 0, 2, 0, 2, 3, 3, 2, 1, 0] 8 14 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (2, 0x5bc0715bc073)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6935 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 2, 0, 2, 3, 3, 2, 1, 0] 5 1 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6936 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 1, 2, 0, 2, 3, 3, 2, 1, 0] 5 31 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6937 : ∃ w, groupOk (mkPar 10 4) tab10 300 [1, 2, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6938 : ∃ w, groupOk (mkPar 10 4) tab10 300 [2, 0, 2, 3, 3, 2, 1, 0] 2 0 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6939 : ∃ w, groupOk (mkPar 10 4) tab10 300 [1, 0, 3, 0, 2, 3, 3, 2, 1, 0] 5 31 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (10, 0x5d43965d43975d43985cc22b5cc2325c00cd5c00ce5c008a5c00cf5c008c)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6940 : ∃ w, groupOk (mkPar 10 4) tab10 300 [1, 2, 0, 3, 0, 2, 3, 3, 2, 1, 0] 4 15 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6941 : ∃ w, groupOk (mkPar 10 4) tab10 300 [2, 0, 3, 0, 2, 3, 3, 2, 1, 0] 5 29 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (9, 0x5e03095d82b75d82b85d82405d82ba5d82bb5d82425d82bc5d8243)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6942 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 2, 3, 0, 3, 0, 2, 3, 3, 2, 1, 0] 5 31 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6943 : ∃ w, groupOk (mkPar 10 4) tab10 300 [2, 3, 0, 3, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6944 : ∃ w, groupOk (mkPar 10 4) tab10 300 [3, 0, 3, 0, 2, 3, 3, 2, 1, 0] 4 11 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6945 : ∃ w, groupOk (mkPar 10 4) tab10 300 [4, 0, 4, 0, 3, 0, 2, 3, 3, 2, 1, 0] 8 255 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (41, 0x63092c6588d26558c764c9a964588364588264588464c9ab6456df6456de6456e063097264c9ae2c8c312c8c296456dc630999638153638183638192630e7f6285056200af5f8b135f8f3e61aa20611b0e5f29ba60eb606029af6029b05f29d25f2b775f8b8c5f8fef2c8c2d2c8c2f5f29d85f2b7c5ecc005eca9d)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6946 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 4, 0, 3, 0, 2, 3, 3, 2, 1, 0] 5 15 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (31, 0x5e05686985536909d468f1c76840ba5d42b05d42b15d42b567dce367d0ea67dce467d0eb67dce567d0ec5d85515d855266450c672a06672a002c90a75d85545d855566450d5cc0ca5cc0cc5f89f15f8eae5f8aaa668ebd5d855666450f)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6947 : ∃ w, groupOk (mkPar 10 4) tab10 300 [4, 0, 3, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6948 : ∃ w, groupOk (mkPar 10 4) tab10 300 [5, 0, 3, 0, 2, 3, 3, 2, 1, 0] 9 511 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (30, 0x6c86f16c43fc6be0d76a1e0f6a1e176a1e106a1e185f8b8b2c8c2b6a1ab45ecbfe6b1bac67dca667dca76a1ac36a1e1e6a1e1f2c90a56a1e236a1e266a1e246a1e276ad8016a1ac75f89f05f8aa96a1e2567dac76a1ac16a1ac9)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6949 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 3, 0, 2, 3, 3, 2, 1, 0] 6 1 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6950 : ∃ w, groupOk (mkPar 10 4) tab10 300 [3, 3, 0, 2, 3, 3, 2, 1, 0] 4 15 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6951 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 4, 3, 0, 2, 3, 3, 2, 1, 0] 5 31 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6952 : ∃ w, groupOk (mkPar 10 4) tab10 300 [4, 3, 0, 2, 3, 3, 2, 1, 0] 3 6 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6953 : ∃ w, groupOk (mkPar 10 4) tab10 300 [2, 0, 5, 3, 0, 2, 3, 3, 2, 1, 0] 4 15 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6954 : ∃ w, groupOk (mkPar 10 4) tab10 300 [5, 0, 4, 0, 5, 3, 0, 2, 3, 3, 2, 1, 0] 8 255 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (88, 0x6f4bba6308d77357546f4b7f6f4b806f4b8e63092973575c6f4b8664584064583f6458416456d26456d16456d363096f7356926f4b886f4b8b188a202c8c302c8c286456cf6309967356906d0bfd6d0bfe6381526381826381917357ae2811842805bd27828f7289527289536284fc6200ae6f504025cb636f4fea248abb6d0a9872148b24496371c9d42349637148466f4b8f6f4ff15f8b115f8f3d7065292169366f4b876f4fed305ba7611b3d70e4f16edd826029996edd6d5f29d16edd6c5f8b895f8fee70652d6fad7a6f4b896f4fee6f4b8c6f4fef6d0bfa6d0a996d09d41f08462c8c2c2c8c2e5f29d76edd695ecbff5eca9c6e5c076da9db6d0bff6d0a9c6d0c006d0a9d)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6955 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 4, 0, 5, 3, 0, 2, 3, 3, 2, 1, 0] 6 31 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (46, 0x77453618948b77f2e124853677453572896376b1ba6840b95d42805d42815d428867dcdd67d0cd67dcde67d0ce67dcdf67d0cf765abf765abe2c90a675f23975f23a73b1b175327575327673b1bd1ac3411941966f4b8d6f4ff06d0c036d0aa45cc0a05cc0a95f89ee5f8eac74d4343698926f4b8a5f8aa7668ebc6690346da9eb6d0c027471bd73b1c1)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6956 : ∃ w, groupOk (mkPar 10 4) tab10 300 [4, 0, 5, 3, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6957 : ∃ w, groupOk (mkPar 10 4) tab10 300 [5, 0, 5, 3, 0, 2, 3, 3, 2, 1, 0] 8 255 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (96, 0x82437b305bac305ba6305baa70e4f080e3d16c43ef7ad4616be0766be0775f29d080e3d26c43ad7ad4645f8b8881169278c96f78c97281c66b2c8c2a7fd2fd5f29d67e5a0c6c43ab7989805ecbfd81169078c99678c9996b1ba467dca180e3e27ad45f67dca280e3e47ad46267dca37e5a1a798978305ba3801a4e602b46801a4d2c90a47fd2eb7f209b67de237eef0967de246ad80067de2578c97378c99a5f89ed7d976f78c9705f8aa67e5a1b78c9977d98007d98017daeb667dac17945a67945a37945a47945b97945ba7945bd78428278428378428f7945a57945bb7842847945c07842977c44fe7d04f97c44fc7c45057cc0b77cc0ae7cc0af7c45047bc0a27ad4607b003f7ad4637a039f7989797840e078c97179454878c9987840ea),
+      (4, 0x82868b6c86f26c86f38286a1)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6958 : ∃ w, groupOk (mkPar 10 4) tab10 300 [0, 5, 3, 0, 2, 3, 3, 2, 1, 0] 6 11 w = true :=
+  ⟨unpackIndexed images 50 4 14 24 [
+      (17, 0x5d43875d43885d43895cc2053402088405367cc0b984c5538405357cc0e57cc0ba7cc0bb83f13e83f13f8370ee83f1408370f0)], by decide +kernel⟩
+
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 1600000 in
+theorem g6959 : ∃ w, groupOk (mkPar 10 4) tab10 300 [5, 3, 0, 2, 3, 3, 2, 1, 0] 2 2 w = true :=
+  ⟨[SENT], by decide +kernel⟩
+
+end LinePackings.Census.PackedDisk.Order10.Cycle4.Block0173

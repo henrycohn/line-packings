@@ -1,0 +1,29 @@
+module
+
+public import LinePackings.Certificates.Direct.Order11StressFaces.Part29.Row36652Data
+
+/-! # Gram checks for row 36652 on coherence interval 6
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order11StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+private def box36652_6_start : Option (Grid 11) :=
+  some (angleStart row36652Pattern row36652Cuts (197656654458315, 198516384590305))
+
+def box36652_6_gram0 : Tree 11 := .close 148 0x20a9a254a0739263706393a2a4926052904142a03290936091206587429575a450a4a073926393a290a2a492a09260529542904142a0329074a8a3874286748575a450a49384a8549854a25482549154a07393a290a2a492a0929542904142a03290a3874286a854a25482549154a0739863826393a290a2a492a09264529542904142a0329093a76587a387428675a4a8549754a25482549154a07390a2a49264529542a08190416587a38742867495748575a4a8549754a2548254a1549154a873a0738263a492645295423290421021636152904132906587a387748575a49384a854985491549054618398632163a492954274814381408190416187318793763276748542857185915475837183618380738263706395a24081425195418041504131803260
+
+set_option maxHeartbeats 2000000 in
+set_option maxRecDepth 32000 in
+private theorem box36652_6_gram0_checked : box36652_6_gram0.checkToFrom row36652Orientation.signs (fun _ => false) box36652_6_start = true := by
+  decide +kernel
+
+def box36652_6 : CoherenceTree 11 := .box box36652_6_gram0
+
+theorem box36652_6_checked : box36652_6.withAngles row36652Pattern row36652Orientation.signs row36652Cuts
+    (fun _ _ => false) (197656654458315, 198516384590305) = true := box36652_6_gram0_checked
+
+end LinePackings.DirectSubgraphs.Order11StressFaces

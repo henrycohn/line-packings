@@ -1,0 +1,206 @@
+module
+
+public import LinePackings.Certificates.Geometry.SphericalStressMinorPrograms
+public import LinePackings.Census.PackedDisk.Tables.Order12
+import LinePackings.Certificates.Cases.Order12.SupportBatch4
+import LinePackings.DimensionThree.Twelve.CoherenceBound
+import Mathlib.Tactic.NormNum
+
+/-! # Checked mixed-minor stress forms
+-/
+
+public section
+namespace LinePackings.Certificates.Geometry.SchurCases.Order12.MixedMinors
+open Census Census.PackedDisk Census.PackedDiskBridge LinePackings.Certificates.Map Schur StressMinor
+open LinePackings.Certificates.Cases.Order12
+
+namespace Row1297
+
+private noncomputable def row := entry tab12 1297
+
+private def minors : MinorPrograms :=
+  ⟨⟨4, 0x21cfa7d5d84000000003c2b18f800a350000000004120c62e03e50000000830250fc230226, 20, 0xa0182c120f64ca95007030102008802995000000000112de351a000000000094acc292000000000112ac2a1200000000009262bc8a000000000112484c020000000000c803ad390000000001084212490000000001080292310000000001040294b100000000010c0101910000000001080104110000000000c8011c1100000000015080015100000000015040012900000000010c401329000000000108401529000000000150000109000000000104001289⟩, [
+    (0x21400002140204040010a10180010108004048004050001005001000501000054, ⟨⟨0xa7598064321, 0xffff2fff6ff, false, true⟩, 0x8654321, .shortPaths⟩),
+    (0x21400002140204040010a10180010108004048004050005005001000541000054, ⟨⟨0xa6397185420, 0xffffffff0f2, false, true⟩, 0xa985420, .shortPaths⟩),
+    (0xa1400202140204040010a10180010108004048004050001005001000501000054, ⟨⟨0xa7598064321, 0xffff2fff6ff, false, true⟩, 0x8654321, .shortPaths⟩),
+    (0xa1400202140204040010a10180010108004048004050005005001000541000054, ⟨⟨0x971a2086543, 0xff3ffff8fff, true, false⟩, 0xa391760, .pivots ⟨0x54aa4a7259928801c00c000, 0⟩⟩)]⟩
+
+private theorem minors_checked : minors.check row = true := by decide +kernel
+
+private def pivots : Programs :=
+  ⟨⟨7, 0x21cfa7d5d84000000003c2b18f800a3500000000000807a74c6f40000000000078623805a40000000000000060604a30000000004120c62e03e50000000830250fc230226, 51, 0xa0e8241a2c65521501d0507c382c64ca95013090305a1480299500c0104c5a0850c095000000000112b142a2000000000094acc292000000000112ac2a120000000000927ad38a0000000000944a4c0a000000000094480c820000000000a2480c02000000000112484c02000000000092303b02000000000094182a0200000000009202190a0000000000c846ad410000000000c806ad3900000000008406543900000000010c4593c900000000010845124900000000010c0513b10000000001080592310000000001040594b10000000000c405bcb10000000000c8448ab90000000000c8040aa10000000000c8030a1900000000008402009900000000010c8101c100000000010841043900000000010c0101910000000001080104110000000000c8011c11000000000104010391000000000084014391000000000150c0013100000000015080015100000000010c80135100000000015040012900000000014c40032900000000010c40132900000000010840152900000000015000010900000000014c00030900000000010c0013090000000001480005090000000001080015090000000001440002890000000001040012890000000000c4003289000000000084005289⟩, [
+    (0x21000002140204040010210180010000000048004050001005001000101000054, ⟨0x5d82e4f2640018008012001, 0x210⟩),
+    (0x21000002140204040010210180010000000048004050005005001000141000054, ⟨0x60870110868828010000009, 0x210⟩),
+    (0x21400002040204040010810180010108004000000050005005001000441000054, ⟨0x484e40d1050038010000008, 0x210⟩),
+    (0xa1000202100204040010210180010000000048004010005005001000141000054, ⟨0x460a10d1099098014008000, 0x210⟩),
+    (0xa0400200100204040010a00000000108004048004010004000000000540000000, ⟨0x17a08a9000c00c001, 0x210⟩),
+    (0xa1400202100204040010a10180010108004048004010005005001000541000054, ⟨0xd0969622a9249909801800a000, 0x210⟩),
+    (0x81400202040000000000810180010108004000000040005005001000441000054, ⟨0x24c92539908014000006, 0x210⟩),
+    (0x81400202140000000000a10180010108004048004040001005001000501000054, ⟨0x41524b15170048008002003, 0x210⟩),
+    (0x81400202140000000000a10180010108004048004040005005001000541000054, ⟨0x589e4c32530030014008000, 0x210⟩),
+    (0xa1000202140204040010210180010000000048004050001005001000101000054, ⟨0x5d82e4f264004800c004001, 0x210⟩),
+    (0xa1000202140204040010210180010000000048004050005005001000141000054, ⟨0x60870110868848014008000, 0x210⟩),
+    (0xa1400202040204040010810180010108004000000050005005001000441000054, ⟨0x484e40d0180038014008000, 0x210⟩),
+    (0xa0400200140204040010a00000000108004048004050004000000000540000000, ⟨0x18529288018008000, 0x210⟩)]⟩
+
+private def hint := SupportBatch4.hints25[1]!
+
+private theorem support_checked : supportB row hint = true :=
+  SupportMask.supportB_at (k := 1) SupportBatch4.ok25 (by rfl) (by rfl)
+
+private theorem pivots_checked : pivots.check 12 row = true := by decide +kernel
+
+private theorem routed : SupportMask.check row hint (fun m => SupportMask.twoRegularB m ||
+    ((pivots.covers m || minors.covers m) && StressBranchCheck.check row m)) = true := by
+  decide +kernel
+
+theorem impossible {cap : ℕ} {K : Set (Configuration 3 12)}
+    (s : SelectedPeeling 12 cap coherence12 K) {l : PS} (he : SameLeaf s.leaf.state l)
+    (hm : LeafIsoAt tab12 s.walk.length l 1297) : False := by
+  obtain ⟨_, _, hr, hg⟩ := GeometryTables.decode_oriented
+    (by decide +kernel : GeometryTables.checkCode (by decide : 0 < 12) row
+      GeometryTables.Need.oriented.code = true)
+  have hc : 0 < coherence s.packing.val := (by norm_num : (0 : ℝ) < 181/250).trans
+    (twelve_coherence_gt_181_div_250 _ s.packing.property.1)
+  obtain ⟨_, _, hw⟩ := s.exists_packedRotationMatch le_rfl hc he hm
+    (show checkRotation 12 (entry tab12 1297) _ = true from hr)
+  exact impossible_of_minor_programs s hw hr hg support_checked pivots minors pivots_checked minors_checked routed
+
+end Row1297
+
+namespace Row1298
+
+private noncomputable def row := entry tab12 1298
+
+private def minors : MinorPrograms :=
+  ⟨⟨2, 0x104831a212f43e600000000020c094210225, 14, 0x602808120780299500200018120150c095000000000094944c120000000000a294ca9200000000011294c29200000000009262bc8a00000000015001019100000000014c01041100000000010c011c110000000000c801c5110000000000c401439100000000010c40012900000000010c0001090000000000c4001289⟩, [
+    (0x284000021402020402002100a0410101004048004050001005001000501000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x9875321, .shortPaths⟩),
+    (0x284000021402020402002100a0410101004048004050005005001000541000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0xa985420, .shortPaths⟩),
+    (0x28400012100240040200210080410101004048004010005005001000541000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x8765430, .shortPaths⟩),
+    (0x28400012140240040200210080410101004048004050001005001000501000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x8765430, .shortPaths⟩),
+    (0x28400012140240040200210080410101004048004050005005001000541000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x8765430, .shortPaths⟩),
+    (0x284000121002420402002100a0410101004048004010005005001000541000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0xa954320, .shortPaths⟩),
+    (0x284000121402420402002100a0410101004048004050001005001000501000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x7136a40, .pivots ⟨0x4a1f0432530030028008000, 0⟩⟩),
+    (0x284000121402420402002100a0410101004048004050005005001000541000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x7136a40, .pivots ⟨0x4a1f0432530030028008000, 0⟩⟩)]⟩
+
+private theorem minors_checked : minors.check row = true := by decide +kernel
+
+private def pivots : Programs :=
+  ⟨⟨6, 0x2309a7b5014000000003c2b18f800a3500000000201e8fa7746f50000000000078623805a4000000104831a212f43e600000000020c094210225, 44, 0x8070a44a0932a045029118900c188454950190c014461a97c2150090400c420a80299500300024420150c095000000000092fa43aa0000000000a2de241a000000000092ac5212000000000094944c120000000000a294ca9200000000011294c29200000000009262bc8a0000000000a2480c02000000000112484c0200000000009202190a0000000000c405ac5100000000008405b45100000000010c8493a100000000010c4493c90000000001084412490000000000c8443a490000000001080492310000000000c804ba310000000001040494b10000000000c404bcb10000000000840424b1000000000104038ba100000000008403d3a10000000000c8420a49000000000150c101c100000000014c81845100000000014c4104390000000000c841c53900000000015001019100000000014c01041100000000010c011c110000000001480185110000000000c801c5110000000000c401439100000000010c80013100000000010c4001290000000000c840132900000000010c0001090000000000c4001289⟩, [
+    (0x28400010100242040200210020410101004048004010005005001000541000054, ⟨0xc10c09b0092130038014000009, 0x210⟩),
+    (0x28400010140242000200210020410101004048004040001005001000501000054, ⟨0xc386a1b0498090050008002003, 0x210⟩),
+    (0x28400010140242000200210020410101004048004040005005001000541000054, ⟨0xcb8d1ea9252530040014008000, 0x210⟩),
+    (0x28400010140242040200210020410101004048004050001005001000501000054, ⟨0xc14e08610f0269298014008000, 0x210⟩),
+    (0x28400010140242040200210020410101004048004050005005001000541000054, ⟨0xc14e08610f0269298014008000, 0x210⟩),
+    (0x28400012140240000200210080410101004048004040001005001000501000054, ⟨0xc92e0924c00070030004010003, 0x210⟩),
+    (0x28400012140240000200210080410101004048004040005005001000541000054, ⟨0xcb8d1ea9252530028010000008, 0x210⟩),
+    (0x284000121402420002002100a0410101004048004040001005001000501000054, ⟨0xc936497049260004001c002003, 0x210⟩),
+    (0x284000121402420002002100a0410101004048004040005005001000541000054, ⟨0xcb8d1ea9252530040014008000, 0x210⟩)]⟩
+
+private def hint := SupportBatch4.hints25[2]!
+
+private theorem support_checked : supportB row hint = true :=
+  SupportMask.supportB_at (k := 2) SupportBatch4.ok25 (by rfl) (by rfl)
+
+private theorem pivots_checked : pivots.check 12 row = true := by decide +kernel
+
+private theorem routed : SupportMask.check row hint (fun m => SupportMask.twoRegularB m ||
+    ((pivots.covers m || minors.covers m) && StressBranchCheck.check row m)) = true := by
+  decide +kernel
+
+theorem impossible {cap : ℕ} {K : Set (Configuration 3 12)}
+    (s : SelectedPeeling 12 cap coherence12 K) {l : PS} (he : SameLeaf s.leaf.state l)
+    (hm : LeafIsoAt tab12 s.walk.length l 1298) : False := by
+  obtain ⟨_, _, hr, hg⟩ := GeometryTables.decode_oriented
+    (by decide +kernel : GeometryTables.checkCode (by decide : 0 < 12) row
+      GeometryTables.Need.oriented.code = true)
+  have hc : 0 < coherence s.packing.val := (by norm_num : (0 : ℝ) < 181/250).trans
+    (twelve_coherence_gt_181_div_250 _ s.packing.property.1)
+  obtain ⟨_, _, hw⟩ := s.exists_packedRotationMatch le_rfl hc he hm
+    (show checkRotation 12 (entry tab12 1298) _ = true from hr)
+  exact impossible_of_minor_programs s hw hr hg support_checked pivots minors pivots_checked minors_checked routed
+
+end Row1298
+
+namespace Row1299
+
+private noncomputable def row := entry tab12 1299
+
+private def minors : MinorPrograms :=
+  ⟨⟨1, 0x104831a212f43e6, 2, 0x9262bc8a0000000000c800c511⟩, [
+    (0x28400012100240040200210080410101004048004010005005001000541000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x8765430, .shortPaths⟩),
+    (0x28400012140240040200210080410101004048004050001005001000501000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x8765430, .shortPaths⟩),
+    (0x28400012140240040200210080410101004048004050005005001000541000054, ⟨⟨0xa8297165430, 0xffff56f0ff3, false, false⟩, 0x8765430, .shortPaths⟩)]⟩
+
+private theorem minors_checked : minors.check row = true := by decide +kernel
+
+private def pivots : Programs :=
+  ⟨⟨0, 0x0, 0, 0x0⟩, [
+    ]⟩
+
+private def hint := SupportBatch4.hints25[3]!
+
+private theorem support_checked : supportB row hint = true :=
+  SupportMask.supportB_at (k := 3) SupportBatch4.ok25 (by rfl) (by rfl)
+
+private theorem pivots_checked : pivots.check 12 row = true := by decide +kernel
+
+private theorem routed : SupportMask.check row hint (fun m => SupportMask.twoRegularB m ||
+    ((pivots.covers m || minors.covers m) && StressBranchCheck.check row m)) = true := by
+  decide +kernel
+
+theorem impossible {cap : ℕ} {K : Set (Configuration 3 12)}
+    (s : SelectedPeeling 12 cap coherence12 K) {l : PS} (he : SameLeaf s.leaf.state l)
+    (hm : LeafIsoAt tab12 s.walk.length l 1299) : False := by
+  obtain ⟨_, _, hr, hg⟩ := GeometryTables.decode_oriented
+    (by decide +kernel : GeometryTables.checkCode (by decide : 0 < 12) row
+      GeometryTables.Need.oriented.code = true)
+  have hc : 0 < coherence s.packing.val := (by norm_num : (0 : ℝ) < 181/250).trans
+    (twelve_coherence_gt_181_div_250 _ s.packing.property.1)
+  obtain ⟨_, _, hw⟩ := s.exists_packedRotationMatch le_rfl hc he hm
+    (show checkRotation 12 (entry tab12 1299) _ = true from hr)
+  exact impossible_of_minor_programs s hw hr hg support_checked pivots minors pivots_checked minors_checked routed
+
+end Row1299
+
+namespace Row1300
+
+private noncomputable def row := entry tab12 1300
+
+private def minors : MinorPrograms :=
+  ⟨⟨2, 0x3c2b18f800a35000000807a3e9f57606f6, 2, 0x10c4193c900000000014c808d41⟩, [
+    (0xa0400202140204040010210080410101004048004050001005001000501000054, ⟨⟨0x972a8165430, 0xffff56f0ff3, true, false⟩, 0xa765430, .shortPaths⟩),
+    (0xa0400202140204040010210080410101004048004050005005001000541000054, ⟨⟨0x972a8165430, 0xffff56f0ff3, true, false⟩, 0xa765430, .shortPaths⟩)]⟩
+
+private theorem minors_checked : minors.check row = true := by decide +kernel
+
+private def pivots : Programs :=
+  ⟨⟨4, 0x3c2b18f800a35000000807a3e9f57606f60000000000078623805a400000000020c094210225, 21, 0x10003c160250430d000000000094e035220000000000a2dea51a0000000000927a350a0000000000944a4c0a0000000000a2480c020000000001084312490000000000c8433a490000000000840324b1000000000150828ac100000000014c828d4100000000014c428d39000000000148420c3900000000014c020d210000000000c402d3a10000000000c8410a4900000000008401249900000000010c000109000000000108000309000000000104000289000000000084003289⟩, [
+    (0xa0400202100204040010210080410101004048004010005005001000541000054, ⟨0xd0b60674874920040014008000, 0x210⟩)]⟩
+
+private def hint := SupportBatch4.hints26[0]!
+
+private theorem support_checked : supportB row hint = true :=
+  SupportMask.supportB_at (k := 0) SupportBatch4.ok26 (by rfl) (by rfl)
+
+private theorem pivots_checked : pivots.check 12 row = true := by decide +kernel
+
+private theorem routed : SupportMask.check row hint (fun m => SupportMask.twoRegularB m ||
+    ((pivots.covers m || minors.covers m) && StressBranchCheck.check row m)) = true := by
+  decide +kernel
+
+theorem impossible {cap : ℕ} {K : Set (Configuration 3 12)}
+    (s : SelectedPeeling 12 cap coherence12 K) {l : PS} (he : SameLeaf s.leaf.state l)
+    (hm : LeafIsoAt tab12 s.walk.length l 1300) : False := by
+  obtain ⟨_, _, hr, hg⟩ := GeometryTables.decode_oriented
+    (by decide +kernel : GeometryTables.checkCode (by decide : 0 < 12) row
+      GeometryTables.Need.oriented.code = true)
+  have hc : 0 < coherence s.packing.val := (by norm_num : (0 : ℝ) < 181/250).trans
+    (twelve_coherence_gt_181_div_250 _ s.packing.property.1)
+  obtain ⟨_, _, hw⟩ := s.exists_packedRotationMatch le_rfl hc he hm
+    (show checkRotation 12 (entry tab12 1300) _ = true from hr)
+  exact impossible_of_minor_programs s hw hr hg support_checked pivots minors pivots_checked minors_checked routed
+
+end Row1300
+
+end LinePackings.Certificates.Geometry.SchurCases.Order12.MixedMinors

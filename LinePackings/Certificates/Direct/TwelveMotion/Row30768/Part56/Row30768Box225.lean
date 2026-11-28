@@ -1,0 +1,113 @@
+module
+
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.Bounds
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram6
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram12
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram13
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram14
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram16
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram19
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram22
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram27
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram32
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram33
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram42
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram51
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram57
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram61
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram66
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram71
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram79
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram88
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram103
+public import LinePackings.Certificates.Direct.TwelveMotion.Row30768.Part56.Row30768Box225.box225_gram104
+
+/-! # Motion replay on coherence interval 225
+-/
+
+@[expose] public section
+namespace LinePackings.Certificates.Direct.TwelveMotion.Row30768
+open Census Census.PackedDisk RankThreeGram
+
+def box225_gram11 : Tree 12 := .split 450 0x43baa6b892a852a84297b186a186b0a58095948573946394a574a264926496839083a8637143879286727062b38173816381b8715061b451504186317631653184316431b031a031603197b0b890b5907590a250a730a13043baa6b892a852a842974097b186a186b0a5809594856394a574a264926460a396839083a863a0537143879286727062b38173816381b8715061b451504186317631653184316431b031603197b0b890b5907590a250a73043baa6b892a852a842974097b186b0a58195809594856394a574a264926460a3968391839083a863a0537143879286727062b38173816381b8715061b451504186317631653184316431b031603197b0b890b5907590a250a73043baa6b892a852a842974097b186b0a58195809594856394a574a264926460a396839183a863a053714386727062b38173816381b8715061b451504187317631653184316431b031603197b0b890b5907590a250a73043baa6b892a852a842974097b186b0a5819594856394a574a264926460a396839183a863a053714370828672b38173816381b8715061b451504187317631653184316431b0318031603197b0b890b5907590a250a73043baa6b892a852a842974097b186b0a5819594856394a574a2649264968391839083a863a053714370828672b38173816381b8715061b451504187317631653184316431b0318031603197b0b890b5907590a730a23043baa6b892a842974097b186b0a5819594856394a5749264326480a3a893968391839083a863714370828672b38173816381b871b45150418731763184316431b031803197b0b890b5907590a73043baa6b892a84097b186b0a58195a98594856394a574a89391839083a8637143708286729681b3816381b871b45150418731763184316431b03197b0b890b5907590a730a23043ba42974097b186b0a5a98594856394a57486729681b38173816381b871b451845150418731763184316431b031803197b0b890b5903250a73043ba4097b186b0a5819594856394a574326480a3a893918390837143708286729681b38173816381b871b4518451504187317631753184316431b031803197b0b890b590a7304097b186b0a58195a9859485639480a3a8939283918390837143708286729681b38173816381b87184316431b031803197b0b890b590b186b3a5b0a581958095a98594856394a57480a3b893a89391839083a9539853a05380534351504176317531b031 1 3 (31702285904413) box225_gram12 box225_gram13
+private theorem box225_gram11_checked : box225_gram11.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram10_left = true :=
+  Tree.checkToFrom_split_eq box225_gram11_run box225_gram11_left_eq box225_gram11_right_eq box225_gram12_checked box225_gram13_checked
+
+def box225_gram10 : Tree 12 := .split 304 0xa6b84097b186b0a56394a574326471549683907380537082867273816381b871b3715041a8318731763175316431b031803197b0b890b5907590a7304097b186a1b5b0a5819594856394a574715496839183907380537082867273816381b371504187317631753184316431b03197b0b890b5907590a7304097b186b0a5819594856394a574715496839183907380537082867273816381b371504187317631753184316431b031803197b0b890b5907590a7304097b186b0a581956394a57471549183907380537082867273816381b37150418731763175316431b03197b0b890b5907590a7304097b186b0a594856394a574715496839083907380537082867273816381b37150417631753184316431b031803197b0b890b5907590a7304097b186b0a581956394a574715496839183908380537082867273816381b37150418731763175316431b03197b0b890b59075904097b186b0a5819594856394a574715491839083805370828672968173816381b371504187317631753184316431b031803197b0b5907590a7304097b186b0a5819594856394a5747154b8939183908370828672968173816381b3718071504187317631753184316431b031803197b0b5907590a7304097b18681959485639471549183908370828672968173816381b8718071504187317631753184316431b031803197b075904097b18681956394b8939183908370828672968173816381b371b07180718731763181959485639471549183708296817381638194518731753184316431b03180317590b186b8a58195b89390839153a05380536381b3714351504180314031a1307310 3 5 (-137762940481376) box225_gram11 box225_gram14
+private theorem box225_gram10_checked : box225_gram10.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram9_left = true :=
+  Tree.checkToFrom_split_eq box225_gram10_run box225_gram10_left_eq box225_gram10_right_eq box225_gram11_checked box225_gram14_checked
+
+def box225_gram15 : Tree 12 := .split 134 0xb1867154764370828672b89173816381b0717631643197b087907590b1867154764370828672b89173816381b071763197b087907590b186639471549643764370828672b89173816381b0717631643197b087907590b186639471549643764370828672b89173816381b071763197b087907590b18676438672b8916381b871b0717631643197b0b18663949643764370828672b89173816381b186819594856394715491839083964376438672b8917381b871b071763184316431803187907590819563949183908396437082803197b0b8a5b0a581959485918390837143708273816381b071a54187318431643180315031b5908195b0a391839083a153915371436381435150414031 3 5 (-137762940481376) box225_gram16 box225_gram19
+private theorem box225_gram15_checked : box225_gram15.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram9_right = true :=
+  Tree.checkToFrom_split_eq box225_gram15_run box225_gram15_left_eq box225_gram15_right_eq box225_gram16_checked box225_gram19_checked
+
+def box225_gram9 : Tree 12 := .split 5 0x80538095504191839853 1 3 (34909584028602) box225_gram10 box225_gram15
+private theorem box225_gram9_checked : box225_gram9.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram5_right = true :=
+  Tree.checkToFrom_split_eq box225_gram9_run box225_gram9_left_eq box225_gram9_right_eq box225_gram10_checked box225_gram15_checked
+
+def box225_gram5 : Tree 12 := .split 4 0x4351534140317310 3 5 (-141738125261557) box225_gram6 box225_gram9
+private theorem box225_gram5_checked : box225_gram5.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram4_left = true :=
+  Tree.checkToFrom_split_eq box225_gram5_run box225_gram5_left_eq box225_gram5_right_eq box225_gram6_checked box225_gram9_checked
+
+def box225_gram4 : Tree 12 := .split 3 0xb3a5a0534053 1 3 (41324180276980) box225_gram5 box225_gram22
+private theorem box225_gram4_checked : box225_gram4.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram3_left = true :=
+  Tree.checkToFrom_split_eq box225_gram4_run box225_gram4_left_eq box225_gram4_right_eq box225_gram5_checked box225_gram22_checked
+
+def box225_gram26 : Tree 12 := .split 61 0x43a6b186819571549183867273816381b871763175316431917043a6b1868195715491837082867273816381873176317531643181957154918386727381638176317531803181957154b89391838672738163818731763175317590819571549183908380535041753140317590809563814351504140317310 3 5 (-123808275235677) box225_gram27 box225_gram32
+private theorem box225_gram26_checked : box225_gram26.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram25_left = true :=
+  Tree.checkToFrom_split_eq box225_gram26_run box225_gram26_left_eq box225_gram26_right_eq box225_gram27_checked box225_gram32_checked
+
+def box225_gram25 : Tree 12 := .split 1 0x9853 1 3 (41324180276980) box225_gram26 box225_gram33
+private theorem box225_gram25_checked : box225_gram25.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram3_right = true :=
+  Tree.checkToFrom_split_eq box225_gram25_run box225_gram25_left_eq box225_gram25_right_eq box225_gram26_checked box225_gram33_checked
+
+def box225_gram3 : Tree 12 := .split 0 0x0 3 5 (-133787755701194) box225_gram4 box225_gram25
+private theorem box225_gram3_checked : box225_gram3.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram2_left = true :=
+  Tree.checkToFrom_split_eq box225_gram3_run box225_gram3_left_eq box225_gram3_right_eq box225_gram4_checked box225_gram25_checked
+
+def box225_gram2 : Tree 12 := .split 0 0x0 1 3 (54153372773737) box225_gram3 box225_gram42
+private theorem box225_gram2_checked : box225_gram2.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram1_left = true :=
+  Tree.checkToFrom_split_eq box225_gram2_run box225_gram2_left_eq box225_gram2_right_eq box225_gram3_checked box225_gram42_checked
+
+def box225_gram1 : Tree 12 := .split 6 0xb3a563a5a053534132503150 1 3 (79811757767251) box225_gram2 box225_gram51
+private theorem box225_gram1_checked : box225_gram1.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram0_left = true :=
+  Tree.checkToFrom_split_eq box225_gram1_run box225_gram1_left_eq box225_gram1_right_eq box225_gram2_checked box225_gram51_checked
+
+def box225_gram60 : Tree 12 := .split 1 0x8095 3 5 (-103162068896418) box225_gram61 box225_gram66
+private theorem box225_gram60_checked : box225_gram60.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram56_right = true :=
+  Tree.checkToFrom_split_eq box225_gram60_run box225_gram60_left_eq box225_gram60_right_eq box225_gram61_checked box225_gram66_checked
+
+def box225_gram56 : Tree 12 := .split 3 0x9183b3a59853 1 3 (49648850925687) box225_gram57 box225_gram60
+private theorem box225_gram56_checked : box225_gram56.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram55_left = true :=
+  Tree.checkToFrom_split_eq box225_gram56_run box225_gram56_left_eq box225_gram56_right_eq box225_gram57_checked box225_gram60_checked
+
+def box225_gram55 : Tree 12 := .split 2 0x73106310 3 5 (-92495343022676) box225_gram56 box225_gram71
+private theorem box225_gram55_checked : box225_gram55.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram54_left = true :=
+  Tree.checkToFrom_split_eq box225_gram55_run box225_gram55_left_eq box225_gram55_right_eq box225_gram56_checked box225_gram71_checked
+
+def box225_gram78 : Tree 12 := .split 2 0x63813281 3 5 (-92495343022676) box225_gram79 box225_gram88
+private theorem box225_gram78_checked : box225_gram78.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram54_right = true :=
+  Tree.checkToFrom_split_eq box225_gram78_run box225_gram78_left_eq box225_gram78_right_eq box225_gram79_checked box225_gram88_checked
+
+def box225_gram54 : Tree 12 := .split 0 0x0 1 3 (70802714071151) box225_gram55 box225_gram78
+private theorem box225_gram54_checked : box225_gram54.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram53_left = true :=
+  Tree.checkToFrom_split_eq box225_gram54_run box225_gram54_left_eq box225_gram54_right_eq box225_gram55_checked box225_gram78_checked
+
+def box225_gram53 : Tree 12 := .split 0 0x0 3 5 (-71161891275192) box225_gram54 box225_gram103
+private theorem box225_gram53_checked : box225_gram53.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram52_left = true :=
+  Tree.checkToFrom_split_eq box225_gram53_run box225_gram53_left_eq box225_gram53_right_eq box225_gram54_checked box225_gram103_checked
+
+def box225_gram52 : Tree 12 := .split 0 0x0 1 3 (113110440362079) box225_gram53 box225_gram104
+private theorem box225_gram52_checked : box225_gram52.checkToFrom (encodedSigns sides) (finish box225Bounds) box225_gram0_right = true :=
+  Tree.checkToFrom_split_eq box225_gram52_run box225_gram52_left_eq box225_gram52_right_eq box225_gram53_checked box225_gram104_checked
+
+def box225_gram0 : Tree 12 := .split 7 0x65a8409784a6a186739431909170 3 5 (-113828794770159) box225_gram1 box225_gram52
+private theorem box225_gram0_checked : box225_gram0.checkToFrom (encodedSigns sides) (finish box225Bounds) box225Start = true :=
+  Tree.checkToFrom_split_eq box225_gram0_run box225_gram0_left_eq box225_gram0_right_eq box225_gram1_checked box225_gram52_checked
+
+def box225 : CoherenceTree 12 := .box box225_gram0
+
+theorem box225_checked : box225.withAngles (PackedGram.pattern code.edges) (encodedSigns sides) cuts finish box225Bounds = true :=
+  CoherenceTree.withAngles_box_of_eq box225Start_eq box225_gram0_checked
+
+end LinePackings.Certificates.Direct.TwelveMotion.Row30768

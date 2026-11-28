@@ -1,0 +1,42 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Direct.Order12StressFaces.Part112.Row27034Box08.Bounds
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part112.Row27034Box08.Bounds
+
+/-! # Gram checks for row 27034 on coherence interval 8
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+private def box27034_8_gram2_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box27034_8_gram1_left.bind (run row27034Orientation.signs 32 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b04121b02130b320b4103210b483b04121b02130b3203210b483b0412130b3203210b4832130b320321021b0))).map Grid.toRows)
+private def box27034_8_gram2_run0 : Option (Grid 12) := box27034_8_gram2_run0Rows.map Grid.ofRows
+private theorem box27034_8_gram2_run0_eq : (box27034_8_gram1_left.bind (run row27034Orientation.signs 32 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b04121b02130b320b4103210b483b04121b02130b3203210b483b0412130b3203210b4832130b320321021b0)) = box27034_8_gram2_run0 := by decide +kernel
+
+private def box27034_8_gram2_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box27034_8_gram2_run0.bind (run row27034Orientation.signs 32 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320))).map Grid.toRows)
+private def box27034_8_gram2_run32 : Option (Grid 12) := box27034_8_gram2_run32Rows.map Grid.ofRows
+private theorem box27034_8_gram2_run32_eq : (box27034_8_gram2_run0.bind (run row27034Orientation.signs 32 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320)) = box27034_8_gram2_run32 := by decide +kernel
+
+private def box27034_8_gram2_run64Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box27034_8_gram2_run32.bind (run row27034Orientation.signs 7 0x40b880b484b3b48384b0b340b483))).map Grid.toRows)
+private def box27034_8_gram2_run64 : Option (Grid 12) := box27034_8_gram2_run64Rows.map Grid.ofRows
+private theorem box27034_8_gram2_run64_eq : (box27034_8_gram2_run32.bind (run row27034Orientation.signs 7 0x40b880b484b3b48384b0b340b483)) = box27034_8_gram2_run64 := by decide +kernel
+
+private theorem box27034_8_gram2_run : box27034_8_gram1_left.bind (run row27034Orientation.signs 71 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b04121b02130b320b4103210b483b04121b02130b3203210b483b0412130b3203210b4832130b320321021b0) = box27034_8_gram2_run64 :=
+  run_from_eq row27034Orientation.signs 32 39 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b04121b02130b320b4103210b483b04121b02130b3203210b483b0412130b3203210b4832130b320321021b0 box27034_8_gram2_run0_eq (run_from_eq row27034Orientation.signs 32 7 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320 box27034_8_gram2_run32_eq (box27034_8_gram2_run64_eq))
+
+def box27034_8_gram2 : Tree 12 := .close 71 0x40b880b484b3b48384b0b340b483b0838043b340b41084b3b483b0838043b320b410321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b083804321b02130b320b410321084b3b083804321b02130b320321084b3b04121b02130b320b4103210b483b04121b02130b3203210b483b0412130b3203210b4832130b320321021b0
+theorem box27034_8_gram2_checked : box27034_8_gram2.checkToFrom row27034Orientation.signs (fun _ => false) box27034_8_gram1_left = true :=
+  Tree.checkToFrom_close_eq box27034_8_gram2_run (by decide +kernel)
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

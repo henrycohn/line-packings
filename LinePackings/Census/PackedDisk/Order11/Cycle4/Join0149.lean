@@ -1,0 +1,506 @@
+module
+
+public import LinePackings.Census.PackedDisk.Sound
+public import LinePackings.Census.PackedDisk.Tables.Order11
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Block0596
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Block0597
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Block0598
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Block0599
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0126
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0137
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0140
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0144
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0145
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0146
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0147
+public import LinePackings.Census.PackedDisk.Order11.Cycle4.Join0148
+
+/-! # Coverage of the disk census cuts
+
+-/
+
+@[expose] public section
+
+namespace LinePackings.Census.PackedDisk.Order11.Cycle4
+
+theorem a23840 : GoodAt (mkPar 11 4) tab11 [0, 0, 6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23840 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23841 : GoodAt (mkPar 11 4) tab11 [1, 0, 6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0596.g23841 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23842 : GoodAt (mkPar 11 4) tab11 [0, 0, 2, 0, 6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23842 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23843 : GoodAt (mkPar 11 4) tab11 [0, 2, 0, 6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 6 Block0596.g23843 ⟨trivial, trivial, a23842, trivial⟩
+
+theorem a23844 : GoodAt (mkPar 11 4) tab11 [2, 0, 6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0596.g23844 ⟨trivial, a23843, trivial⟩
+
+theorem a23845 : GoodAt (mkPar 11 4) tab11 [3, 0, 6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0596.g23845 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23846 : GoodAt (mkPar 11 4) tab11 [0, 6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 0 Block0596.g23846 ⟨a23845, a23844, a23841, a23840, trivial⟩
+
+theorem a23847 : GoodAt (mkPar 11 4) tab11 [6, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0596.g23847 ⟨trivial, a23846, trivial⟩
+
+theorem a23848 : GoodAt (mkPar 11 4) tab11 [7, 4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 9 511 Block0596.g23848 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23849 : GoodAt (mkPar 11 4) tab11 [4, 0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 8 62 Block0596.g23849 ⟨a23848, a23847, trivial, trivial, trivial, trivial, trivial, a23839, trivial⟩
+
+theorem a23850 : GoodAt (mkPar 11 4) tab11 [0, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 5 0 Block0596.g23850 ⟨a23849, a23834, a23783, a23779, a23778, trivial⟩
+
+theorem a23851 : GoodAt (mkPar 11 4) tab11 [0, 3, 0, 1, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23851 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23852 : GoodAt (mkPar 11 4) tab11 [3, 0, 1, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0596.g23852 ⟨trivial, a23851, trivial⟩
+
+theorem a23853 : GoodAt (mkPar 11 4) tab11 [0, 1, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 5 23 Block0596.g23853 ⟨trivial, a23852, trivial, trivial, trivial, trivial⟩
+
+theorem a23854 : GoodAt (mkPar 11 4) tab11 [1, 6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0596.g23854 ⟨trivial, a23853, trivial⟩
+
+theorem a23855 : GoodAt (mkPar 11 4) tab11 [6, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 0 Block0596.g23855 ⟨a23854, a23850, trivial⟩
+
+theorem a23856 : GoodAt (mkPar 11 4) tab11 [0, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0596.g23856 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23857 : GoodAt (mkPar 11 4) tab11 [0, 0, 3, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23857 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23858 : GoodAt (mkPar 11 4) tab11 [0, 0, 1, 2, 0, 3, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23858 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23859 : GoodAt (mkPar 11 4) tab11 [0, 1, 2, 0, 3, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 6 Block0596.g23859 ⟨trivial, trivial, a23858, trivial⟩
+
+theorem a23860 : GoodAt (mkPar 11 4) tab11 [1, 2, 0, 3, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0596.g23860 ⟨trivial, a23859, trivial⟩
+
+theorem a23861 : GoodAt (mkPar 11 4) tab11 [2, 0, 3, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 5 Block0596.g23861 ⟨trivial, a23860, trivial, trivial⟩
+
+theorem a23862 : GoodAt (mkPar 11 4) tab11 [0, 3, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 10 Block0596.g23862 ⟨trivial, a23861, trivial, a23857, trivial⟩
+
+theorem a23863 : GoodAt (mkPar 11 4) tab11 [3, 0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0596.g23863 ⟨trivial, a23862, trivial⟩
+
+theorem a23864 : GoodAt (mkPar 11 4) tab11 [0, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 5 22 Block0596.g23864 ⟨trivial, a23863, trivial, trivial, a23856, trivial⟩
+
+theorem a23865 : GoodAt (mkPar 11 4) tab11 [0, 0, 4, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0596.g23865 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23866 : GoodAt (mkPar 11 4) tab11 [0, 4, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0596.g23866 ⟨a23865, trivial⟩
+
+theorem a23867 : GoodAt (mkPar 11 4) tab11 [4, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 6 Block0596.g23867 ⟨trivial, trivial, a23866, trivial⟩
+
+theorem a23868 : GoodAt (mkPar 11 4) tab11 [0, 0, 4, 0, 5, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0596.g23868 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23869 : GoodAt (mkPar 11 4) tab11 [2, 0, 4, 0, 5, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23869 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23870 : GoodAt (mkPar 11 4) tab11 [0, 4, 0, 5, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 10 Block0596.g23870 ⟨trivial, a23869, trivial, a23868, trivial⟩
+
+theorem a23871 : GoodAt (mkPar 11 4) tab11 [4, 0, 5, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0596.g23871 ⟨trivial, a23870, trivial⟩
+
+theorem a23872 : GoodAt (mkPar 11 4) tab11 [0, 5, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 6 47 Block0596.g23872 ⟨trivial, a23871, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23873 : GoodAt (mkPar 11 4) tab11 [5, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 6 Block0596.g23873 ⟨trivial, trivial, a23872, trivial⟩
+
+theorem a23874 : GoodAt (mkPar 11 4) tab11 [0, 0, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23874 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23875 : GoodAt (mkPar 11 4) tab11 [1, 0, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23875 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23876 : GoodAt (mkPar 11 4) tab11 [3, 0, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0596.g23876 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23877 : GoodAt (mkPar 11 4) tab11 [0, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 4 Block0596.g23877 ⟨a23876, trivial, a23875, a23874, trivial⟩
+
+theorem a23878 : GoodAt (mkPar 11 4) tab11 [0, 3, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0596.g23878 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23879 : GoodAt (mkPar 11 4) tab11 [3, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 6 Block0596.g23879 ⟨trivial, trivial, a23878, trivial⟩
+
+theorem a23880 : GoodAt (mkPar 11 4) tab11 [0, 0, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0597.g23880 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23881 : GoodAt (mkPar 11 4) tab11 [0, 0, 2, 0, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0597.g23881 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23882 : GoodAt (mkPar 11 4) tab11 [0, 2, 0, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0597.g23882 ⟨trivial, a23881, trivial⟩
+
+theorem a23883 : GoodAt (mkPar 11 4) tab11 [2, 0, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0597.g23883 ⟨trivial, a23882, trivial⟩
+
+theorem a23884 : GoodAt (mkPar 11 4) tab11 [0, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 10 Block0597.g23884 ⟨trivial, a23883, trivial, a23880, trivial⟩
+
+theorem a23885 : GoodAt (mkPar 11 4) tab11 [1, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0597.g23885 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23886 : GoodAt (mkPar 11 4) tab11 [0, 2, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0597.g23886 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23887 : GoodAt (mkPar 11 4) tab11 [0, 0, 1, 2, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0597.g23887 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23888 : GoodAt (mkPar 11 4) tab11 [0, 1, 2, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 14 Block0597.g23888 ⟨trivial, trivial, trivial, a23887, trivial⟩
+
+theorem a23889 : GoodAt (mkPar 11 4) tab11 [1, 2, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0597.g23889 ⟨trivial, a23888, trivial⟩
+
+theorem a23890 : GoodAt (mkPar 11 4) tab11 [2, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 3 4 Block0597.g23890 ⟨trivial, a23889, a23886, trivial⟩
+
+theorem a23891 : GoodAt (mkPar 11 4) tab11 [3, 0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0597.g23891 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23892 : GoodAt (mkPar 11 4) tab11 [0, 4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 0 Block0597.g23892 ⟨a23891, a23890, a23885, a23884, trivial⟩
+
+theorem a23893 : GoodAt (mkPar 11 4) tab11 [4, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0597.g23893 ⟨trivial, a23892, trivial⟩
+
+theorem a23894 : GoodAt (mkPar 11 4) tab11 [0, 7, 5, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0597.g23894 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23895 : GoodAt (mkPar 11 4) tab11 [7, 5, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0597.g23895 ⟨a23894, trivial⟩
+
+theorem a23896 : GoodAt (mkPar 11 4) tab11 [5, 0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 8 127 Block0597.g23896 ⟨a23895, trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23897 : GoodAt (mkPar 11 4) tab11 [0, 6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 6 6 Block0597.g23897 ⟨a23896, a23893, a23879, trivial, trivial, a23877, trivial⟩
+
+theorem a23898 : GoodAt (mkPar 11 4) tab11 [6, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0597.g23898 ⟨trivial, a23897, trivial⟩
+
+theorem a23899 : GoodAt (mkPar 11 4) tab11 [0, 7, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0597.g23899 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23900 : GoodAt (mkPar 11 4) tab11 [3, 0, 5, 0, 6, 7, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 2 3 Block0597.g23900 ⟨trivial, trivial, trivial⟩
+
+theorem a23901 : GoodAt (mkPar 11 4) tab11 [0, 5, 0, 6, 7, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 4 7 Block0597.g23901 ⟨a23900, trivial, trivial, trivial, trivial⟩
+
+theorem a23902 : GoodAt (mkPar 11 4) tab11 [5, 0, 6, 7, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0597.g23902 ⟨a23901, trivial⟩
+
+theorem a23903 : GoodAt (mkPar 11 4) tab11 [0, 6, 7, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 6 31 Block0597.g23903 ⟨a23902, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23904 : GoodAt (mkPar 11 4) tab11 [6, 7, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0597.g23904 ⟨a23903, trivial⟩
+
+theorem a23905 : GoodAt (mkPar 11 4) tab11 [7, 7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 7 62 Block0597.g23905 ⟨a23904, trivial, trivial, trivial, trivial, trivial, a23899, trivial⟩
+
+theorem a23906 : GoodAt (mkPar 11 4) tab11 [7, 7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 8 14 Block0597.g23906 ⟨a23905, a23898, a23873, a23867, trivial, trivial, trivial, a23864, trivial⟩
+
+theorem a23907 : GoodAt (mkPar 11 4) tab11 [7, 4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 8 6 Block0597.g23907 ⟨a23906, a23855, a23762, a23737, a23726, trivial, trivial, a23718, trivial⟩
+
+theorem a23908 : GoodAt (mkPar 11 4) tab11 [4, 2, 0, 2, 1] :=
+  good_split _ _ 300 _ 8 6 Block0597.g23908 ⟨a23907, a23670, a23417, a23361, a23339, trivial, trivial, a23328, trivial⟩
+
+theorem a23909 : GoodAt (mkPar 11 4) tab11 [2, 0, 2, 1] :=
+  good_split _ _ 300 _ 5 2 Block0597.g23909 ⟨a23908, a23193, a22537, trivial, a22445, trivial⟩
+
+theorem a23910 : GoodAt (mkPar 11 4) tab11 [0, 2, 1] :=
+  good_split _ _ 300 _ 3 0 Block0597.g23910 ⟨a23909, a21951, a20276, trivial⟩
+
+theorem a23911 : GoodAt (mkPar 11 4) tab11 [0, 0, 0, 0, 1, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0597.g23911 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23912 : GoodAt (mkPar 11 4) tab11 [0, 0, 0, 1, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0597.g23912 ⟨a23911, trivial⟩
+
+theorem a23913 : GoodAt (mkPar 11 4) tab11 [0, 0, 1, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0597.g23913 ⟨a23912, trivial⟩
+
+theorem a23914 : GoodAt (mkPar 11 4) tab11 [0, 1, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0597.g23914 ⟨a23913, trivial⟩
+
+theorem a23915 : GoodAt (mkPar 11 4) tab11 [1, 1, 1, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0597.g23915 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23916 : GoodAt (mkPar 11 4) tab11 [1, 1, 2, 1] :=
+  good_split _ _ 300 _ 2 1 Block0597.g23916 ⟨a23915, trivial, trivial⟩
+
+theorem a23917 : GoodAt (mkPar 11 4) tab11 [1, 2, 1] :=
+  good_split _ _ 300 _ 2 0 Block0597.g23917 ⟨a23916, a23914, trivial⟩
+
+theorem a23918 : GoodAt (mkPar 11 4) tab11 [2, 0, 0, 0, 2, 2, 1] :=
+  good_split _ _ 300 _ 2 3 Block0597.g23918 ⟨trivial, trivial, trivial⟩
+
+theorem a23919 : GoodAt (mkPar 11 4) tab11 [0, 3, 0, 0, 0, 2, 2, 1] :=
+  good_split _ _ 300 _ 2 3 Block0597.g23919 ⟨trivial, trivial, trivial⟩
+
+theorem a23920 : GoodAt (mkPar 11 4) tab11 [3, 0, 0, 0, 2, 2, 1] :=
+  good_split _ _ 300 _ 5 30 Block0598.g23920 ⟨trivial, trivial, trivial, trivial, a23919, trivial⟩
+
+theorem a23921 : GoodAt (mkPar 11 4) tab11 [0, 0, 0, 2, 2, 1] :=
+  good_split _ _ 300 _ 4 3 Block0598.g23921 ⟨a23920, a23918, trivial, trivial, trivial⟩
+
+theorem a23922 : GoodAt (mkPar 11 4) tab11 [0, 0, 2, 2, 1] :=
+  good_split _ _ 300 _ 3 6 Block0598.g23922 ⟨trivial, trivial, a23921, trivial⟩
+
+theorem a23923 : GoodAt (mkPar 11 4) tab11 [0, 2, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0598.g23923 ⟨a23922, trivial⟩
+
+theorem a23924 : GoodAt (mkPar 11 4) tab11 [2, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0598.g23924 ⟨a23923, trivial⟩
+
+theorem a23925 : GoodAt (mkPar 11 4) tab11 [0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 3 Block0598.g23925 ⟨trivial, trivial, trivial⟩
+
+theorem a23926 : GoodAt (mkPar 11 4) tab11 [1, 0, 0, 0, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0598.g23926 ⟨trivial, a23925, trivial⟩
+
+theorem a23927 : GoodAt (mkPar 11 4) tab11 [2, 0, 0, 0, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0598.g23927 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23928 : GoodAt (mkPar 11 4) tab11 [0, 0, 0, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 1 Block0598.g23928 ⟨a23927, a23926, trivial, trivial⟩
+
+theorem a23929 : GoodAt (mkPar 11 4) tab11 [0, 0, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0598.g23929 ⟨trivial, a23928, trivial⟩
+
+theorem a23930 : GoodAt (mkPar 11 4) tab11 [0, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 1 0 Block0598.g23930 ⟨a23929, trivial⟩
+
+theorem a23931 : GoodAt (mkPar 11 4) tab11 [1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0598.g23931 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23932 : GoodAt (mkPar 11 4) tab11 [0, 1, 0, 0, 1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 1 Block0598.g23932 ⟨a23931, trivial, trivial⟩
+
+theorem a23933 : GoodAt (mkPar 11 4) tab11 [1, 0, 0, 1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0598.g23933 ⟨trivial, a23932, trivial⟩
+
+theorem a23934 : GoodAt (mkPar 11 4) tab11 [2, 0, 0, 1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0598.g23934 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23935 : GoodAt (mkPar 11 4) tab11 [0, 0, 1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 1 Block0598.g23935 ⟨a23934, a23933, trivial, trivial⟩
+
+theorem a23936 : GoodAt (mkPar 11 4) tab11 [0, 1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0598.g23936 ⟨trivial, a23935, trivial⟩
+
+theorem a23937 : GoodAt (mkPar 11 4) tab11 [1, 1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0598.g23937 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23938 : GoodAt (mkPar 11 4) tab11 [1, 1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 0 Block0598.g23938 ⟨a23937, a23936, trivial⟩
+
+theorem a23939 : GoodAt (mkPar 11 4) tab11 [1, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 0 Block0598.g23939 ⟨a23938, a23930, trivial⟩
+
+theorem a23940 : GoodAt (mkPar 11 4) tab11 [1, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 3 Block0598.g23940 ⟨trivial, trivial, trivial⟩
+
+theorem a23941 : GoodAt (mkPar 11 4) tab11 [0, 0, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0598.g23941 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23942 : GoodAt (mkPar 11 4) tab11 [0, 1, 0, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0598.g23942 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23943 : GoodAt (mkPar 11 4) tab11 [1, 0, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 14 Block0598.g23943 ⟨trivial, trivial, trivial, a23942, trivial⟩
+
+theorem a23944 : GoodAt (mkPar 11 4) tab11 [0, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 0 Block0598.g23944 ⟨a23943, a23941, trivial⟩
+
+theorem a23945 : GoodAt (mkPar 11 4) tab11 [0, 2, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0598.g23945 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23946 : GoodAt (mkPar 11 4) tab11 [2, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0598.g23946 ⟨trivial, a23945, trivial⟩
+
+theorem a23947 : GoodAt (mkPar 11 4) tab11 [0, 3, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0598.g23947 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23948 : GoodAt (mkPar 11 4) tab11 [3, 3, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 15 Block0598.g23948 ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23949 : GoodAt (mkPar 11 4) tab11 [3, 2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 6 Block0598.g23949 ⟨a23948, trivial, trivial, a23947, trivial⟩
+
+theorem a23950 : GoodAt (mkPar 11 4) tab11 [2, 0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 2 Block0598.g23950 ⟨a23949, a23946, trivial, a23944, trivial⟩
+
+theorem a23951 : GoodAt (mkPar 11 4) tab11 [0, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 1 Block0598.g23951 ⟨a23950, a23940, trivial, trivial⟩
+
+theorem a23952 : GoodAt (mkPar 11 4) tab11 [2, 0, 1, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0598.g23952 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23953 : GoodAt (mkPar 11 4) tab11 [0, 1, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 3 Block0598.g23953 ⟨a23952, trivial, trivial, trivial⟩
+
+theorem a23954 : GoodAt (mkPar 11 4) tab11 [1, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0598.g23954 ⟨trivial, a23953, trivial⟩
+
+theorem a23955 : GoodAt (mkPar 11 4) tab11 [0, 3, 0, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 3 Block0598.g23955 ⟨trivial, trivial, trivial⟩
+
+theorem a23956 : GoodAt (mkPar 11 4) tab11 [3, 0, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0598.g23956 ⟨trivial, a23955, trivial⟩
+
+theorem a23957 : GoodAt (mkPar 11 4) tab11 [4, 0, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 7 127 Block0598.g23957 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23958 : GoodAt (mkPar 11 4) tab11 [0, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 7 Block0598.g23958 ⟨a23957, a23956, trivial, trivial, trivial, trivial⟩
+
+theorem a23959 : GoodAt (mkPar 11 4) tab11 [0, 3, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0598.g23959 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23960 : GoodAt (mkPar 11 4) tab11 [3, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23960 ⟨trivial, a23959, trivial⟩
+
+theorem a23961 : GoodAt (mkPar 11 4) tab11 [0, 4, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0599.g23961 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23962 : GoodAt (mkPar 11 4) tab11 [4, 2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 30 Block0599.g23962 ⟨trivial, trivial, trivial, trivial, a23961, trivial⟩
+
+theorem a23963 : GoodAt (mkPar 11 4) tab11 [2, 1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 6 Block0599.g23963 ⟨a23962, a23960, trivial, trivial, a23958, trivial⟩
+
+theorem a23964 : GoodAt (mkPar 11 4) tab11 [1, 0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 1 Block0599.g23964 ⟨a23963, a23954, trivial, trivial⟩
+
+theorem a23965 : GoodAt (mkPar 11 4) tab11 [0, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 0 Block0599.g23965 ⟨a23964, a23951, trivial⟩
+
+theorem a23966 : GoodAt (mkPar 11 4) tab11 [0, 3, 2, 0, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 7 Block0599.g23966 ⟨trivial, trivial, trivial, trivial⟩
+
+theorem a23967 : GoodAt (mkPar 11 4) tab11 [3, 2, 0, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23967 ⟨trivial, a23966, trivial⟩
+
+theorem a23968 : GoodAt (mkPar 11 4) tab11 [4, 2, 0, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0599.g23968 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23969 : GoodAt (mkPar 11 4) tab11 [2, 0, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 7 Block0599.g23969 ⟨a23968, a23967, trivial, trivial, trivial, trivial⟩
+
+theorem a23970 : GoodAt (mkPar 11 4) tab11 [0, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 3 Block0599.g23970 ⟨a23969, trivial, trivial, trivial⟩
+
+theorem a23971 : GoodAt (mkPar 11 4) tab11 [2, 0, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 7 127 Block0599.g23971 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23972 : GoodAt (mkPar 11 4) tab11 [0, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 3 Block0599.g23972 ⟨a23971, trivial, trivial, trivial⟩
+
+theorem a23973 : GoodAt (mkPar 11 4) tab11 [0, 2, 0, 3, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 3 Block0599.g23973 ⟨trivial, trivial, trivial⟩
+
+theorem a23974 : GoodAt (mkPar 11 4) tab11 [2, 0, 3, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23974 ⟨trivial, a23973, trivial⟩
+
+theorem a23975 : GoodAt (mkPar 11 4) tab11 [3, 0, 3, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 7 127 Block0599.g23975 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23976 : GoodAt (mkPar 11 4) tab11 [0, 3, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 3 Block0599.g23976 ⟨a23975, a23974, trivial, trivial, trivial⟩
+
+theorem a23977 : GoodAt (mkPar 11 4) tab11 [3, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23977 ⟨trivial, a23976, trivial⟩
+
+theorem a23978 : GoodAt (mkPar 11 4) tab11 [0, 5, 4, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0599.g23978 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23979 : GoodAt (mkPar 11 4) tab11 [5, 4, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23979 ⟨trivial, a23978, trivial⟩
+
+theorem a23980 : GoodAt (mkPar 11 4) tab11 [4, 1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 7 95 Block0599.g23980 ⟨trivial, a23979, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23981 : GoodAt (mkPar 11 4) tab11 [1, 0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 6 Block0599.g23981 ⟨a23980, a23977, trivial, trivial, a23972, trivial⟩
+
+theorem a23982 : GoodAt (mkPar 11 4) tab11 [0, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 0 Block0599.g23982 ⟨a23981, a23970, trivial⟩
+
+theorem a23983 : GoodAt (mkPar 11 4) tab11 [3, 0, 0, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0599.g23983 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23984 : GoodAt (mkPar 11 4) tab11 [0, 0, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 7 Block0599.g23984 ⟨a23983, trivial, trivial, trivial, trivial⟩
+
+theorem a23985 : GoodAt (mkPar 11 4) tab11 [3, 0, 1, 0, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 7 127 Block0599.g23985 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23986 : GoodAt (mkPar 11 4) tab11 [0, 1, 0, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 7 Block0599.g23986 ⟨a23985, trivial, trivial, trivial, trivial⟩
+
+theorem a23987 : GoodAt (mkPar 11 4) tab11 [1, 0, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23987 ⟨trivial, a23986, trivial⟩
+
+theorem a23988 : GoodAt (mkPar 11 4) tab11 [2, 0, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0599.g23988 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23989 : GoodAt (mkPar 11 4) tab11 [0, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 3 0 Block0599.g23989 ⟨a23988, a23987, a23984, trivial⟩
+
+theorem a23990 : GoodAt (mkPar 11 4) tab11 [3, 0, 2, 0, 4, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0599.g23990 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23991 : GoodAt (mkPar 11 4) tab11 [0, 2, 0, 4, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 7 Block0599.g23991 ⟨a23990, trivial, trivial, trivial, trivial⟩
+
+theorem a23992 : GoodAt (mkPar 11 4) tab11 [2, 0, 4, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23992 ⟨trivial, a23991, trivial⟩
+
+theorem a23993 : GoodAt (mkPar 11 4) tab11 [3, 0, 4, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 6 63 Block0599.g23993 ⟨trivial, trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23994 : GoodAt (mkPar 11 4) tab11 [0, 4, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 3 Block0599.g23994 ⟨a23993, a23992, trivial, trivial, trivial⟩
+
+theorem a23995 : GoodAt (mkPar 11 4) tab11 [4, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23995 ⟨trivial, a23994, trivial⟩
+
+theorem a23996 : GoodAt (mkPar 11 4) tab11 [0, 2, 0, 5, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0599.g23996 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+theorem a23997 : GoodAt (mkPar 11 4) tab11 [2, 0, 5, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 2 2 Block0599.g23997 ⟨trivial, a23996, trivial⟩
+
+theorem a23998 : GoodAt (mkPar 11 4) tab11 [0, 5, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 4 11 Block0599.g23998 ⟨trivial, a23997, trivial, trivial, trivial⟩
+
+theorem a23999 : GoodAt (mkPar 11 4) tab11 [0, 4, 5, 2, 1, 0, 1, 0, 2, 1, 0, 0, 0, 3, 2, 1] :=
+  good_split _ _ 300 _ 5 31 Block0599.g23999 ⟨trivial, trivial, trivial, trivial, trivial, trivial⟩
+
+end LinePackings.Census.PackedDisk.Order11.Cycle4

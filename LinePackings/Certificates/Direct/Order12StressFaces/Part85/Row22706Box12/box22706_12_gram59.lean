@@ -1,0 +1,125 @@
+module
+
+meta import Mathlib.Tactic.Eval
+meta import LinePackings.Geometry.Gram.RankThreeCheckpoints
+meta import LinePackings.Certificates.Direct.Order12StressFaces.Part85.Row22706Box12.Bounds
+
+public import LinePackings.Certificates.Direct.Order12StressFaces.Part85.Row22706Box12.Bounds
+
+/-! # Gram checks for row 22706 on coherence interval 12
+
+-/
+
+@[expose] public section
+namespace LinePackings.DirectSubgraphs.Order12StressFaces
+open Census Census.PackedDisk RankThreeGram
+
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 32000
+private def box22706_12_gram59_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram58_left.bind (run row22706Orientation.signs 23 0x3210b2a6a7959753a253a640a39575326490a9409540213032106052a3517351a051805140518531215065405310))).map Grid.toRows)
+private def box22706_12_gram59_run0 : Option (Grid 12) := box22706_12_gram59_run0Rows.map Grid.ofRows
+private theorem box22706_12_gram59_run0_eq : (box22706_12_gram58_left.bind (run row22706Orientation.signs 23 0x3210b2a6a7959753a253a640a39575326490a9409540213032106052a3517351a051805140518531215065405310)) = box22706_12_gram59_run0 := by decide +kernel
+
+private theorem box22706_12_gram59_run : box22706_12_gram58_left.bind (run row22706Orientation.signs 23 0x3210b2a6a7959753a253a640a39575326490a9409540213032106052a3517351a051805140518531215065405310) = box22706_12_gram59_run0 :=
+  box22706_12_gram59_run0_eq
+
+private def box22706_12_gram59_leftRows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% ((splitChild? row22706Orientation.signs box22706_12_gram59_run0 0 0 4 5 (124026240472461) false).map Grid.toRows)
+private def box22706_12_gram59_left : Option (Grid 12) := box22706_12_gram59_leftRows.map Grid.ofRows
+private theorem box22706_12_gram59_left_eq : splitChild? row22706Orientation.signs box22706_12_gram59_run0 0 0 4 5 (124026240472461) false = box22706_12_gram59_left := by decide +kernel
+
+private def box22706_12_gram59_rightRows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% ((splitChild? row22706Orientation.signs box22706_12_gram59_run0 0 0 4 5 (124026240472461) true).map Grid.toRows)
+private def box22706_12_gram59_right : Option (Grid 12) := box22706_12_gram59_rightRows.map Grid.ofRows
+private theorem box22706_12_gram59_right_eq : splitChild? row22706Orientation.signs box22706_12_gram59_run0 0 0 4 5 (124026240472461) true = box22706_12_gram59_right := by decide +kernel
+
+private def box22706_12_gram60_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram59_left.bind (run row22706Orientation.signs 32 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a086bab2a6b0a6b064b054b083b3a2b4a0a640b2a6b4a5b583b0839853a253b3a2a8718571a351a051a341a830a754a154715443514051))).map Grid.toRows)
+private def box22706_12_gram60_run0 : Option (Grid 12) := box22706_12_gram60_run0Rows.map Grid.ofRows
+private theorem box22706_12_gram60_run0_eq : (box22706_12_gram59_left.bind (run row22706Orientation.signs 32 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a086bab2a6b0a6b064b054b083b3a2b4a0a640b2a6b4a5b583b0839853a253b3a2a8718571a351a051a341a830a754a154715443514051)) = box22706_12_gram60_run0 := by decide +kernel
+
+private def box22706_12_gram60_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram60_run0.bind (run row22706Orientation.signs 32 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0))).map Grid.toRows)
+private def box22706_12_gram60_run32 : Option (Grid 12) := box22706_12_gram60_run32Rows.map Grid.ofRows
+private theorem box22706_12_gram60_run32_eq : (box22706_12_gram60_run0.bind (run row22706Orientation.signs 32 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0)) = box22706_12_gram60_run32 := by decide +kernel
+
+private def box22706_12_gram60_run64Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram60_run32.bind (run row22706Orientation.signs 15 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460))).map Grid.toRows)
+private def box22706_12_gram60_run64 : Option (Grid 12) := box22706_12_gram60_run64Rows.map Grid.ofRows
+private theorem box22706_12_gram60_run64_eq : (box22706_12_gram60_run32.bind (run row22706Orientation.signs 15 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460)) = box22706_12_gram60_run64 := by decide +kernel
+
+private theorem box22706_12_gram60_run : box22706_12_gram59_left.bind (run row22706Orientation.signs 79 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a086bab2a6b0a6b064b054b083b3a2b4a0a640b2a6b4a5b583b0839853a253b3a2a8718571a351a051a341a830a754a154715443514051) = box22706_12_gram60_run64 :=
+  run_from_eq row22706Orientation.signs 32 47 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a086bab2a6b0a6b064b054b083b3a2b4a0a640b2a6b4a5b583b0839853a253b3a2a8718571a351a051a341a830a754a154715443514051 box22706_12_gram60_run0_eq (run_from_eq row22706Orientation.signs 32 15 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0 box22706_12_gram60_run32_eq (box22706_12_gram60_run64_eq))
+
+private def box22706_12_gram60_leftRows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% ((splitChild? row22706Orientation.signs box22706_12_gram60_run64 0 0 0 5 (182960740567566) false).map Grid.toRows)
+private def box22706_12_gram60_left : Option (Grid 12) := box22706_12_gram60_leftRows.map Grid.ofRows
+private theorem box22706_12_gram60_left_eq : splitChild? row22706Orientation.signs box22706_12_gram60_run64 0 0 0 5 (182960740567566) false = box22706_12_gram60_left := by decide +kernel
+
+private def box22706_12_gram60_rightRows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% ((splitChild? row22706Orientation.signs box22706_12_gram60_run64 0 0 0 5 (182960740567566) true).map Grid.toRows)
+private def box22706_12_gram60_right : Option (Grid 12) := box22706_12_gram60_rightRows.map Grid.ofRows
+private theorem box22706_12_gram60_right_eq : splitChild? row22706Orientation.signs box22706_12_gram60_run64 0 0 0 5 (182960740567566) true = box22706_12_gram60_right := by decide +kernel
+
+private def box22706_12_gram61_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram60_left.bind (run row22706Orientation.signs 32 0x60b4b083b3726072b73276b1b7817051b4a0b2a06490b460b130321090b6b296b1a561a5738560b4b5a471a470a4b064a754b083a2539253605276427532a3517351a0514051853164b0b4a06490b460425032502150b940a640b54095406540b3405310))).map Grid.toRows)
+private def box22706_12_gram61_run0 : Option (Grid 12) := box22706_12_gram61_run0Rows.map Grid.ofRows
+private theorem box22706_12_gram61_run0_eq : (box22706_12_gram60_left.bind (run row22706Orientation.signs 32 0x60b4b083b3726072b73276b1b7817051b4a0b2a06490b460b130321090b6b296b1a561a5738560b4b5a471a470a4b064a754b083a2539253605276427532a3517351a0514051853164b0b4a06490b460425032502150b940a640b54095406540b3405310)) = box22706_12_gram61_run0 := by decide +kernel
+
+private def box22706_12_gram61_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram61_run0.bind (run row22706Orientation.signs 18 0x60b4b083b3726072b73276b1b7817051b4a0b2a06490b460b130321090b6b296b1a561a5))).map Grid.toRows)
+private def box22706_12_gram61_run32 : Option (Grid 12) := box22706_12_gram61_run32Rows.map Grid.ofRows
+private theorem box22706_12_gram61_run32_eq : (box22706_12_gram61_run0.bind (run row22706Orientation.signs 18 0x60b4b083b3726072b73276b1b7817051b4a0b2a06490b460b130321090b6b296b1a561a5)) = box22706_12_gram61_run32 := by decide +kernel
+
+private theorem box22706_12_gram61_run : box22706_12_gram60_left.bind (run row22706Orientation.signs 50 0x60b4b083b3726072b73276b1b7817051b4a0b2a06490b460b130321090b6b296b1a561a5738560b4b5a471a470a4b064a754b083a2539253605276427532a3517351a0514051853164b0b4a06490b460425032502150b940a640b54095406540b3405310) = box22706_12_gram61_run32 :=
+  run_from_eq row22706Orientation.signs 32 18 0x60b4b083b3726072b73276b1b7817051b4a0b2a06490b460b130321090b6b296b1a561a5738560b4b5a471a470a4b064a754b083a2539253605276427532a3517351a0514051853164b0b4a06490b460425032502150b940a640b54095406540b3405310 box22706_12_gram61_run0_eq (box22706_12_gram61_run32_eq)
+
+def box22706_12_gram61 : Tree 12 := .close 50 0x60b4b083b3726072b73276b1b7817051b4a0b2a06490b460b130321090b6b296b1a561a5738560b4b5a471a470a4b064a754b083a2539253605276427532a3517351a0514051853164b0b4a06490b460425032502150b940a640b54095406540b3405310
+private theorem box22706_12_gram61_checked : box22706_12_gram61.checkToFrom row22706Orientation.signs (fun _ => false) box22706_12_gram60_left = true :=
+  Tree.checkToFrom_close_eq box22706_12_gram61_run (by decide +kernel)
+
+private def box22706_12_gram62_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram60_right.bind (run row22706Orientation.signs 32 0x32b8b296829686b4827198b084b0b4a092a0b960b940a940b3408430321080b471a4b064a754a2537532a35173514351a051405164b0b4a03250215084305310))).map Grid.toRows)
+private def box22706_12_gram62_run0 : Option (Grid 12) := box22706_12_gram62_run0Rows.map Grid.ofRows
+private theorem box22706_12_gram62_run0_eq : (box22706_12_gram60_right.bind (run row22706Orientation.signs 32 0x32b8b296829686b4827198b084b0b4a092a0b960b940a940b3408430321080b471a4b064a754a2537532a35173514351a051405164b0b4a03250215084305310)) = box22706_12_gram62_run0 := by decide +kernel
+
+private theorem box22706_12_gram62_run : box22706_12_gram60_right.bind (run row22706Orientation.signs 32 0x32b8b296829686b4827198b084b0b4a092a0b960b940a940b3408430321080b471a4b064a754a2537532a35173514351a051405164b0b4a03250215084305310) = box22706_12_gram62_run0 :=
+  box22706_12_gram62_run0_eq
+
+def box22706_12_gram62 : Tree 12 := .close 32 0x32b8b296829686b4827198b084b0b4a092a0b960b940a940b3408430321080b471a4b064a754a2537532a35173514351a051405164b0b4a03250215084305310
+private theorem box22706_12_gram62_checked : box22706_12_gram62.checkToFrom row22706Orientation.signs (fun _ => false) box22706_12_gram60_right = true :=
+  Tree.checkToFrom_close_eq box22706_12_gram62_run (by decide +kernel)
+
+def box22706_12_gram60 : Tree 12 := .split 79 0x60b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b08364b0b4a0b340b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a086bab2a6b0a6b064b054b083b3a2b4a0a640b2a6b4a5b583b0839853a253b3a2a8718571a351a051a341a830a754a154715443514051 0 5 (182960740567566) box22706_12_gram61 box22706_12_gram62
+private theorem box22706_12_gram60_checked : box22706_12_gram60.checkToFrom row22706Orientation.signs (fun _ => false) box22706_12_gram59_left = true :=
+  Tree.checkToFrom_split_eq box22706_12_gram60_run box22706_12_gram60_left_eq box22706_12_gram60_right_eq box22706_12_gram61_checked box22706_12_gram62_checked
+
+private def box22706_12_gram63_run0Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram59_right.bind (run row22706Orientation.signs 32 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a0b0a6b264b064b083a253b3a2b4a0a640b2a6b4a5a395b583b083a2538053b3a28571a351a0514250a640954071a4a754a154a054425343514051))).map Grid.toRows)
+private def box22706_12_gram63_run0 : Option (Grid 12) := box22706_12_gram63_run0Rows.map Grid.ofRows
+private theorem box22706_12_gram63_run0_eq : (box22706_12_gram59_right.bind (run row22706Orientation.signs 32 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a0b0a6b264b064b083a253b3a2b4a0a640b2a6b4a5a395b583b083a2538053b3a28571a351a0514250a640954071a4a754a154a054425343514051)) = box22706_12_gram63_run0 := by decide +kernel
+
+private def box22706_12_gram63_run32Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram63_run0.bind (run row22706Orientation.signs 32 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064))).map Grid.toRows)
+private def box22706_12_gram63_run32 : Option (Grid 12) := box22706_12_gram63_run32Rows.map Grid.ofRows
+private theorem box22706_12_gram63_run32_eq : (box22706_12_gram63_run0.bind (run row22706Orientation.signs 32 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064)) = box22706_12_gram63_run32 := by decide +kernel
+
+private def box22706_12_gram63_run64Rows : Option (Array (Array ScaledIntervals.Bounds)) :=
+  eval% (((box22706_12_gram63_run32.bind (run row22706Orientation.signs 23 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b781))).map Grid.toRows)
+private def box22706_12_gram63_run64 : Option (Grid 12) := box22706_12_gram63_run64Rows.map Grid.ofRows
+private theorem box22706_12_gram63_run64_eq : (box22706_12_gram63_run32.bind (run row22706Orientation.signs 23 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b781)) = box22706_12_gram63_run64 := by decide +kernel
+
+private theorem box22706_12_gram63_run : box22706_12_gram59_right.bind (run row22706Orientation.signs 87 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a0b0a6b264b064b083a253b3a2b4a0a640b2a6b4a5a395b583b083a2538053b3a28571a351a0514250a640954071a4a754a154a054425343514051) = box22706_12_gram63_run64 :=
+  run_from_eq row22706Orientation.signs 32 55 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a0b0a6b264b064b083a253b3a2b4a0a640b2a6b4a5a395b583b083a2538053b3a28571a351a0514250a640954071a4a754a154a054425343514051 box22706_12_gram63_run0_eq (run_from_eq row22706Orientation.signs 32 23 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064 box22706_12_gram63_run32_eq (box22706_12_gram63_run64_eq))
+
+def box22706_12_gram63 : Tree 12 := .close 87 0x60747062764276b1b78164b061b0b4a064904260b13042b7a0b6b1a561b460b4b5a46194b264b0649064b083b78164b0b4a06490b4604260b540b340b13060b4b1a4b064b08364b0b4a06490b460b34060b4b064b08364b0b4a0b340b064b083b4a0b340b064b083b4a0b340b064b083b3a2b4a0b0a6b264b064b083a253b3a2b4a0a640b2a6b4a5a395b583b083a2538053b3a28571a351a0514250a640954071a4a754a154a054425343514051
+private theorem box22706_12_gram63_checked : box22706_12_gram63.checkToFrom row22706Orientation.signs (fun _ => false) box22706_12_gram59_right = true :=
+  Tree.checkToFrom_close_eq box22706_12_gram63_run (by decide +kernel)
+
+def box22706_12_gram59 : Tree 12 := .split 23 0x3210b2a6a7959753a253a640a39575326490a9409540213032106052a3517351a051805140518531215065405310 4 5 (124026240472461) box22706_12_gram60 box22706_12_gram63
+theorem box22706_12_gram59_checked : box22706_12_gram59.checkToFrom row22706Orientation.signs (fun _ => false) box22706_12_gram58_left = true :=
+  Tree.checkToFrom_split_eq box22706_12_gram59_run box22706_12_gram59_left_eq box22706_12_gram59_right_eq box22706_12_gram60_checked box22706_12_gram63_checked
+
+end LinePackings.DirectSubgraphs.Order12StressFaces

@@ -1,0 +1,112 @@
+module
+
+public import LinePackings.Certificates.Geometry.SchurCases.Order12.Block2
+public import LinePackings.Certificates.Geometry.SphericalStressRouting
+public import LinePackings.Certificates.Cases.Order12.StressBatch0
+public import LinePackings.Certificates.Cases.Order12.SupportBatch0
+
+/-! # Exact positive-support coverage for the original stress hints
+-/
+
+@[expose] public section
+namespace LinePackings.Certificates.Schur.Cases.Order12.Routes2
+open Census.PackedDisk LinePackings.Certificates.Map LinePackings.Certificates.Cases.Order12
+
+def sources : List ((i : ℕ) × Source (entry tab12 i)) := [
+  ⟨161, .support (SupportBatch0.hints26[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok26 (by rfl) (by rfl))⟩,
+  ⟨163, .support (SupportBatch0.hints26[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok26 (by rfl) (by rfl))⟩,
+  ⟨164, .support (SupportBatch0.hints26[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok26 (by rfl) (by rfl))⟩,
+  ⟨166, .support (SupportBatch0.hints27[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok27 (by rfl) (by rfl))⟩,
+  ⟨167, .support (SupportBatch0.hints27[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok27 (by rfl) (by rfl))⟩,
+  ⟨168, .support (SupportBatch0.hints27[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok27 (by rfl) (by rfl))⟩,
+  ⟨170, .support (SupportBatch0.hints27[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok27 (by rfl) (by rfl))⟩,
+  ⟨171, .support (SupportBatch0.hints28[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok28 (by rfl) (by rfl))⟩,
+  ⟨172, .support (SupportBatch0.hints28[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok28 (by rfl) (by rfl))⟩,
+  ⟨173, .support (SupportBatch0.hints28[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok28 (by rfl) (by rfl))⟩,
+  ⟨174, .support (SupportBatch0.hints28[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok28 (by rfl) (by rfl))⟩,
+  ⟨175, .support (SupportBatch0.hints29[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok29 (by rfl) (by rfl))⟩,
+  ⟨176, .support (SupportBatch0.hints29[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok29 (by rfl) (by rfl))⟩,
+  ⟨178, .support (SupportBatch0.hints29[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok29 (by rfl) (by rfl))⟩,
+  ⟨179, .support (SupportBatch0.hints29[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok29 (by rfl) (by rfl))⟩,
+  ⟨180, .support (SupportBatch0.hints30[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok30 (by rfl) (by rfl))⟩,
+  ⟨181, .support (SupportBatch0.hints30[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok30 (by rfl) (by rfl))⟩,
+  ⟨182, .support (SupportBatch0.hints30[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok30 (by rfl) (by rfl))⟩,
+  ⟨183, .support (SupportBatch0.hints30[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok30 (by rfl) (by rfl))⟩,
+  ⟨184, .support (SupportBatch0.hints31[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok31 (by rfl) (by rfl))⟩,
+  ⟨185, .support (SupportBatch0.hints31[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok31 (by rfl) (by rfl))⟩,
+  ⟨188, .support (SupportBatch0.hints31[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok31 (by rfl) (by rfl))⟩,
+  ⟨190, .positive (stress1Chunk_sound StressBatch0.ok2 190 (by decide))⟩,
+  ⟨191, .support (SupportBatch0.hints31[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok31 (by rfl) (by rfl))⟩,
+  ⟨192, .positive (stress1Chunk_sound StressBatch0.ok2 192 (by decide))⟩,
+  ⟨193, .support (SupportBatch0.hints32[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok32 (by rfl) (by rfl))⟩,
+  ⟨194, .support (SupportBatch0.hints32[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok32 (by rfl) (by rfl))⟩,
+  ⟨195, .support (SupportBatch0.hints32[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok32 (by rfl) (by rfl))⟩,
+  ⟨196, .support (SupportBatch0.hints32[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok32 (by rfl) (by rfl))⟩,
+  ⟨197, .support (SupportBatch0.hints33[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok33 (by rfl) (by rfl))⟩,
+  ⟨198, .support (SupportBatch0.hints33[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok33 (by rfl) (by rfl))⟩,
+  ⟨199, .support (SupportBatch0.hints33[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok33 (by rfl) (by rfl))⟩,
+  ⟨200, .support (SupportBatch0.hints33[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok33 (by rfl) (by rfl))⟩,
+  ⟨201, .support (SupportBatch0.hints34[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok34 (by rfl) (by rfl))⟩,
+  ⟨202, .positive (stress1Chunk_sound StressBatch0.ok2 202 (by decide))⟩,
+  ⟨203, .support (SupportBatch0.hints34[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok34 (by rfl) (by rfl))⟩,
+  ⟨204, .support (SupportBatch0.hints34[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok34 (by rfl) (by rfl))⟩,
+  ⟨205, .support (SupportBatch0.hints34[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok34 (by rfl) (by rfl))⟩,
+  ⟨206, .positive (stress1Chunk_sound StressBatch0.ok2 206 (by decide))⟩,
+  ⟨207, .support (SupportBatch0.hints35[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok35 (by rfl) (by rfl))⟩,
+  ⟨208, .support (SupportBatch0.hints35[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok35 (by rfl) (by rfl))⟩,
+  ⟨209, .positive (stress1Chunk_sound StressBatch0.ok2 209 (by decide))⟩,
+  ⟨210, .support (SupportBatch0.hints35[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok35 (by rfl) (by rfl))⟩,
+  ⟨211, .support (SupportBatch0.hints35[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok35 (by rfl) (by rfl))⟩,
+  ⟨212, .support (SupportBatch0.hints36[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok36 (by rfl) (by rfl))⟩,
+  ⟨213, .positive (stress1Chunk_sound StressBatch0.ok2 213 (by decide))⟩,
+  ⟨214, .positive (stress1Chunk_sound StressBatch0.ok2 214 (by decide))⟩,
+  ⟨215, .support (SupportBatch0.hints36[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok36 (by rfl) (by rfl))⟩,
+  ⟨216, .support (SupportBatch0.hints36[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok36 (by rfl) (by rfl))⟩,
+  ⟨217, .support (SupportBatch0.hints36[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok36 (by rfl) (by rfl))⟩,
+  ⟨218, .support (SupportBatch0.hints37[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok37 (by rfl) (by rfl))⟩,
+  ⟨219, .support (SupportBatch0.hints37[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok37 (by rfl) (by rfl))⟩,
+  ⟨220, .support (SupportBatch0.hints37[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok37 (by rfl) (by rfl))⟩,
+  ⟨221, .support (SupportBatch0.hints37[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok37 (by rfl) (by rfl))⟩,
+  ⟨222, .support (SupportBatch0.hints38[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok38 (by rfl) (by rfl))⟩,
+  ⟨223, .support (SupportBatch0.hints38[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok38 (by rfl) (by rfl))⟩,
+  ⟨224, .support (SupportBatch0.hints38[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok38 (by rfl) (by rfl))⟩,
+  ⟨225, .support (SupportBatch0.hints38[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok38 (by rfl) (by rfl))⟩,
+  ⟨226, .support (SupportBatch0.hints39[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok39 (by rfl) (by rfl))⟩,
+  ⟨227, .positive (stress1Chunk_sound StressBatch0.ok2 227 (by decide))⟩,
+  ⟨228, .positive (stress1Chunk_sound StressBatch0.ok2 228 (by decide))⟩,
+  ⟨229, .support (SupportBatch0.hints39[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok39 (by rfl) (by rfl))⟩,
+  ⟨230, .support (SupportBatch0.hints39[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok39 (by rfl) (by rfl))⟩,
+  ⟨231, .support (SupportBatch0.hints39[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok39 (by rfl) (by rfl))⟩,
+  ⟨232, .support (SupportBatch0.hints40[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok40 (by rfl) (by rfl))⟩,
+  ⟨233, .support (SupportBatch0.hints40[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok40 (by rfl) (by rfl))⟩,
+  ⟨234, .support (SupportBatch0.hints40[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok40 (by rfl) (by rfl))⟩,
+  ⟨235, .positive (stress1Chunk_sound StressBatch0.ok2 235 (by decide))⟩,
+  ⟨236, .positive (stress1Chunk_sound StressBatch0.ok2 236 (by decide))⟩,
+  ⟨237, .support (SupportBatch0.hints40[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok40 (by rfl) (by rfl))⟩,
+  ⟨238, .support (SupportBatch0.hints41[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok41 (by rfl) (by rfl))⟩,
+  ⟨239, .support (SupportBatch0.hints41[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok41 (by rfl) (by rfl))⟩,
+  ⟨240, .support (SupportBatch0.hints41[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok41 (by rfl) (by rfl))⟩,
+  ⟨241, .support (SupportBatch0.hints41[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok41 (by rfl) (by rfl))⟩,
+  ⟨242, .support (SupportBatch0.hints42[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok42 (by rfl) (by rfl))⟩,
+  ⟨243, .support (SupportBatch0.hints42[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok42 (by rfl) (by rfl))⟩,
+  ⟨244, .support (SupportBatch0.hints42[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok42 (by rfl) (by rfl))⟩,
+  ⟨245, .positive (stress1Chunk_sound StressBatch0.ok2 245 (by decide))⟩,
+  ⟨246, .support (SupportBatch0.hints42[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok42 (by rfl) (by rfl))⟩,
+  ⟨247, .support (SupportBatch0.hints43[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok43 (by rfl) (by rfl))⟩,
+  ⟨248, .support (SupportBatch0.hints43[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok43 (by rfl) (by rfl))⟩,
+  ⟨249, .support (SupportBatch0.hints43[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok43 (by rfl) (by rfl))⟩,
+  ⟨250, .positive (stress1Chunk_sound StressBatch0.ok3 250 (by decide))⟩,
+  ⟨251, .support (SupportBatch0.hints43[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok43 (by rfl) (by rfl))⟩,
+  ⟨252, .support (SupportBatch0.hints44[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok44 (by rfl) (by rfl))⟩,
+  ⟨253, .support (SupportBatch0.hints44[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok44 (by rfl) (by rfl))⟩,
+  ⟨254, .positive (stress1Chunk_sound StressBatch0.ok3 254 (by decide))⟩,
+  ⟨255, .support (SupportBatch0.hints44[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok44 (by rfl) (by rfl))⟩,
+  ⟨256, .support (SupportBatch0.hints44[3]!) (SupportMask.supportB_at (k := 3) SupportBatch0.ok44 (by rfl) (by rfl))⟩,
+  ⟨257, .support (SupportBatch0.hints45[0]!) (SupportMask.supportB_at (k := 0) SupportBatch0.ok45 (by rfl) (by rfl))⟩,
+  ⟨258, .support (SupportBatch0.hints45[1]!) (SupportMask.supportB_at (k := 1) SupportBatch0.ok45 (by rfl) (by rfl))⟩,
+  ⟨259, .support (SupportBatch0.hints45[2]!) (SupportMask.supportB_at (k := 2) SupportBatch0.ok45 (by rfl) (by rfl))⟩]
+
+theorem accepted : ∀ r ∈ Block2.rows, Routed 12 (entry tab12 r.1) r.2 :=
+  checkRoutes_sound _ _ (by decide +kernel : checkRoutes 12 tab12 Block2.rows sources = true)
+
+end LinePackings.Certificates.Schur.Cases.Order12.Routes2
