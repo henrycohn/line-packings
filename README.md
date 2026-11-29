@@ -1,8 +1,11 @@
 # LinePackings
 
-This repository is associated with the paper *Small real projective codes*
-by Henry Cohn, Javier Gómez-Serrano, Liudmyla Kryvonos, Lukas Liehr, and
-Mitchell A. Taylor.
+This repository is associated with the following paper, which should be
+cited instead of the repository:
+
+Henry Cohn, Javier Gómez-Serrano, Liudmyla Kryvonos, Lukas Liehr, and
+Mitchell A. Taylor, *Small real projective codes*, Hexagon preprint, 2026,
+hexagon:[2611.01288](https://hexagonmath.org/2611.01288).
 
 This Lean library proves optimality and classifies the equality cases for
 one through twelve unoriented lines in real three-dimensional space, and
